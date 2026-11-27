@@ -710,13 +710,14 @@ redirects:
   storage-providers/filecoin-economics/block-rewards: protocol/economics/block-rewards.md
   storage-providers/filecoin-economics/slashing: protocol/economics/slashing.md
   storage-providers/filecoin-economics/committed-capacity: protocol/economics/committed-capacity.md
-  build/filecoin-for-agents: core-concepts/filecoin-for-agents.md
-  build/filecoin-for-agents/README: core-concepts/filecoin-for-agents.md
-  build/filecoin-for-agents/quickstart: agents/filecoin-skill/README.md
-  build/filecoin-for-agents/connect-an-agent: agents/filecoin-skill/README.md
-  build/filecoin-for-agents/cli: agents/filecoin-skill/filecoin-cli-agent-mode.md
-  build/filecoin-for-agents/api-and-mcp: agents/mcp-server.md
-  build/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
+  build/filecoin-for-agents: build/agents/README.md
+  build/filecoin-for-agents/README: build/agents/README.md
+  build/filecoin-for-agents/quickstart: build/agents/README.md
+  build/filecoin-for-agents/connect-an-agent: build/agents/README.md
+  build/filecoin-for-agents/cli: build/agents/README.md
+  build/filecoin-for-agents/api-and-mcp: build/agents/README.md
+  build/filecoin-for-agents/console-and-explorer: build/agents/README.md
+  build/filecoin-for-agents/retrieve-and-verify: build/agents/README.md
   build-on-filecoin/filecoin-for-agents: core-concepts/filecoin-for-agents.md
   build-on-filecoin/filecoin-for-agents/README: core-concepts/filecoin-for-agents.md
   build-on-filecoin/filecoin-for-agents/quickstart: agents/filecoin-skill/README.md
