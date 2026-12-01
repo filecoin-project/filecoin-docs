@@ -85,7 +85,7 @@ await synapse.storage.upload(data, {
 
 Each data set has a monthly fee, per copy. One data set per customer is simple, but costs that fee for every customer. Grouping customers costs less. See [Pricing](../store-data/overview/pricing.md).
 
-Limits: 10 metadata pairs per data set, 5 per file. Keys can be up to 32 characters, values up to 128.
+Limits: 10 metadata pairs per data set, 3 per file. Keys can be up to 32 characters, values up to 96.
 
 ## Step 3: Track uploads in your database
 
