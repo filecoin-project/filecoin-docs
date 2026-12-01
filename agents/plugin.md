@@ -54,4 +54,4 @@ The plugin follows the [Agent Plugins](https://agent-plugins.org) format. Other 
 
 In an agent that doesn't support plugins, install the [skills](skills.md) and the [MCP server](mcp.md#install) separately.
 
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/build/agents/plugin)
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/plugin)

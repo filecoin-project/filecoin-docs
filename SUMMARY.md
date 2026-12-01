@@ -15,6 +15,16 @@
   * [Migrate from IPFS](getting-started/paths/migrate-from-ipfs.md)
   * [Storage providers](getting-started/paths/storage-providers.md)
 
+## Agents
+
+* [Overview](agents/README.md)
+* [Agent setup](agents/setup.md)
+* [Filecoin plugin](agents/plugin.md)
+* [Skills](agents/skills.md)
+* [CLI](agents/cli.md)
+* [MCP server](agents/mcp.md)
+* [Docs for agents](agents/docs-for-agents.md)
+
 ## Core Concepts
 
 * [Filecoin for Agents](core-concepts/filecoin-for-agents.md)
@@ -39,14 +49,6 @@
 * [Filecoin Onchain Cloud](build/filecoin-onchain-cloud/README.md)
   * [Synapse SDK quickstart](build/filecoin-onchain-cloud/synapse-quickstart.md)
   * [Filecoin Cold Storage Service](build/filecoin-onchain-cloud/fcss.md)
-* [Agents](build/agents/README.md)
-  * [Agent setup](build/agents/setup.md)
-  * [Filecoin plugin](build/agents/plugin.md)
-  * [Skills](build/agents/skills.md)
-  * [CLI](build/agents/cli.md)
-  * [MCP server](build/agents/mcp.md)
-  * [API](build/agents/api.md)
-  * [Docs for agents](build/agents/docs-for-agents.md)
 * [Development Frameworks](build/development-frameworks/README.md)
   * [Remix](build/development-frameworks/remix.md)
   * [Hardhat](build/development-frameworks/hardhat.md)
@@ -173,6 +175,7 @@
 * [Built-in actors](reference/built-in-actors/README.md)
   * [Protocol API](reference/built-in-actors/protocol-api.md)
   * [Filecoin.sol](reference/built-in-actors/filecoin.sol.md)
+* [API](reference/api.md)
 * [JSON-RPC](reference/json-rpc/README.md)
   * [Auth](reference/json-rpc/auth.md)
   * [Chain](reference/json-rpc/chain.md)

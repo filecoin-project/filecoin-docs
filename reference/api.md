@@ -18,7 +18,7 @@ To call the API from TypeScript, install [`@filecoin-project/api-client`](https:
 
 * `GET /health` reports the latest indexed block for each network.
 * [`GET /get/{cid}`](#retrieval) redirects to where content can be retrieved.
-* `POST /mcp` is the [MCP server](mcp.md).
+* `POST /mcp` is the [MCP server](../agents/mcp.md).
 
 Every data route starts with the API version and the network, `/v1/calibration/...` or `/v1/mainnet/...`. The data routes read these resources:
 
@@ -74,4 +74,4 @@ When several providers store the content, the route prefers endorsed providers, 
 * **Caching.** Browsers do not cache data reads. The API can reuse a query result for up to 5 seconds, so a read can be up to 5 seconds behind the indexer.
 * **No authentication.** Every route is public and read-only.
 
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/build/agents/api)
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/api)

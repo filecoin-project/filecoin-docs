@@ -14,7 +14,7 @@ Paste this prompt into an agent that has a shell, such as Claude Code, Codex, or
 
 {% prompt description="Set up Filecoin" defaultExpanded="true" %}
 ```text
-Set up Filecoin for me. Fetch https://docs.filecoin.io/build/agents/setup.md and follow it.
+Set up Filecoin for me. Fetch https://docs.filecoin.io/agents/setup.md and follow it.
 ```
 {% endprompt %}
 
@@ -47,7 +47,7 @@ The agent then skips `filecoin login`. To confirm that the key works, it runs `f
 Never paste the session key into a chat. Store it only as a secret in the agent's environment.
 {% endhint %}
 
-`filecoin ls` lists the wallet's pieces from the [API](api.md), so a new session sees what earlier sessions stored. Refs and `filecoin operations` are in a local database that a new session does not have. To get content back without a ref, run `filecoin get <PieceCID>`.
+`filecoin ls` lists the wallet's pieces from the [API](../reference/api.md), so a new session sees what earlier sessions stored. Refs and `filecoin operations` are in a local database that a new session does not have. To get content back without a ref, run `filecoin get <PieceCID>`.
 
 ## Approve the agent's key
 
@@ -131,4 +131,4 @@ filecoin get res_… --output ./copy.pdf
 
 [CLI](cli.md) explains how `filecoin` works.
 
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/build/agents)
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents)
