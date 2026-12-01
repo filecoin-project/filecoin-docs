@@ -33,7 +33,7 @@ https://docs.filecoin.io/guides/register-an-agent-with-erc-8004.md
 
 ## Networks and tokens
 
-Filecoin Pin uses mainnet by default. To test, add `--network calibration` to each command. Calibration is for testing only. Don't keep anything there that you need.
+Filecoin Pin uses mainnet by default. To test, set `NETWORK=calibration`, as the commands below do. Calibration is for testing only. Don't keep anything there that you need.
 
 | Network | FIL, for transaction fees | USDFC, for storage |
 | --- | --- | --- |
@@ -53,6 +53,7 @@ Storage is paid from a USDFC deposit in Filecoin Pay. About 5 USDFC is enough to
 
 ```sh
 export PRIVATE_KEY=0x...   # never commit this
+export NETWORK=calibration   # remove this line to use mainnet
 filecoin-pin payments setup --auto
 filecoin-pin payments status
 ```
@@ -105,16 +106,16 @@ From the output, save two values:
 * **Root CID**, for example `bafybei…`. This is the card's ID on IPFS.
 * **Data Set ID**, for example `11653`. You use it to check proofs.
 
-Your token URI is the Root CID plus the file name. **It must include the file name:**
+Your token URI is the Root CID:
 
 ```
-ipfs://<ROOT_CID>/github-agent-card.json
+ipfs://<ROOT_CID>
 ```
 
 Check the card loads from IPFS. It can take a few minutes to appear:
 
 ```sh
-curl -s "https://ipfs.io/ipfs/<ROOT_CID>/github-agent-card.json" | jq .
+curl -s "https://ipfs.io/ipfs/<ROOT_CID>" | jq .
 ```
 
 ## Step 3: Register the agent
@@ -122,7 +123,7 @@ curl -s "https://ipfs.io/ipfs/<ROOT_CID>/github-agent-card.json" | jq .
 Set your values:
 
 ```sh
-export TOKEN_URI="ipfs://<ROOT_CID>/github-agent-card.json"
+export TOKEN_URI="ipfs://<ROOT_CID>"
 export IDENTITY_REGISTRY="0x8004A818BFB912233c491871b3d84c89A494BD9e"
 export BASE_SEPOLIA_RPC="https://sepolia.base.org"
 ```
@@ -188,7 +189,7 @@ The steps are the same, with real tokens and the mainnet registry:
 | `filecoin-pin: command not found` | Run `npm install -g filecoin-pin@latest` |
 | `Transaction reverted` on Base | Check your ETH with `cast balance <ADDRESS> --rpc-url https://sepolia.base.org --ether` and top up |
 | The card won't load from IPFS | Wait a few minutes, or try another gateway such as `dweb.link` |
-| The token URI is missing the file name | Register a new agent with `ipfs://<CID>/github-agent-card.json` |
+| The token URI doesn't load | Use `ipfs://<ROOT_CID>` with no file name after it. Register a new agent if you used a different URI |
 
 For other errors, see [Errors and troubleshooting](../store-data/resources/errors-and-troubleshooting.md).
 
