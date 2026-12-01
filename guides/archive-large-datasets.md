@@ -25,7 +25,7 @@ https://docs.filecoin.io/guides/archive-large-datasets.md
 **Requirements**
 
 * A dataset of 1 TiB or more
-* A bucket you control that can serve files publicly, such as S3, Cloudflare R2, or Google Cloud Storage
+* A bucket you control that can serve files publicly, such as S3, Cloudflare R2, or Google Cloud Storage. Encrypt sensitive data before you pack it: the pieces sit in this public bucket before any private deal exists
 * A wallet on mainnet with FIL and USDFC. See [Networks and tokens](#networks-and-tokens)
 {% endhint %}
 
