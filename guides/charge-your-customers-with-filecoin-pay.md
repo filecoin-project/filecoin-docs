@@ -1,11 +1,15 @@
 ---
 description: >-
-  Bill your customers onchain with Filecoin Pay: they deposit and approve your service, your contract opens a payment rail, and you can take a commission.
+  Bill your customers onchain with Filecoin Pay: they deposit and approve your service, your contract opens a payment rail, and you can take a commission. Use it to write your own billing contract. To store customers' files, see Build a storage service.
 ---
 
 # Charge your customers with Filecoin Pay
 
 **Use Filecoin Pay to bill your customers onchain.** Your service contract becomes an **operator**: customers deposit funds and approve it, and it opens a payment **rail** from each customer to whoever delivers the service. You can take a commission on each rail.
+
+{% hint style="info" %}
+**Which guide do I need?** To bill your customers onchain with a contract you write, stay on this page. To store your customers' files, use [Build a storage service](build-a-storage-service.md), where each customer can pay for Warm Storage themselves. The two work together.
+{% endhint %}
 
 **Using an AI agent?** Copy this prompt into it:
 
