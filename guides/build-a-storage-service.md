@@ -1,11 +1,15 @@
 ---
 description: >-
-  What a storage service needs, and how to build its storage backend on Filecoin Cloud with the Filecoin SDK.
+  What a storage service needs, and how to build its storage backend on Filecoin Cloud with the Filecoin SDK. Use it to store your customers' files. To bill customers onchain, see Charge your customers with Filecoin Pay.
 ---
 
 # Build a storage service
 
 **A storage service is more than storage: it needs accounts, billing, a frontend, support, and monitoring around it.** This guide lists those parts, then covers one of them in depth: the storage backend, which stores your customers' files on Filecoin Cloud with the Filecoin SDK.
+
+{% hint style="info" %}
+**Which guide do I need?** To store your customers' files, stay on this page. To bill your customers onchain with your own contract, and take a commission, use [Charge your customers with Filecoin Pay](charge-your-customers-with-filecoin-pay.md). The two work together.
+{% endhint %}
 
 **Using an AI agent?** Copy this prompt into it:
 
