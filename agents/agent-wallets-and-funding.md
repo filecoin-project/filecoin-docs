@@ -21,14 +21,14 @@ description: >-
 ## Approve the agent's key
 
 1. The agent runs `filecoin login` and sends you an approval link.
-2. Open the link, connect your wallet, and approve the key on the Filecoin dashboard.
+2. Open the link, connect your wallet, and approve the key on the [Filecoin Pay Console](https://pay.filecoin.cloud/console). By default, `filecoin login` asks for the `createDataSet`, `addPieces` and `schedulePieceRemovals` permissions for 30 days. You can change the permissions and the expiry on the page before you approve.
 3. The agent runs `filecoin login --check` to confirm. Once approved, it reports `Logged in on <network> as <your wallet> with <permissions>`.
 4. If the account has no funds, the agent sends you a funding link. Open it to deposit USDFC and, the first time, approve the Warm Storage service. Each is its own wallet transaction.
 
 A cloud agent loses its key when its session ends. Give it a key as a secret instead. See [Delegate access with session keys](../store-data/warm-storage/delegate-access-with-session-keys.md).
 
 {% hint style="warning" %}
-**Beta.** The Filecoin dashboard is a prototype. Check each transaction in your wallet before you confirm it.
+**Beta.** The Filecoin Pay Console is in beta. Check each transaction in your wallet before you confirm it.
 {% endhint %}
 
 ## Fund the account
@@ -41,7 +41,7 @@ Revoke its key on the Filecoin Pay Console's [Session keys page](https://pay.fil
 
 ## Filecoin Pay Console
 
-Agents that use Filecoin Pin, such as the [`publish` skill](filecoin-skill/skills-catalog/publish.md), use the [Filecoin Pay Console](https://pay.filecoin.cloud/console) instead of the Filecoin dashboard. In the console, you:
+The Filecoin CLI and Filecoin Pin both send you to the [Filecoin Pay Console](https://pay.filecoin.cloud/console), including the [`publish` skill](filecoin-skill/skills-catalog/publish.md), which uses Filecoin Pin. In the console, you:
 
 * Approve the session key that `filecoin-pin login` asks for
 * Approve Warm Storage and deposit USDFC in one transaction, with **Add Service**
