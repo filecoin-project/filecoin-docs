@@ -46,6 +46,12 @@ You only need to install the skill. The rest of this page covers it.
 ## Install
 
 {% tabs %}
+{% tab title="One command" %}
+```sh
+npx plugins add filecoin-project/agents
+```
+{% endtab %}
+
 {% tab title="Claude Code" %}
 ```sh
 claude plugin marketplace add filecoin-project/agents
