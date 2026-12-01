@@ -37,7 +37,7 @@ You make the deposit, not the agent. See [Fund storage](../store-data/warm-stora
 
 ## Stop the agent
 
-Revoke its key on the dashboard's [Session keys page](https://poc.filecoin.cloud/dashboard/session-keys). After that, the agent can't store anything. `filecoin logout` only removes the key from the agent's machine; the key stays approved until it expires or you revoke it.
+Revoke its key on the Filecoin Pay Console's [Session keys page](https://pay.filecoin.cloud/console/session-keys). After that, the agent can't store anything. `filecoin logout` only removes the key from the agent's machine; the key stays approved until it expires or you revoke it.
 
 ## Filecoin Pay Console
 
