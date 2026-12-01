@@ -26,7 +26,7 @@
 * [Pin a website with GitHub Actions](guides/pin-a-website-with-github-actions.md)
 * [Migrate pinned data with ipfs2foc](guides/migrate-pinned-data-with-ipfs2foc.md)
 * [Store RWAs with IPFS](guides/store-rwas-with-ipfs.md)
-* [Keep CIDs and IPNS names resolving](guides/keep-cids-and-ipns-names-resolving.md)
+* [Keep CIDs resolving](guides/keep-cids-resolving.md)
 * [Build a storage service](guides/build-a-storage-service.md)
 * [Charge your customers with Filecoin Pay](guides/charge-your-customers-with-filecoin-pay.md)
 * [Select providers by region](guides/select-providers-by-region.md)

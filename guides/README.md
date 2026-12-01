@@ -32,7 +32,7 @@ New to Filecoin Cloud? Start with the [Quickstart](../getting-started/quickstart
 | --- | --- |
 | [Migrate pinned data with ipfs2foc](migrate-pinned-data-with-ipfs2foc.md) | Move content you already pinned on IPFS to Filecoin with ipfs2foc, keeping every CID unchanged. |
 | [Store RWAs with IPFS](store-rwas-with-ipfs.md) | Link a tokenized asset to its offchain records, such as deeds and appraisals, by storing them on Filecoin and recording their CIDs onchain. |
-| [Keep CIDs and IPNS names resolving](keep-cids-and-ipns-names-resolving.md) | What keeps content stored with Filecoin Pin findable by its CID on IPFS, what can break it, and how to check. |
+| [Keep CIDs resolving](keep-cids-resolving.md) | What keeps content stored with Filecoin Pin findable by its CID on IPFS, what can break it, and how to check. |
 
 ## Storage platforms
 

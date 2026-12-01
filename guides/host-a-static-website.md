@@ -107,6 +107,6 @@ For other errors, see [Errors and troubleshooting](../store-data/resources/error
 ## Next steps
 
 * [Pin a website with GitHub Actions](pin-a-website-with-github-actions.md)
-* [Keep CIDs and IPNS names resolving](keep-cids-and-ipns-names-resolving.md)
+* [Keep CIDs resolving](keep-cids-resolving.md)
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/host-a-static-website)
