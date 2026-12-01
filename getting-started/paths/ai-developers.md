@@ -37,6 +37,6 @@ Providers prove every proving period that they still hold your data, and the sec
 ## Start here
 
 * [Quickstart](../quickstart.md): set up an account and store your first file.
-* [Filecoin for Agents](../../core-concepts/filecoin-for-agents.md): connect an agent with the `publish` skill or the `filecoin` CLI and its agent plugin.
+* [Agents](../../agents/README.md): set up an agent to store files with the `filecoin` CLI and the Filecoin plugin.
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/paths/ai-developers)

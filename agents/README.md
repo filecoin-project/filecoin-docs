@@ -1,12 +1,12 @@
 ---
 description: >-
   Set up an agent to store files and folders on Filecoin with the filecoin CLI,
-  Filecoin plugin, and read-only MCP server.
+  the Filecoin plugin, and the MCP server.
 ---
 
 # Agents
 
-`filecoin` stores files and folders on Filecoin and returns links to share. Your agent can run it for you, or you can run it in a terminal.
+With the `filecoin` CLI, your agent stores files and folders on Filecoin and gets back links to share. The files outlive the agent's session, and two storage providers each keep a copy. You keep the wallet and approve what the agent can do.
 
 ## Set up your agent
 
@@ -121,14 +121,43 @@ filecoin put ./report.pdf
 {% step %}
 ### Download the file
 
-Use the `res_…` ref that `filecoin put` returned. The file is available after the provider indexes it. Indexing can take a few minutes.
+Use the root CID that `filecoin put` returned. The file is available after the provider indexes it.
 
 ```sh
-filecoin get res_… --output ./copy.pdf
+filecoin get bafy… --output ./copy.pdf
 ```
 {% endstep %}
 {% endstepper %}
 
 [CLI](cli.md) explains how `filecoin` works.
+
+## Why store on Filecoin
+
+An agent usually keeps its files in its session, its sandbox, or a vendor's storage. When the session or the sandbox ends, the files are gone. Files that `filecoin` stores have these properties:
+
+* **They outlive the agent.** They stay stored after the session ends or the tool changes, for as long as your deposit pays for them.
+* **Anyone with the link can fetch them.** Another agent, a model, or a teammate can fetch the files without a login. Unless you pass `--raw`, each upload also gets an IPFS root CID, so IPFS tools can fetch it.
+* **No single company holds them.** Two independent storage providers each keep a copy.
+* **You can check them.** Each provider proves on chain, on a schedule, that it still holds the data. `filecoin get` checks each block against its CID as it downloads.
+
+Agents store files like these:
+
+* Outputs that a person or another agent needs later, such as reports, datasets, and build artifacts.
+* State that must survive a restart, such as logs and memory files.
+* Metadata for an agent's onchain identity, such as an [ERC-8004](https://eips.ethereum.org/EIPS/eip-8004) registration file. [Filecoin Pin for ERC-8004 Agents](../build/cookbook/filecoin-pin/erc-8004-agent-registration.md) shows how to store the file with Filecoin Pin.
+
+## Common questions
+
+### Does each upload need my approval?
+
+No. You approve the agent's key and fund the account once. After that, the agent stores files and pays from the deposit until the key expires or the funds run out.
+
+### Does the agent hold FIL or USDFC?
+
+No. You keep FIL and USDFC in your wallet, and you deposit USDFC to pay for storage. The agent's session key can store and remove files, but it can't move funds.
+
+### How do I know the data is still stored?
+
+Each storage provider proves on chain, on a schedule, that it still holds the data. These proofs use Proof of Data Possession (PDP). When you download a file with `filecoin get`, the CLI also checks each block against its CID.
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents)

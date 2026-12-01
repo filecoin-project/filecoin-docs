@@ -725,5 +725,5 @@ redirects:
   build-on-filecoin/filecoin-for-agents/cli: agents/filecoin-skill/filecoin-cli-agent-mode.md
   build-on-filecoin/filecoin-for-agents/api-and-mcp: agents/mcp-server.md
   build-on-filecoin/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
-  core-concepts/filecoin-for-agents: core-concepts/filecoin-for-agents.md
+  core-concepts/filecoin-for-agents: agents/README.md
   getting-started/how-storage-works/filecoin-and-ipfs: core-concepts/filecoin-and-ipfs.md

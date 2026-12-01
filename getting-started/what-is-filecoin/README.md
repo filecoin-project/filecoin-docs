@@ -21,7 +21,7 @@ description: >-
 | --- | --- |
 | Store app data, AI datasets, or agent memory that you read often | [Quickstart](../quickstart.md) for Filecoin Cloud warm storage |
 | Preserve a large archive or dataset for years | [Filecoin Cold Storage Service](../../store-data/cold-storage/cold-storage-for-archival-data.md) |
-| Give an AI agent storage that outlasts the session | [Filecoin for Agents](../../core-concepts/filecoin-for-agents.md) |
+| Give an AI agent storage that outlasts the session | [Agents](../../agents/README.md) |
 | Keep your IPFS content and CIDs, stored on Filecoin | [Filecoin Pin](../../store-data/tools/filecoin-pin.md) |
 | Earn by providing storage | [Provide Storage](../../provide-storage/overview.md) |
 | Build smart contracts on the Filecoin chain | [Filecoin Virtual Machine](../../protocol/README.md) |

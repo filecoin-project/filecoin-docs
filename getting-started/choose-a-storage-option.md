@@ -26,7 +26,7 @@ Prices as of October 2026, from [Filecoin Cloud](https://docs.filecoin.cloud/int
 * **Do you read the data often?** Use warm storage. If you read it rarely and have 1 TiB or more, use archival storage.
 * **Is your data already on IPFS?** Use Filecoin Pin to keep your CIDs. See [Migrate from IPFS](paths/migrate-from-ipfs.md).
 * **Do your tools already use S3?** Use Fil One.
-* **Is the data for an AI agent?** See [Filecoin for Agents](../core-concepts/filecoin-for-agents.md) to connect your agent to warm storage.
+* **Is the data for an AI agent?** See [Agents](../agents/README.md) to connect your agent to warm storage.
 * **Would you rather not manage storage yourself?** Use a managed service.
 
 ## Managed services
