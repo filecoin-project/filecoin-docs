@@ -37,4 +37,4 @@ The agent runs the [`filecoin` package on npm](https://www.npmjs.com/package/fil
 
 The first `filecoin login` asks you to [approve the agent's key](README.md#approve-the-agents-key).
 
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/build/agents/skills)
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/skills)

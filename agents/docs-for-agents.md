@@ -10,10 +10,10 @@ docs.filecoin.io serves every page as Markdown. It also serves files that list i
 
 ## Markdown versions
 
-Every page has a Markdown version. To get it, add `.md` to the path, such as [`/build/agents/mcp.md`](https://docs.filecoin.io/build/agents/mcp.md), or send `Accept: text/markdown`:
+Every page has a Markdown version. To get it, add `.md` to the path, such as [`/agents/mcp.md`](https://docs.filecoin.io/agents/mcp.md), or send `Accept: text/markdown`:
 
 ```sh
-curl -H 'Accept: text/markdown' https://docs.filecoin.io/build/agents/mcp
+curl -H 'Accept: text/markdown' https://docs.filecoin.io/agents/mcp
 ```
 
 ## Discovery files
@@ -29,4 +29,4 @@ curl -H 'Accept: text/markdown' https://docs.filecoin.io/build/agents/mcp
 
 `https://docs.filecoin.io/~gitbook/mcp` is an MCP server that searches and reads these docs. It is separate from the read-only [Filecoin MCP server](mcp.md), which reads chain data and also offers a `search_docs` tool.
 
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/build/agents/docs-for-agents)
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/docs-for-agents)

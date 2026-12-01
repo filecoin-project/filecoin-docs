@@ -15,6 +15,16 @@
   * [Migrate from IPFS](getting-started/paths/migrate-from-ipfs.md)
   * [Storage providers](getting-started/paths/storage-providers.md)
 
+## Agents
+
+* [Overview](agents/README.md)
+* [Agent setup](agents/setup.md)
+* [Filecoin plugin](agents/plugin.md)
+* [Skills](agents/skills.md)
+* [CLI](agents/cli.md)
+* [MCP server](agents/mcp.md)
+* [Docs for agents](agents/docs-for-agents.md)
+
 ## Guides
 
 * [Overview](guides/README.md)
@@ -32,16 +42,7 @@
 * [Select providers by region](guides/select-providers-by-region.md)
 * [Keep immutable, auditable records](guides/keep-immutable-auditable-records.md)
 * [Archive large datasets](guides/archive-large-datasets.md)
-## Agents
 
-* [Overview](core-concepts/filecoin-for-agents.md)
-* [Filecoin Skill](agents/filecoin-skill/README.md)
-  * [Filecoin CLI agent mode](agents/filecoin-skill/filecoin-cli-agent-mode.md)
-  * [Skills Catalog](agents/filecoin-skill/skills-catalog/README.md)
-    * [publish](agents/filecoin-skill/skills-catalog/publish.md)
-* [MCP server](agents/mcp-server.md)
-* [Agent wallets and funding](agents/agent-wallets-and-funding.md)
-* [llms.txt and markdown docs](agents/llms-txt.md)
 ## Store Data
 
 * [Filecoin Cloud](store-data/README.md)
@@ -81,14 +82,6 @@
 * [Filecoin Onchain Cloud](build/filecoin-onchain-cloud/README.md)
   * [Synapse SDK quickstart](build/filecoin-onchain-cloud/synapse-quickstart.md)
   * [Filecoin Cold Storage Service](build/filecoin-onchain-cloud/fcss.md)
-* [Agents](build/agents/README.md)
-  * [Agent setup](build/agents/setup.md)
-  * [Filecoin plugin](build/agents/plugin.md)
-  * [Skills](build/agents/skills.md)
-  * [CLI](build/agents/cli.md)
-  * [MCP server](build/agents/mcp.md)
-  * [API](build/agents/api.md)
-  * [Docs for agents](build/agents/docs-for-agents.md)
 * [Development Frameworks](build/development-frameworks/README.md)
   * [Remix](build/development-frameworks/remix.md)
   * [Hardhat](build/development-frameworks/hardhat.md)
@@ -203,6 +196,7 @@
   * [Filecoin Pay](reference/contracts/filecoin-pay.md)
   * [PDP Verifier](reference/contracts/pdp-verifier.md)
   * [Service Provider Registry](reference/contracts/service-provider-registry.md)
+* [API](reference/api.md)
 * [JSON-RPC](reference/json-rpc/README.md)
   * [Auth](reference/json-rpc/auth.md)
   * [Chain](reference/json-rpc/chain.md)

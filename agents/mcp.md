@@ -46,7 +46,7 @@ In ChatGPT and other apps without an install link, add the URL as a custom conne
 
 ## Tools
 
-The server offers one read-only tool for each [API](api.md) data route, plus `search_docs`. Each data tool requires a `network` argument.
+The server offers one read-only tool for each [API](../reference/api.md) data route, plus `search_docs`. Each data tool requires a `network` argument.
 
 | Tool | Reads |
 | --- | --- |
@@ -58,6 +58,6 @@ The server offers one read-only tool for each [API](api.md) data route, plus `se
 | `list_session_keys`, `list_session_key_events` | Session keys and their history |
 | `search_docs` | Page excerpts from docs.filecoin.io that match a `query`. Takes `query`, not `network` |
 
-The server allows 60 requests a minute per IP. [Limits](api.md#limits) describes the response over the limit.
+The server allows 60 requests a minute per IP. [Limits](../reference/api.md#limits) describes the response over the limit.
 
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/build/agents/mcp)
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/mcp)
