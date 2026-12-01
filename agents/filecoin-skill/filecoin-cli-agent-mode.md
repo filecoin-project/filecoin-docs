@@ -10,7 +10,7 @@ description: >-
 
 ## When it turns on
 
-The CLI returns JSON when it detects an agent, when you pass `--json`, or when its output goes to a file or another program. To force it on or off, set `FIL_AGENT` to `1` or `0`. To force the output format, set `FIL_OUTPUT` to `json` or `human`.
+The CLI returns JSON when it detects an agent, when you pass `--json`, or when its output goes to a file or another program. To force it on or off, set `FILECOIN_AGENT` to `1` or `0`. To force the output format, set `FILECOIN_OUTPUT` to `json` or `human`.
 
 ## What a result looks like
 
