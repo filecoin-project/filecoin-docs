@@ -114,7 +114,7 @@ An encrypted upload holds up to about 1 GiB, so this suits small datasets. You c
 
 ## Good to know
 
-* **One copy.** The Filecoin CLI stores each upload with one provider. The Filecoin SDK stores two by default. See [Filecoin SDK](../store-data/tools/filecoin-sdk.md).
+* **Two copies.** The Filecoin CLI stores each upload with two providers. See [Filecoin SDK](../store-data/tools/filecoin-sdk.md).
 * **Keep it funded.** Files stay stored while your balance pays for them. See [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).
 * **Agents** with the [Filecoin Skill](../agents/filecoin-skill/README.md) run the same commands.
 
