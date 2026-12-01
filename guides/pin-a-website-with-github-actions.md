@@ -107,7 +107,7 @@ jobs:
           walletPrivateKey: ${{ secrets.FILECOIN_WALLET_KEY }}
           network: mainnet
           minRunwayDays: "30"
-          maxBalance: "0.25"
+          maxBalance: "5"
 ```
 
 * `minRunwayDays`: the action tops up your Filecoin Pay balance to cover at least this many days of storage.
