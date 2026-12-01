@@ -18,6 +18,10 @@ description: >-
 | [`publish`](publish.md) | Publishes a file or folder with Filecoin Pin and returns an IPFS link | `npx skills add filecoin-project/filecoin-skills --skill publish` | Stable |
 | [`filecoin-pdp-agent`](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/filecoin-pdp-agent) | Sets up and runs a storage provider with Curio, with health and earnings checks, recovery, and upgrades | `npx skills add filecoin-project/filecoin-skills --skill filecoin-pdp-agent` | Preview |
 
+{% hint style="danger" %}
+`filecoin-pdp-agent` gives the agent access to the storage provider's wallet keys through local tools. The agent can sign transactions and spend the funds those keys control. Agent errors or compromised tools can expose the keys or lose funds. Use it only with a provider and a wallet that you intend to put under the agent's control.
+{% endhint %}
+
 Add `-g` to an `npx skills add` command to install the skill for every project, not just the current one.
 
 For the full storage provider setup, step by step, see the [Storage Provider Agent Quickstart](../../../storage-providers/agent-quickstart.md).
