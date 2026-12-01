@@ -70,17 +70,14 @@ An agent card is a small JSON file that says what your agent is and how to reach
   "name": "GitHub Integration Agent",
   "description": "AI agent for GitHub repositories, issues and pull requests through GitHub's official MCP server.",
   "image": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
-  "endpoints": [
+  "services": [
     {
       "name": "MCP",
-      "endpoint": "https://api.githubcopilot.com/mcp/",
-      "version": "1.0.0"
-    },
-    {
-      "name": "agentWallet",
-      "endpoint": "eip155:84532:0x0000000000000000000000000000000000000000"
+      "endpoint": "https://api.githubcopilot.com/mcp/"
     }
   ],
+  "x402Support": false,
+  "active": true,
   "registrations": [],
   "supportedTrust": ["reputation"]
 }
@@ -90,7 +87,9 @@ An agent card is a small JSON file that says what your agent is and how to reach
 | --- | --- |
 | `type` | The ERC-8004 version the card follows |
 | `name`, `description`, `image` | How people see your agent |
-| `endpoints` | Where to reach the agent, here an MCP server and the agent's wallet |
+| `services` | Where to reach the agent, here an MCP server |
+| `x402Support`, `active` | Whether the agent accepts x402 payments, and whether it is live |
+| `registrations` | Where the agent is registered. It is empty here because the agent ID doesn't exist yet |
 | `supportedTrust` | How others can trust it, for example reputation |
 
 Check the file is valid JSON with `jq . github-agent-card.json`.
