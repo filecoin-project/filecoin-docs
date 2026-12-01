@@ -6,7 +6,7 @@ description: >-
 
 # Filecoin CLI agent mode
 
-**When an agent runs `filecoin`, every command returns one JSON result, with a stable error code and the next step to take.** The CLI never stops to wait for a person. For what the CLI does, see [Filecoin CLI](../../store-data/tools/filecoin-cli.md).
+**When an agent runs `filecoin`, every command returns one JSON result, with a stable error code and the next step to take.** The CLI never stops to wait for a person. It stores each file or folder as two copies on two storage providers, and still succeeds with one copy if no second provider can take it. For what else the CLI does, see [Filecoin CLI](../../store-data/tools/filecoin-cli.md).
 
 ## When it turns on
 
