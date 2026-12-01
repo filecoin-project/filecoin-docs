@@ -115,6 +115,7 @@ redirects:
   basics/what-is-filecoin/storage-model: getting-started/how-filecoin-works.md
   build: core-concepts/filecoin-virtual-machine/README.md
   build/filecoin-for-agents: agents/README.md
+  core-concepts/filecoin-for-agents: agents/README.md
   build/filecoin-for-agents/api-and-mcp: agents/README.md
   build/filecoin-for-agents/cli: agents/README.md
   build/filecoin-for-agents/connect-an-agent: agents/README.md
