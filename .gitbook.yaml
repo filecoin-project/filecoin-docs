@@ -114,6 +114,14 @@ redirects:
   basics/what-is-filecoin/storage-market: getting-started/choose-a-storage-option.md
   basics/what-is-filecoin/storage-model: getting-started/how-filecoin-works.md
   build: core-concepts/filecoin-virtual-machine/README.md
+  build/filecoin-for-agents: agents/README.md
+  core-concepts/filecoin-for-agents: agents/README.md
+  build/filecoin-for-agents/api-and-mcp: agents/README.md
+  build/filecoin-for-agents/cli: agents/README.md
+  build/filecoin-for-agents/connect-an-agent: agents/README.md
+  build/filecoin-for-agents/console-and-explorer: agents/README.md
+  build/filecoin-for-agents/quickstart: agents/README.md
+  build/filecoin-for-agents/retrieve-and-verify: agents/README.md
   build/architecture: core-concepts/filecoin-virtual-machine/README.md
   build/architecture/concepts: core-concepts/filecoin-virtual-machine/README.md
   build/architecture/concepts/actors: core-concepts/filecoin-virtual-machine/actors.md

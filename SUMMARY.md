@@ -15,9 +15,18 @@
   * [Migrate from IPFS](getting-started/paths/migrate-from-ipfs.md)
   * [Storage providers](getting-started/paths/storage-providers.md)
 
+## Agents
+
+* [Overview](agents/README.md)
+* [Agent setup](agents/setup.md)
+* [Filecoin plugin](agents/plugin.md)
+* [Skills](agents/skills.md)
+* [CLI](agents/cli.md)
+* [MCP server](agents/mcp.md)
+* [Docs for agents](agents/docs-for-agents.md)
+
 ## Core Concepts
 
-* [Filecoin for Agents](core-concepts/filecoin-for-agents.md)
 * [Filecoin Virtual Machine](core-concepts/filecoin-virtual-machine/README.md)
   * [Actors](core-concepts/filecoin-virtual-machine/actors.md)
   * [Addresses](core-concepts/filecoin-virtual-machine/addresses.md)
@@ -39,13 +48,6 @@
 * [Filecoin Onchain Cloud](build/filecoin-onchain-cloud/README.md)
   * [Synapse SDK quickstart](build/filecoin-onchain-cloud/synapse-quickstart.md)
   * [Filecoin Cold Storage Service](build/filecoin-onchain-cloud/fcss.md)
-* [Filecoin for Agents](build/filecoin-for-agents/README.md)
-  * [Quickstart](build/filecoin-for-agents/quickstart.md)
-  * [Connect an agent](build/filecoin-for-agents/connect-an-agent.md)
-  * [CLI](build/filecoin-for-agents/cli.md)
-  * [Retrieve and verify](build/filecoin-for-agents/retrieve-and-verify.md)
-  * [API and MCP](build/filecoin-for-agents/api-and-mcp.md)
-  * [Console and explorer](build/filecoin-for-agents/console-and-explorer.md)
 * [Development Frameworks](build/development-frameworks/README.md)
   * [Remix](build/development-frameworks/remix.md)
   * [Hardhat](build/development-frameworks/hardhat.md)
@@ -172,6 +174,7 @@
 * [Built-in actors](reference/built-in-actors/README.md)
   * [Protocol API](reference/built-in-actors/protocol-api.md)
   * [Filecoin.sol](reference/built-in-actors/filecoin.sol.md)
+* [API](reference/api.md)
 * [JSON-RPC](reference/json-rpc/README.md)
   * [Auth](reference/json-rpc/auth.md)
   * [Chain](reference/json-rpc/chain.md)

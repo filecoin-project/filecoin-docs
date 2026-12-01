@@ -104,6 +104,12 @@ main { flex: 1; min-width: 0; max-width: 768px; padding: 32px 0; margin: 0 auto;
 .content h4 { margin: 20px 0 0; padding-top: 10px; font-size: 20px; line-height: 27.5px; font-weight: 600; letter-spacing: -.25px; }
 .content h5, .content h6 { margin: 20px 0 0; font-size: 16px; line-height: 24px; font-weight: 600; }
 .content :is(.gb-body, .hint-content, .tab-content) > :is(h2, h3, h4):first-child, .content .description + :is(h2, h3, h4) { padding-top: 0; }
+.content .gb-heading { display: flex; align-items: baseline; }
+.content .gb-heading > span:last-child { flex: 1; min-width: 0; overflow-wrap: break-word; }
+.content .hash { display: inline-flex; flex: none; align-self: center; height: 1em; margin-left: -24px; padding-right: 8px; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.content .hash a { display: inline-flex; align-items: center; color: var(--faint); }
+.content .hash .gb-icon { width: 16px; height: 16px; }
+@media (hover: hover) { .content .gb-heading:is(:hover, :focus-within) > .hash { opacity: 1; pointer-events: auto; } }
 .content strong { font-weight: 700; }
 .content :is(p, li, td, blockquote) a:not(.button, .gb-button, .gb-ref) { text-decoration: underline max(.07em, 1px) var(--underline); text-underline-offset: 2px; }
 .content :is(p, li, td) a[target="_blank"]:not(.button, .gb-button, .gb-ref)::after { content: ""; display: inline-block; width: 12px; height: 12px; margin-left: 2px; background: currentColor; -webkit-mask: var(--arrow) center / contain no-repeat; mask: var(--arrow) center / contain no-repeat; }
