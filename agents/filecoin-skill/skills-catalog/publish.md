@@ -33,7 +33,7 @@ https://docs.filecoin.io/agents/filecoin-skill/skills-catalog/publish.md
 * An agent that can run shell commands, such as Claude Code or Codex
 {% endhint %}
 
-The `publish` skill runs on mainnet only. It has no testnet mode.
+The `publish` skill runs on mainnet only. It has no testnet mode. Everything you publish is public and effectively permanent: anyone with the link can read it, and file names are written onchain.
 
 ## Steps
 
