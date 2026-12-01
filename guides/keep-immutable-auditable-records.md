@@ -5,7 +5,7 @@ description: >-
 
 # Keep immutable, auditable records
 
-**Store records such as contracts, logs, or reports on Filecoin.** Each record gets a CID made from its content, so any change is detectable. Storage proofs and payments are recorded onchain, giving auditors a trail they can check without trusting you.
+**Store records such as contracts, logs, or reports on Filecoin.** Each record gets a CID made from its content, so any change is detectable. Storage proofs and payments are recorded onchain, giving auditors a trail they can check without trusting you. A CID proves a record hasn't changed. It doesn't stop the owner from deleting it.
 
 **Using an AI agent?** Copy this prompt into it:
 
@@ -90,6 +90,7 @@ Look up your wallet in [Filecoin Pay Explorer](https://pay.filecoin.cloud) to se
 ## Good to know
 
 * **Keep it funded.** Records stay stored while your balance pays for them. See [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).
+* **No write-once lock.** The data owner can schedule a record for removal, so Filecoin can prove a record is unchanged but can't promise it stays. If a regulation needs a retention lock, such as write-once storage, check whether [Fil One's Object Lock](https://docs.filone.com) meets it.
 * **Large, rarely read archives** may fit cold storage better. See [Archive large datasets](archive-large-datasets.md).
 
 ## Troubleshooting
