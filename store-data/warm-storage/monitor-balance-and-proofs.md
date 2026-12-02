@@ -26,6 +26,8 @@ It shows your USDFC funds and, when the account needs more, a prefilled funding 
 
 {% tab title="SDK" %}
 ```ts
+import { epochsToDays } from "@filoz/synapse-core/utils"
+
 const summary = await synapse.payments.accountSummary()
 const daysLeft = epochsToDays(summary.runwayInEpochs)
 
