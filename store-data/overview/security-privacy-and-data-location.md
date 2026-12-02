@@ -20,7 +20,7 @@ If your data is sensitive, encrypt it first.
 
 Encrypt files on your own machine, then upload the encrypted files. You keep the keys, and Filecoin Cloud never sees them. To read the data later, download it and decrypt it with your key.
 
-You are responsible for your keys. If you lose a key, no one can recover the data. Integrated tools such as [Lighthouse encryption](https://docs.lighthouse.storage/how-to/upload-encrypted-data) and its [access-control conditions](https://docs.lighthouse.storage/how-to/encryption-features/access-control-conditions) can help.
+See [Encryption](https://docs.filecoin.io/build-on-filecoin/advanced/encryption) and [Privacy and access control](https://docs.filecoin.io/build-on-filecoin/advanced/privacy-and-access-control) for more on encrypting data and controlling who can access it.
 
 ## Control who can store and delete
 
