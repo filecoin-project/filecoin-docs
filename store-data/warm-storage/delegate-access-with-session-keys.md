@@ -30,11 +30,11 @@ No permission lets a session key move funds. You fund your account from your own
 
 {% tabs %}
 {% tab title="Agent" %}
-**Local agents** (Claude Code, Codex, Cursor): the first time the agent stores data, it runs `filecoin login`. This makes a key and opens a link on the Filecoin dashboard. Connect your wallet and approve the key there.
+**Local agents** (Claude Code, Codex, Cursor): the first time the agent stores data, it runs `filecoin login`. This makes a key and opens a link on the [Filecoin Pay Console](https://pay.filecoin.cloud/console). Connect your wallet and approve the key there.
 
 **Cloud agents**, whose files are deleted when the session ends:
 
-1. On the dashboard's [Session keys page](https://poc.filecoin.cloud/dashboard/session-keys), create a key with at least `createDataSet` and `addPieces`.
+1. On the Filecoin Pay Console's [Session keys page](https://pay.filecoin.cloud/console/session-keys), create a key with at least `createDataSet` and `addPieces`.
 2. In the agent's environment settings, add the key as the secret `FILECOIN_SESSION_KEY`, and your wallet address as `FILECOIN_ROOT_ADDRESS`.
 
 Never paste a session key into a chat. Store it only as a secret.
@@ -45,7 +45,7 @@ Never paste a session key into a chat. Store it only as a secret.
 filecoin login
 ```
 
-This makes a key, saves it on your machine, and opens the dashboard so you can approve it. By default it asks for `createDataSet`, `addPieces` and `schedulePieceRemovals`; add others with `--scopes`. Once you approve, `filecoin login --check` reports `Logged in on <network> as <your wallet> with <permissions>`. `filecoin status` shows when each permission expires.
+This makes a key, saves it on your machine, and opens the Pay Console so you can approve it. By default it asks for `createDataSet`, `addPieces` and `schedulePieceRemovals`, for 30 days; add others with `--scopes`, and change the expiry with `--days`. Once you approve, `filecoin login --check` reports `Logged in on <network> as <your wallet> with <permissions>`. `filecoin status` shows when each permission expires.
 {% endtab %}
 
 {% tab title="SDK" %}
@@ -80,11 +80,11 @@ const synapse = Synapse.create({
 
 ## Expiry
 
-Permissions expire. In the SDK the default is one hour. When a permission expires, approve the key again: run `filecoin login` again, or call `loginSync` again in the SDK.
+Permissions expire. The CLI default is 30 days, and the SDK default is one hour. When a permission expires, approve the key again: run `filecoin login` again, or call `loginSync` again in the SDK.
 
 ## Revoke a key
 
-* **Dashboard:** revoke it on the [Session keys page](https://poc.filecoin.cloud/dashboard/session-keys). This works for keys made by any tool.
+* **Pay Console:** revoke it on the [Session keys page](https://pay.filecoin.cloud/console/session-keys). This works for keys made by any tool.
 * **SDK:** `await SessionKey.revokeSync(rootClient, { address: sessionKey.address })`
 
 `filecoin logout` only deletes the key from your machine. The key stays approved until it expires or you revoke it.
