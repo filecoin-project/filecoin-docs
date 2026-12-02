@@ -28,6 +28,20 @@ Recommended outputs before proposing storage workflows:
 * CAR size and piece size
 * A durable retrieval URL or CID
 
+### <mark style="color:blue;">Encrypt private files</mark>
+
+Encrypt files before uploading them when their contents should be available only to selected users or services. Common examples include:
+
+* **User files:** private attachments, invoices, account exports and personal documents.
+* **Agent state:** conversation history, saved memory, task checkpoints and private tool results.
+* **Project data:** internal reports, contracts, unpublished datasets and confidential supporting records.
+
+Your application encrypts the file before passing it to the storage API. Providers can store the encrypted bytes and prove they hold them; reading the contents requires the decryption key. Keysmith provides wallet-derived key recovery and lets your application share access to individual files or collections.
+
+Keep data with different readers in separate encrypted files. Sharing the key to a single encrypted archive gives access to everything inside it.
+
+See [Encryption](../advanced/encryption/README.md) under Advanced for an upload and download example, recovery requirements, and instructions for sharing access.
+
 ### <mark style="color:blue;">Store large data with Filecoin Onchain Cloud</mark>
 
 Use the FOC stack for programmatic, verifiable storage at scale:
@@ -42,7 +56,7 @@ Use the FOC stack for programmatic, verifiable storage at scale:
 
 For smaller datasets and managed ingestion paths:
 
-* [Storage onramps overview](../../getting-started/how-storage-works/storage-onramps.md)
+* [Storage onramps overview](../../getting-started/choose-a-storage-option.md)
 * [Filecoin Pin getting started](filecoin-pin/getting-started.md)
 * [Lighthouse documentation](https://docs.lighthouse.storage/)
 
@@ -59,6 +73,6 @@ For actor-level deal status lookups and contract integration references:
 For incentive design and onboarding programs:
 
 * [Filecoin Data Onboarding](https://dataonboarding.filecoin.io/)
-* [Filecoin storage market basics](../../getting-started/what-is-filecoin/storage-market.md)
+* [Filecoin storage market basics](../../getting-started/choose-a-storage-option.md)
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/build/cookbook/store-data)
