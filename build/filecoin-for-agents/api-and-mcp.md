@@ -12,7 +12,9 @@ The interactive reference is at [`/docs`](https://api.filecoin.io/docs), and the
 
 ## Routes
 
-`GET /openapi.json` lists every route and its filters. The [MCP server](#mcp-server) has its own host, `https://mcp.filecoin.io`. `GET /health` reports the latest indexed block per network, and [`GET /get/{cid}`](#retrieval) redirects to where content can be retrieved. Every data route starts with the network, `/calibration/...` or `/mainnet/...`, and reads one of: indexer status, storage providers, data sets and their pieces, pieces by owner or PieceCID, Filecoin Pay rails and their settlements, and session keys and their history.
+Use [`GET /openapi.json`](https://api.filecoin.io/openapi.json) to discover the versioned data routes and their filters. These routes start with `/v1/calibration/...` or `/v1/mainnet/...` and cover indexer status, storage providers, data sets and their pieces, pieces by owner or PieceCID, Filecoin Pay rails and their settlements, and session keys and their history.
+
+[`GET /health`](https://api.filecoin.io/health) reports the latest indexed block per network. The OpenAPI document does not list this endpoint. [`GET /get/{cid}`](#retrieval) redirects to where content can be retrieved. The [MCP server](#mcp-server) uses a separate host, `https://mcp.filecoin.io`.
 
 Conventions:
 
