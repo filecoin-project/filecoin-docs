@@ -27,6 +27,7 @@ Or run it without installing: `npx -y filecoin`.
 
 * **Your wallet stays with you.** `filecoin login` makes a session key on your machine. You approve it in the [Filecoin Pay Console](https://pay.filecoin.cloud/console) from your wallet.
 * **The key can't move funds.** It can store and delete data. You fund storage yourself, from your wallet.
+* **The key stays on your machine.** `filecoin` saves it in a config file that only you can read. `filecoin logout` deletes it from your machine, but the key stays approved until it expires or you revoke it on the Pay Console's [Session keys page](https://pay.filecoin.cloud/console/session-keys).
 * **Two copies, two providers.** Each `put` stores two copies with two storage providers. If no second provider can take it, the `put` still succeeds with one copy.
 
 ## What you can do
@@ -39,7 +40,9 @@ Or run it without installing: `npx -y filecoin`.
 | `filecoin get` | Download a file or folder and check it | [Retrieve data](../warm-storage/retrieve-data.md) |
 | `filecoin ls`, `filecoin inspect` | List and inspect what you stored | [Manage data sets](../warm-storage/manage-data-sets.md) |
 | `filecoin delete` | Delete a file | [Manage data sets](../warm-storage/manage-data-sets.md) |
-| `filecoin operations resume` | Finish an interrupted `put` or `delete` | [Upload data](../warm-storage/upload-data.md) |
+| `filecoin operations resume` | Finish an interrupted `put` or `delete` | [Upload data](../warm-storage/upload-data.md#if-an-upload-is-interrupted) |
+| `filecoin doctor` | Show the network, endpoints and config folder in use | [Settings](#settings) |
+| `filecoin logout` | Delete the session key from this machine | [Delegate access with session keys](../warm-storage/delegate-access-with-session-keys.md#revoke-a-key) |
 
 ## Built for agents
 
@@ -57,7 +60,7 @@ See [Agents](../../core-concepts/filecoin-for-agents.md) to connect an agent.
 | `FILECOIN_SESSION_KEY`, `FILECOIN_ROOT_ADDRESS` | Use a session key and wallet address instead of `filecoin login`, for CI and cloud agents |
 | `FILECOIN_RPC_URL` | Use your own RPC endpoint |
 
-`filecoin doctor` shows which settings are in use and where each one came from.
+`filecoin doctor` shows which settings are in use and where each one came from. The [Filecoin CLI reference](../../reference/filecoin-cli.md) lists the rest, such as the config folder and the Pay Console and API addresses.
 
 ## Reference
 
