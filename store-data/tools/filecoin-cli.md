@@ -25,9 +25,9 @@ Or run it without installing: `npx -y filecoin`.
 
 ## How it works
 
-* **Your wallet stays with you.** `filecoin login` makes a session key on your machine. You approve it in the Filecoin dashboard from your wallet.
+* **Your wallet stays with you.** `filecoin login` makes a session key on your machine. You approve it in the [Filecoin Pay Console](https://pay.filecoin.cloud/console) from your wallet.
 * **The key can't move funds.** It can store and delete data. You fund storage yourself, from your wallet.
-* **One copy, one provider.** Each `put` stores one copy with one storage provider.
+* **Two copies, two providers.** Each `put` stores two copies with two storage providers. If no second provider can take it, the `put` still succeeds with one copy.
 
 ## What you can do
 
@@ -36,7 +36,7 @@ Or run it without installing: `npx -y filecoin`.
 | `filecoin login` | Make and approve a session key | [Delegate access with session keys](../warm-storage/delegate-access-with-session-keys.md) |
 | `filecoin status` | Show your funds, approvals and a funding link | [Fund storage](../warm-storage/fund-storage.md) |
 | `filecoin put` | Store a file or folder | [Upload data](../warm-storage/upload-data.md) |
-| `filecoin get` | Download and check a file | [Retrieve data](../warm-storage/retrieve-data.md) |
+| `filecoin get` | Download a file or folder and check it | [Retrieve data](../warm-storage/retrieve-data.md) |
 | `filecoin ls`, `filecoin inspect` | List and inspect what you stored | [Manage data sets](../warm-storage/manage-data-sets.md) |
 | `filecoin delete` | Delete a file | [Manage data sets](../warm-storage/manage-data-sets.md) |
 | `filecoin operations resume` | Finish an interrupted `put` or `delete` | [Upload data](../warm-storage/upload-data.md) |
