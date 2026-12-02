@@ -18,7 +18,7 @@ You need:
 
 | Token | Calibration testnet | Mainnet |
 | --- | --- | --- |
-| FIL | [Calibration faucet](https://faucet.calibnet.chainsafe-fil.io/funds.html) | Buy on an exchange, or bridge from another chain with [Squid Router](https://app.squidrouter.com) |
+| FIL | [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) | Buy on an exchange, or bridge from another chain with [Squid Router](https://app.squidrouter.com) |
 | USDFC | [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc) | Swap with [Squid Router](https://app.squidrouter.com), or mint it with FIL as collateral on [usdfc.net](https://app.usdfc.net) |
 
 Start on the Calibration testnet. Test tokens are free, and the CLI and SDK use Calibration unless you choose mainnet.
