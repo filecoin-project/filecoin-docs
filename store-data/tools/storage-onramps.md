@@ -31,7 +31,7 @@ See the [Fil One docs](https://docs.fil.one/) for the endpoint, SDKs and API ref
 
 Akave provides decentralized object storage and data lakes backed by Filecoin, with built-in encryption.
 
-See the [Akave docs](https://docs.akave.ai/).
+See the [Akave docs](https://docs.akave.xyz/).
 
 ## Lighthouse
 
@@ -39,7 +39,7 @@ See the [Akave docs](https://docs.akave.ai/).
 
 ## CID Gravity
 
-[CID Gravity](https://www.cidgravity.com/) is a web app for uploading files to Filecoin and IPFS.
+[CID Gravity](https://app.cidgravity.com/) is a web app for uploading files to Filecoin and IPFS.
 
 ## Not sure which to use?
 
