@@ -14,7 +14,7 @@ description: >-
 
 | Skill | What it does | Install | Status |
 | --- | --- | --- | --- |
-| [Filecoin Skill](../README.md) | Stores files with the Filecoin CLI and returns links to share | `npx skills add filecoin-project/agents` | Prototype |
+| [Filecoin Skill](../README.md) | Stores files with the Filecoin CLI and returns links to share | `npx skills add filecoin-project/agents --skill filecoin` | Prototype |
 | [`publish`](publish.md) | Publishes a file or folder with Filecoin Pin and returns an IPFS link | `npx skills add filecoin-project/filecoin-skills --skill publish` | Stable |
 | [`filecoin-pdp-agent`](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/filecoin-pdp-agent) | Sets up and runs a storage provider with Curio, with health and earnings checks, recovery, and upgrades | `npx skills add filecoin-project/filecoin-skills --skill filecoin-pdp-agent` | Preview |
 
