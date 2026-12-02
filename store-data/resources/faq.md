@@ -52,7 +52,7 @@ A group of your files kept by one provider. Each upload becomes a piece in a dat
 
 ### How many copies are kept?
 
-The Filecoin SDK and Filecoin Pin keep two copies with two providers by default. The Filecoin CLI keeps one.
+The Filecoin CLI, the Filecoin SDK and Filecoin Pin all keep two copies with two providers by default. If no second provider can take the data, the CLI still succeeds with one copy.
 
 ### Is my data private?
 
