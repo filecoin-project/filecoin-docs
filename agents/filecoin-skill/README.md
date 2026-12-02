@@ -68,7 +68,7 @@ codex plugin add filecoin@filecoin
 
 {% tab title="Other agents" %}
 ```sh
-npx skills add filecoin-project/agents
+npx skills add filecoin-project/agents --skill filecoin
 ```
 
 To install the copy that matches your installed CLI, run `filecoin skills install`. The command writes the skill to the current project. To install it for your user instead, add `--scope global`.
