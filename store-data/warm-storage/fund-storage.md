@@ -36,7 +36,7 @@ You don't have to work this out by hand. The CLI and SDK tell you how much to de
 Your agent never holds your wallet key, so you approve and pay yourself:
 
 1. Ask your agent to check your Filecoin account. It runs `filecoin status`.
-2. If the account needs funds, the agent gives you a funding link to the Filecoin dashboard, with the amount filled in.
+2. If the account needs funds, the agent gives you a funding link to the [Filecoin Pay Console](https://pay.filecoin.cloud/console), with the amount filled in.
 3. Open the link, connect your wallet, then approve the deposit and the Warm Storage service.
 {% endtab %}
 
@@ -47,7 +47,7 @@ Your agent never holds your wallet key, so you approve and pay yourself:
    filecoin status
    ```
 2. If it needs funds, `filecoin status` prints a funding link. Open it, connect your wallet, and approve the deposit and the Warm Storage service.
-3. Run `filecoin status` again to confirm. It shows `ready: yes` when the account can pay for a new upload.
+3. Run `filecoin status` again to confirm. The `health` line reads `healthy` when the account can pay for a new upload, `warning` when 14 days or less of funds are left, and `deficit` when the account owes debt or its funds are spent.
 {% endtab %}
 
 {% tab title="SDK" %}
@@ -86,7 +86,7 @@ Keep your private key in an environment variable, never in your code.
 
 You can withdraw funds that aren't locked. Locked funds stay in your account while you store data.
 
-* **Dashboard:** connect your wallet and withdraw your available funds.
+* **Pay Console:** connect your wallet and withdraw your available funds.
 * **SDK:**
 
   ```ts
