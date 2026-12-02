@@ -21,6 +21,7 @@ Also see [Mainnet RPCs](rpcs.md) and [Mainnet Explorers](explorers.md).
 
 ## Network parameters
 
+* Chain ID: `314`
 * Supported Sector Sizes: `32 GiB` and `64 GiB`
 * Consensus Miner Min Power: `10 TiB`
 * Epoch Duration Seconds: `30`
