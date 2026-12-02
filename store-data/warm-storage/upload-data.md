@@ -1,8 +1,8 @@
 ---
 description: >-
   Upload a file or folder to Filecoin Cloud warm storage and get back a
-  PieceCID and retrieval links; the SDK stores two copies on separate
-  providers by default.
+  PieceCID and retrieval links; the CLI and the SDK store two copies on
+  separate providers by default.
 ---
 
 # Upload data
@@ -25,12 +25,13 @@ description: >-
 
 {% tab title="CLI" %}
 ```sh
-filecoin put ./report.pdf          # a file, stored byte for byte
-filecoin put ./site                # a folder, packed into one CAR file
+filecoin put ./report.pdf          # a file, packed into a UnixFS CAR with its own root CID
+filecoin put ./report.pdf --raw    # a file, stored as its exact bytes
+filecoin put ./site                # a folder, packed into a UnixFS CAR
 filecoin put ./site --dry-run      # shows size, provider and cost; stores nothing
 ```
 
-`put` returns `urls.browser`, the link to share, and `urls.piece`, the exact stored bytes. Folders skip dotfiles and can't contain symlinks.
+`put` returns `urls.browser`, the link to share, and `urls.piece`, the exact stored bytes: the CAR, or the file itself with `--raw`. A file or folder stored as a CAR has a root CID that IPFS tools can fetch. `--raw` has no root CID, so use it only when a download of the stored piece must be the file itself. Packing skips dotfiles and can't include symlinks.
 {% endtab %}
 
 {% tab title="SDK" %}
@@ -63,7 +64,7 @@ The SDK stores two copies by default, with two different providers. Ask for more
 await synapse.storage.upload(data, { copies: 3 })
 ```
 
-The CLI stores one copy, with one provider.
+The CLI also stores two copies, with two providers. If no second provider can take the file, `put` still succeeds with one copy: the result's `requestedCopies` is 2, `resource.copies` lists the copies stored, and `copyFailures` lists each provider that failed and why.
 
 ## Keep uploads together
 
