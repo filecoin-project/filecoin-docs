@@ -34,13 +34,13 @@ The server is at `https://mcp.filecoin.io` and needs no sign-in. The [Filecoin p
 {% tabs %}
 {% tab title="Claude Code" %}
 ```sh
-claude mcp add --transport http filecoin-api https://mcp.filecoin.io
+claude mcp add --transport http filecoin https://mcp.filecoin.io
 ```
 {% endtab %}
 
 {% tab title="Codex" %}
 ```sh
-codex mcp add filecoin-api --url https://mcp.filecoin.io
+codex mcp add filecoin --url https://mcp.filecoin.io
 ```
 {% endtab %}
 
