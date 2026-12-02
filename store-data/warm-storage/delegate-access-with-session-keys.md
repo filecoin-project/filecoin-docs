@@ -38,6 +38,8 @@ No permission lets a session key move funds. You fund your account from your own
 2. In the agent's environment settings, add the key as the secret `FILECOIN_SESSION_KEY`, and your wallet address as `FILECOIN_ROOT_ADDRESS`.
 
 Never paste a session key into a chat. Store it only as a secret.
+
+A new session has no refs from earlier sessions. `filecoin ls` still lists what your wallet stores, and `filecoin get <root CID>` downloads it. See [Retrieve data](retrieve-data.md).
 {% endtab %}
 
 {% tab title="CLI" %}
