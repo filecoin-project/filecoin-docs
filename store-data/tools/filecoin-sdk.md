@@ -61,8 +61,8 @@ In the browser, connect the user's wallet instead of a private key.
 | --- | --- |
 | Upload size | 127 bytes to about 63.5 GiB |
 | Data set metadata | Up to 10 key-value pairs |
-| File (piece) metadata | Up to 5 key-value pairs |
-| Metadata keys and values | Keys up to 32 characters, values up to 128 |
+| File (piece) metadata | Up to 3 key-value pairs |
+| Metadata keys and values | Keys up to 32 characters, values up to 96 |
 
 ## Reference
 
