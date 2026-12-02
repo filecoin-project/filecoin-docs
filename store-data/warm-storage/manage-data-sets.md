@@ -63,6 +63,14 @@ filecoin delete res_… --yes
 ```
 
 The file's state becomes `removal_pending` until the provider removes it. Without `--yes`, the CLI asks you to confirm.
+
+What gets removed depends on what you name:
+
+* **A `res_…` ref** removes every copy of that file.
+* **A PieceCID or root CID** removes every copy your wallet pays for, including copies stored from another machine or by another tool.
+* **`<dataSetId>/<pieceId>`**, as `filecoin ls` prints it, removes that one copy.
+
+Add `--provider <id>` to remove only the copies on one provider. Add `--dry-run` to list the copies without signing anything. An agent without `--yes` gets a `confirmation_required` error, so it has to ask you first.
 {% endtab %}
 
 {% tab title="SDK" %}
