@@ -72,7 +72,11 @@ npx skills add filecoin-project/agents
 To install the copy that matches your installed CLI, run `filecoin skills install`. The command writes the skill to the current project. To install it for your user instead, add `--scope global`.
 {% endtab %}
 {% endtabs %}
- 
+
+{% hint style="info" %}
+If you already added the [MCP server](../mcp-server.md) on its own, remove it before you install the plugin. Otherwise the agent has two copies of its tools.
+{% endhint %}
+
 ## Use it
  
 Ask the agent to store a file, for example:
@@ -90,7 +94,7 @@ The first `filecoin login` asks you to approve the agent's key. If the account h
 | Platform | Recommended usage |
 | --- | --- |
 | Local, such as Claude Code, Codex, or Cursor | Install the plugin or skill, then approve the agent's access on its first run |
-| Cloud, such as a coding agent in a hosted sandbox | Its files are gone when the session ends, so it can't keep a key. Install the skill, and give the agent a session key as a secret. See [Delegate access with session keys](../../store-data/warm-storage/delegate-access-with-session-keys.md) |
+| Cloud, such as a coding agent in a hosted sandbox | Its files are gone when the session ends, so it can't keep a key. Install the skill, and give the agent a session key as a secret. See [Delegate access with session keys](../../store-data/warm-storage/delegate-access-with-session-keys.md). A new session can still find earlier uploads: see [Cloud agents and new sessions](filecoin-cli-agent-mode.md#cloud-agents-and-new-sessions) |
 | Browser agent | It can't run the skill, so it can't store data. It can open the links the agent sends and look up data on [PDP Explorer](https://pdp.filecoin.cloud) |
 | Chat app, such as Claude or ChatGPT | It can't run the skill. Add the read-only [MCP server](../mcp-server.md) to look up data |
  
