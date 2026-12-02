@@ -36,7 +36,7 @@ Some steps write to the blockchain, and the provider pays the transaction fee (g
 | Create a data set | $0.025 |
 | Add files | $0.008, plus $0.003 per file |
 | Delete files | $0.007 per request |
-| End a data set through the provider | $0.006 (free if you end it yourself) |
+| End a data set through the provider | $0.006 (no fee if you end it yourself, but you still pay gas in FIL) |
 
 These fees come from a refundable reserve of about 0.50 USDFC, held while the data set is active.
 
