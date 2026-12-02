@@ -15,7 +15,7 @@ There are various types of cryptocurrency wallets, including desktop, mobile, ha
 
 We do not provide technical support for any of these wallets. Please use caution when researching and using the wallets listed below. Wallets that have conducted third-party audits of their open-source code by a reputable security auditor are marked _recommended_ below.
 
-If you are already running your own lotus node, you can also [manage FIL wallets from the command line](https://lotus.filecoin.io/lotus/manage/manage-fil/).
+If you are already running your own lotus node, you can also [manage FIL wallets from the command line](https://lotus.filecoin.io/lotus/manage/manage-fil/). To use a Ledger hardware wallet, follow the [Lotus Ledger guide](https://lotus.filecoin.io/lotus/manage/ledger/). If you run [Lotus Lite](https://lotus.filecoin.io/lotus/install/lotus-lite/), set `LOTUS_WALLET_ENABLELEDGER=1` when starting the daemon to enable Ledger support.
 
 | Name                                                                                           | Description                                                                                       | Audited |
 | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------- |
