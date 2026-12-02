@@ -85,6 +85,8 @@ await synapse.storage.upload(data, {
   filecoin operations ls --incomplete
   filecoin operations resume op_…
   ```
+
+  Run the resume step the error gives you, not the original command, which would start a new paid operation. A resume skips the upload if the provider already has the piece, and it checks onchain whether the commit landed before it sends it again. It fails with `source_changed` if the source file changed. Ctrl+C also stops the work at the next step and returns the resume step.
 * **SDK:** `upload()` throws only when no copy was stored. Catch the error and try again.
 
 ## Next steps
