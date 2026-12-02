@@ -21,10 +21,16 @@ Agents without a shell, such as chat apps, can't download files. They can still 
 {% tab title="CLI" %}
 ```sh
 filecoin get res_… --output ./copy     # by the reference from filecoin put
+filecoin get bafy… --output ./copy     # or by the root CID
 filecoin get bafkzcib… --output ./copy # or by PieceCID
 ```
 
-`get` checks the bytes against the PieceCID, and unpacks folders. If the check fails, it keeps nothing and returns an error.
+What you get depends on what you ask for:
+
+* **A reference or root CID** returns the file or folder, unpacked. `get` checks every block against its CID as it writes. A new upload can fail with a retryable `not_found` for a few minutes, until the provider serves it.
+* **A PieceCID** returns the exact stored bytes, checked against the PieceCID. For a file or folder stored as a CAR, that is the CAR, saved as `<name>.car`.
+
+If a check fails, `get` keeps nothing and returns an error.
 {% endtab %}
 
 {% tab title="SDK" %}
@@ -40,8 +46,8 @@ The SDK finds which of your providers has the piece, downloads from the first on
 
 `filecoin put` returns two links:
 
-* `urls.browser`: the link to share. A browser shows a file directly, and opens a folder through [inbrowser.link](https://inbrowser.link).
-* `urls.piece`: the exact stored bytes.
+* `urls.browser`: the link to share. Content stored as a CAR, which is the default, opens through [inbrowser.link](https://inbrowser.link), which checks the blocks in the browser. A file stored with `--raw` shows directly in the browser.
+* `urls.piece`: the exact stored bytes: the CAR, or the file itself if you stored it with `--raw`.
 
 Both go through `api.filecoin.io/get/{cid}`, which sends you to a provider that has the content. A new upload's link can return "404 Not Found" for a short time, until the network has indexed it. `filecoin inspect res_… --check` tells you when the link works.
 
@@ -49,16 +55,17 @@ Both go through `api.filecoin.io/get/{cid}`, which sends you to a provider that 
 
 | Method | Retrieves | Checks the bytes? |
 | --- | --- | --- |
-| `filecoin get` | The file, or the folder unpacked | Yes, against the PieceCID (and the root CID for folders) |
+| `filecoin get` by reference or root CID | The file or folder, unpacked | Yes, every block against its CID |
+| `filecoin get` by PieceCID | The exact stored bytes | Yes, against the PieceCID |
 | SDK `download()` | The bytes | Yes, against the PieceCID |
-| A folder's `urls.browser` | The folder, in a browser | Yes, block by block in the browser |
-| A file's `urls.browser`, or `urls.piece` | The bytes | No |
+| `urls.browser` for content stored as a CAR | The file or folder, in a browser | Yes, block by block in the browser |
+| `urls.browser` for a `--raw` file, or `urls.piece` | The bytes | No |
 
 When the content must be exactly right, use `filecoin get` or the SDK. If you hand someone a link that checks nothing, tell them.
 
 ## Retrieve over IPFS
 
-Folders stored with the CLI, and content stored with Filecoin Pin, also have a root CID. Any IPFS tool or gateway can fetch them by that CID. See [Filecoin and IPFS](../../core-concepts/filecoin-and-ipfs.md).
+Files and folders stored with the CLI, unless you used `--raw`, and content stored with Filecoin Pin, also have a root CID. Any IPFS tool or gateway can fetch them by that CID. See [Filecoin and IPFS](../../core-concepts/filecoin-and-ipfs.md).
 
 ## Find what you stored
 
