@@ -1,13 +1,15 @@
 ---
 description: >-
   Every Filecoin Cloud provider proves it still holds your data each proving
-  period; a missed proof is recorded onchain, cuts that provider's pay, and
-  your second copy keeps the data available.
+  period; a missed proof is recorded onchain, earns that provider nothing for
+  that period, and your second copy keeps the data available.
 ---
 
 # Reliability and proofs
 
-**Every storage provider must prove, in every proving period, that it still has your data.** If a provider misses a proof, the miss is recorded onchain and the provider is paid less. Your data is stored twice by default, so the other provider still has it.
+**Every storage provider must prove, in every proving period, that it still has your data.** If a provider misses a proof, the miss is recorded onchain and the provider isn't paid for that period. Your data is stored twice by default, so the other provider still has it.
+
+Warm storage is proven with Proof of Data Possession (PDP), which this page describes. Cold storage is proven with Proof of Replication (PoRep). See [Proofs for cold storage](#proofs-for-cold-storage).
 
 ## How your data is protected
 
@@ -21,8 +23,8 @@ description: >-
 1. **A proving period starts.** The PDP Verifier picks random parts of your data to check. The randomness comes from drand, so the provider can't guess the parts in advance.
 2. **The provider must answer in time.** It sends a proof built from those parts before the proving window closes.
 3. **No valid proof means a fault.** The fault is recorded onchain against that provider and data set.
-4. **The provider is paid less.** The Warm Storage service reduces the payment for that period.
-5. **Repeated faults cost more.** The provider gets penalties, and after too many faults its payment rail is ended.
+4. **The provider isn't paid for that period.** When the payment rail settles, the Warm Storage service pays only for the periods that had a valid proof.
+5. **The miss stays on record.** Each missed period is emitted onchain as a `FaultRecord` event, so anyone can read a provider's history.
 6. **Your other copy is not affected.** You can still download your data from the other provider.
 
 ## Proofs for cold storage
