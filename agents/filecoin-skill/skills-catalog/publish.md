@@ -29,7 +29,7 @@ https://docs.filecoin.io/agents/filecoin-skill/skills-catalog/publish.md
 **Requirements**
 
 * Node.js 24 or newer
-* A wallet on Filecoin mainnet, with FIL for transaction fees and USDFC for storage. About 5 USDFC is enough to start. See [Wallets](../../../networks-and-tools/assets/wallets.md)
+* A wallet on Filecoin mainnet, with FIL for transaction fees and USDFC for storage. About 5 USDFC is enough to start. See [Wallets](../../../protocol/fil/wallets.md)
 * An agent that can run shell commands, such as Claude Code or Codex
 {% endhint %}
 
