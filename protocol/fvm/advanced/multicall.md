@@ -40,7 +40,7 @@ This example uses ethers.js v5 to read an ERC-20 balance for several addresses. 
 ```javascript
 const { ethers } = require("ethers");
 
-const provider = new ethers.providers.JsonRpcProvider("https://api.node.glif.io/rpc/v1");
+const provider = new ethers.providers.JsonRpcProvider("https://filecoin.chain.love/rpc/v1");
 const multicallAddress = "0xcA11bde05977b3631167028862bE2a173976CA11";
 const multicallAbi = [/* Multicall3 ABI */];
 const multicall = new ethers.Contract(multicallAddress, multicallAbi, provider);

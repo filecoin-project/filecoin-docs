@@ -68,7 +68,7 @@ You need a Chromium-based browser or Firefox with [MetaMask](https://metamask.io
 | Field | Mainnet | Calibration | Local testnet |
 | --- | --- | --- | --- |
 | Network name | `Filecoin` | `Filecoin Calibration testnet` | `Filecoin Local testnet` |
-| RPC URL | `https://api.node.glif.io/rpc/v1` | `https://api.calibration.node.glif.io/rpc/v1` | `http://localhost:1234/rpc/v1` |
+| RPC URL | `https://filecoin.chain.love/rpc/v1` | `https://calibration.filecoin.chain.love/rpc/v1` | `http://localhost:1234/rpc/v1` |
 | Chain ID | `314` | `314159` | `31415926` |
 | Currency symbol | `FIL` | `tFIL` | `tFIL` |
 

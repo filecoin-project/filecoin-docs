@@ -48,19 +48,19 @@ Most public endpoints guarantee only recent state: the latest 2,000 blocks, abou
 
 | Provider | HTTPS | WSS | Notes |
 | --- | --- | --- | --- |
-| [Chain.Love](https://filecoin.chain.love/rpc) | `https://filecoin.chain.love/rpc/v1` | See the [Chain.Love RPC page](https://filecoin.chain.love/rpc) | Read-only methods and `MpoolPush` |
+| [Chain.Love](https://filecoin.chain.love/rpc) | `https://filecoin.chain.love/rpc/v1` | `wss://filecoin.chain.love/ws/rpc/v1` | Read-only methods and `MpoolPush` |
 | [Ankr](https://www.ankr.com/rpc/filecoin) | `https://rpc.ankr.com/filecoin` | On request | All Filecoin and Eth methods, including `MpoolPush` |
 | [Chainup Cloud](https://cloud.chainup.com/) | `https://filecoin.chainup.net/rpc/v1` | `wss://filecoin.chainup.net/rpc/v1` | |
 | [Lava](https://www.lavanet.xyz/) | `https://filecoin.lava.build` | | All Filecoin and Eth methods, including `MpoolPush` |
 | [NOWNodes](https://nownodes.io/) | `https://fil.nownodes.io` | | Requires an API key |
 
-Glif also offers a [Lotus Lite node](../../storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md) endpoint. A lite node runs on low-end hardware and signs messages locally without a full node:
+Chain.Love also offers a [Lotus Lite node](../../storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md) endpoint. A lite node runs on low-end hardware and signs messages locally without a full node:
 
 ```shell
-FULLNODE_API_INFO=wss://wss.node.glif.io/apigw/lotus lotus daemon --lite
+FULLNODE_API_INFO=wss://filecoin.chain.love/ws lotus daemon --lite
 ```
 
-With a lite node, leave `/rpc/v1` off Glif's WebSocket address.
+With a lite node, leave `/rpc/v1` off Chain.Love's WebSocket address.
 
 ## Block explorers
 
@@ -74,7 +74,7 @@ None of these explorers is created or maintained by Protocol Labs or the Filecoi
 If you have access to a node, you can also query block data with JSON-RPC. This request returns the head [tipset](../concepts/blocks-and-tipsets.md):
 
 ```shell
-curl -X POST 'https://api.node.glif.io/rpc/v1' \
+curl -X POST 'https://filecoin.chain.love/rpc/v1' \
   --header 'Content-Type: application/json' \
   --data '{"jsonrpc":"2.0","method":"Filecoin.ChainHead","params":null,"id":1}' | jq
 ```

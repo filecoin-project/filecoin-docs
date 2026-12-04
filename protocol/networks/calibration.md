@@ -17,15 +17,15 @@ Chain ID: `314159`. It runs the same sector sizes (32 GiB and 64 GiB) and the EV
 | --- | --- |
 | Chain ID | `314159` |
 | Currency symbol | `tFIL` |
-| HTTPS RPC | `https://api.calibration.node.glif.io/rpc/v1` |
-| WebSocket RPC | `wss://wss.calibration.node.glif.io/apigw/lotus/rpc/v1` |
+| HTTPS RPC | `https://calibration.filecoin.chain.love/rpc/v1` |
+| WebSocket RPC | `wss://calibration.filecoin.chain.love/ws/rpc/v1` |
 
 To add it to MetaMask, see [Wallets](../fil/wallets.md#add-filecoin-to-metamask).
 
 To run a node, use a lite node for the fastest start:
 
 ```shell
-FULLNODE_API_INFO=wss://wss.calibration.node.glif.io/apigw/lotus lotus daemon --lite
+FULLNODE_API_INFO=wss://calibration.filecoin.chain.love/ws lotus daemon --lite
 ```
 
 Or run a full node from a snapshot. Download the [latest snapshot](https://forest-archive.chainsafe.dev/latest/calibnet/), then:
@@ -39,7 +39,7 @@ To check that an endpoint works:
 ```shell
 curl -X POST -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","method":"Filecoin.ChainHead","params":[],"id":1}' \
-  https://api.calibration.node.glif.io/rpc/v1
+  https://calibration.filecoin.chain.love/rpc/v1
 ```
 
 ## Get test FIL
@@ -90,14 +90,14 @@ Bootstrap peers are in the Lotus repository, at `build/bootstrap/calibnet.pi` on
 
 | Provider | Endpoints |
 | --- | --- |
-| [Chain.Love](https://calibration.filecoin.chain.love/rpc) | HTTPS `https://calibration.filecoin.chain.love/rpc/v1`. For WebSocket, see the [Chain.Love Calibration RPC page](https://calibration.filecoin.chain.love/rpc). |
+| [Chain.Love](https://calibration.filecoin.chain.love/rpc) | HTTPS `https://calibration.filecoin.chain.love/rpc/v1`. WebSocket `wss://calibration.filecoin.chain.love/ws/rpc/v1`. |
 | [Ankr](https://www.ankr.com/rpc/filecoin) | HTTPS `https://rpc.ankr.com/filecoin_testnet` |
 
 {% hint style="info" %}
 Public hosted endpoints guarantee only the latest 2,000 blocks.
 {% endhint %}
 
-With a Glif lite node, leave `/rpc/v1` off the WebSocket address.
+With a Chain.Love lite node, leave `/rpc/v1` off the WebSocket address.
 
 ## Resources
 

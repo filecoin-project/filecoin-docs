@@ -56,7 +56,7 @@ Nodes also offer Ethereum-compatible estimation:
 For example, to get the current priority fee on Calibration:
 
 ```shell
-curl -X POST 'https://api.calibration.node.glif.io/rpc/v1' \
+curl -X POST 'https://calibration.filecoin.chain.love/rpc/v1' \
   --header 'Content-Type: application/json' \
   --data '{"jsonrpc":"2.0","method":"eth_maxPriorityFeePerGas","params":null,"id":1}' | jq
 ```

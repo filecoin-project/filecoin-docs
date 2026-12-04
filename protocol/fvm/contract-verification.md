@@ -42,11 +42,11 @@ const config: HardhatUserConfig = {
   },
   networks: {
     filecoin: {
-      url: process.env.FILECOIN_RPC_URL ?? "https://api.node.glif.io/rpc/v1",
+      url: process.env.FILECOIN_RPC_URL ?? "https://filecoin.chain.love/rpc/v1",
       chainId: 314,
     },
     calibration: {
-      url: process.env.CALIBRATION_RPC_URL ?? "https://api.calibration.node.glif.io/rpc/v1",
+      url: process.env.CALIBRATION_RPC_URL ?? "https://calibration.filecoin.chain.love/rpc/v1",
       chainId: 314159,
     },
   },
@@ -125,8 +125,8 @@ It needs Node.js 20 or later and a compiled project. See the [`@fil-b/filfox-ver
 You need Foundry installed, and a Foundry project with the same `foundry.toml` settings that you deployed with. Set your RPC URLs:
 
 ```shell
-export FILECOIN_RPC_URL=https://api.node.glif.io/rpc/v1
-export CALIBRATION_RPC_URL=https://api.calibration.node.glif.io/rpc/v1
+export FILECOIN_RPC_URL=https://filecoin.chain.love/rpc/v1
+export CALIBRATION_RPC_URL=https://calibration.filecoin.chain.love/rpc/v1
 ```
 
 ### Blockscout
