@@ -89,7 +89,7 @@ Filecoin's performance is set mainly by its security parameters and proof constr
 * **Storing data.** After a deal is accepted, the client and provider fund the deal, the data transfers, and the provider publishes the deal onchain. For a small file this takes minutes, and the data transfer is usually the slowest part. The provider then seals the sector, which takes hours.
 * **Retrieving data.** If the provider keeps an unsealed copy, it can serve the data quickly. If it doesn't, it has to unseal the sector first, which takes about as long as sealing.
 
-Because of this, native Filecoin storage compares to warm or cold storage.
+Because of this, native Filecoin storage compares to warm or archival storage.
 
 > **Note:** These timings describe working with the network directly. If you store data through Filecoin Onchain Cloud (FOC), the service handles deals and onchain consensus in the background, so your upload can complete in seconds. See [Build a storage service](../../guides/build-a-storage-service.md).
 
