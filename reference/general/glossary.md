@@ -72,7 +72,7 @@ The term _Filecoin_ is used generically to refer to the Filecoin project, protoc
 
 ## Filecoin Cold Storage Service (FCSS)
 
-The cold storage service of [Filecoin Onchain Cloud](../../build/filecoin-onchain-cloud/README.md). Storage providers seal client datasets with [Proof-of-Replication](#proof-of-replication-porep) under deals matched by the [PoRep Market](#porep-market), with service-level terms the client sets. See [Filecoin Cold Storage Service](../../build/filecoin-onchain-cloud/fcss.md).
+The archival storage service of [Filecoin Onchain Cloud](../../build/filecoin-onchain-cloud/README.md). Storage providers seal client datasets with [Proof-of-Replication](#proof-of-replication-porep) under deals matched by the [PoRep Market](#porep-market), with service-level terms the client sets. See [Filecoin Cold Storage Service](../../build/filecoin-onchain-cloud/fcss.md).
 
 ## Filecoin Warm Storage Service (FWSS)
 

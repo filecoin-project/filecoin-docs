@@ -12,7 +12,7 @@ This guide helps you pick the right path based on what you want to build on File
 
 ### Store data on Filecoin
 
-Filecoin provides multiple storage paths depending on how much control you need. [Filecoin Onchain Cloud (FOC)](filecoin-onchain-cloud/README.md) is the recommended starting point. It provides a complete on-chain storage stack with warm storage through the [Synapse SDK](filecoin-onchain-cloud/synapse-quickstart.md), cold storage for large datasets through the [Filecoin Cold Storage Service](filecoin-onchain-cloud/fcss.md), cryptographic verification, and automated payments. If you prefer a managed service, [storage onramps](../getting-started/choose-a-storage-option.md) let you store data through simple APIs or web UIs without managing infrastructure. For operators who want to run their own PDP-enabled storage provider, see the [PDP setup guide](../storage-providers/pdp/README.md).
+Filecoin provides multiple storage paths depending on how much control you need. [Filecoin Onchain Cloud (FOC)](filecoin-onchain-cloud/README.md) is the recommended starting point. It provides a complete on-chain storage stack with warm storage through the [Synapse SDK](filecoin-onchain-cloud/synapse-quickstart.md), archival storage for large datasets through the [Filecoin Cold Storage Service](filecoin-onchain-cloud/fcss.md), cryptographic verification, and automated payments. If you prefer a managed service, [storage onramps](../getting-started/choose-a-storage-option.md) let you store data through simple APIs or web UIs without managing infrastructure. For operators who want to run their own PDP-enabled storage provider, see the [PDP setup guide](../storage-providers/pdp/README.md).
 
 | Path | Best for | Complexity |
 |------|----------|------------|
