@@ -12,7 +12,7 @@ This guide helps you pick the right path based on what you want to build on File
 
 ### Store data on Filecoin
 
-Filecoin provides multiple storage paths depending on how much control you need. [Filecoin Onchain Cloud (FOC)](filecoin-onchain-cloud/README.md) is the recommended starting point. It provides a complete on-chain storage stack with warm storage through the [Synapse SDK](filecoin-onchain-cloud/synapse-quickstart.md), cold storage for large datasets through the [Filecoin Cold Storage Service](filecoin-onchain-cloud/fcss.md), cryptographic verification, and automated payments. If you prefer a managed service, [storage onramps](../getting-started/choose-a-storage-option.md) let you store data through simple APIs or web UIs without managing infrastructure. For operators who want to run their own PDP-enabled storage provider, see the [PDP setup guide](../storage-providers/pdp/README.md).
+Filecoin provides multiple storage paths depending on how much control you need. [Filecoin Onchain Cloud (FOC)](filecoin-onchain-cloud/README.md) is the recommended starting point. It provides a complete on-chain storage stack with warm storage through the [Synapse SDK](filecoin-onchain-cloud/synapse-quickstart.md), archival storage for large datasets through the [Filecoin Cold Storage Service](filecoin-onchain-cloud/fcss.md), cryptographic verification, and automated payments. If you prefer a managed service, [storage onramps](../getting-started/choose-a-storage-option.md) let you store data through simple APIs or web UIs without managing infrastructure. For operators who want to run their own PDP-enabled storage provider, see the [PDP setup guide](../storage-providers/pdp/README.md).
 
 | Path | Best for | Complexity |
 |------|----------|------------|
@@ -39,10 +39,10 @@ After you have a working contract, Filecoin supports deeper integrations. [Oracl
 
 | Resource | Description |
 |----------|-------------|
-| [Networks](../networks-and-tools/networks/README.md) | Mainnet, Calibration testnet, and local development |
-| [Metamask setup](../networks-and-tools/assets/metamask-setup.md) | Connect your wallet to Filecoin |
-| [FEVM vs Ethereum](../core-concepts/filecoin-evm-runtime/difference-with-ethereum.md) | Key differences for Ethereum developers |
-| [How gas works](../core-concepts/filecoin-evm-runtime/how-gas-works.md) | Filecoin gas model for transaction planning |
+| [Networks](../protocol/networks/README.md) | Mainnet, Calibration testnet, and local development |
+| [Metamask setup](../protocol/fil/wallets.md) | Connect your wallet to Filecoin |
+| [FEVM vs Ethereum](../protocol/fvm/filecoin-evm-runtime.md) | Key differences for Ethereum developers |
+| [How gas works](../protocol/fvm/gas.md) | Filecoin gas model for transaction planning |
 | [Support](developing-contracts/support.md) | Where to get help |
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/build/getting-started)
