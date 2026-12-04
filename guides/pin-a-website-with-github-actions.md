@@ -105,7 +105,7 @@ jobs:
         with:
           path: dist
           walletPrivateKey: ${{ secrets.FILECOIN_WALLET_KEY }}
-          network: mainnet
+          network: mainnet   # set to calibration to test
           minRunwayDays: "30"
           maxBalance: "5"
 ```
