@@ -6,7 +6,7 @@ description: >-
 
 # Guides
 
-**Step-by-step guides for common things you build with Filecoin Cloud.** Each guide lists its requirements, the network and tokens it uses, how to fund your account, the steps, and how to fix common problems.
+**Step-by-step guides for common things you build with Filecoin Cloud.** Each guide lists what you need, the steps, and how to fix common problems.
 
 New to Filecoin Cloud? Start with the [Quickstart](../getting-started/quickstart.md).
 
