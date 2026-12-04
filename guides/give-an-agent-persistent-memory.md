@@ -80,17 +80,17 @@ Every save creates a new Root CID. The old ones stay stored, so you keep a histo
 ## Step 3: Load at the start of a session
 
 ```sh
-filecoin-pin get $(cat .memory-cid) ./restored
+filecoin-pin get $(cat .memory-cid) .
 ```
 
-`get` downloads the upload, checks every block against the CID, and decrypts it with your key.
+`get` downloads the upload, checks every block against the CID, decrypts it with your key, and restores the `./memory` folder. It never overwrites: if `./memory` already exists, rename it first.
 
 ## Step 4: Tell the agent to do it
 
 Add two rules to your agent's instructions file, such as `AGENTS.md` or `CLAUDE.md`:
 
 ```markdown
-- At the start of a session, run `filecoin-pin get $(cat .memory-cid) ./restored` and read the memory.
+- At the start of a session, if `.memory-cid` exists, rename any `./memory` folder, run `filecoin-pin get $(cat .memory-cid) .`, and read `./memory`.
 - At the end of a session, run `filecoin-pin add ./memory --encrypt` and write the new Root CID to `.memory-cid`.
 ```
 

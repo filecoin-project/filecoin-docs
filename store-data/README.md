@@ -1,7 +1,7 @@
 ---
 description: >-
   Filecoin Cloud is a programmable storage, retrieval and payments stack on
-  Filecoin: warm storage proven with PDP, cold storage proven with PoRep, paid
+  Filecoin: warm storage proven with PDP, archival storage proven with PoRep, paid
   in USDFC through Filecoin Pay.
 ---
 
@@ -12,20 +12,20 @@ description: >-
 ## What you get
 
 * **Warm storage** for data you read often. Providers keep it ready to download over HTTPS and prove they have it with Proof of Data Possession (PDP). The Filecoin SDK keeps two copies, with two different providers, by default.
-* **Cold storage** for large datasets you rarely read but must keep. Providers seal the data and prove it with Proof of Replication (PoRep).
+* **Archival storage** for large datasets you rarely read but must keep. Providers seal the data and prove it with Proof of Replication (PoRep).
 * **Payments with Filecoin Pay.** You deposit funds once. Filecoin Pay pays providers over time, while they keep proving.
 * **A record anyone can check.** Every proof and every payment is recorded onchain.
 * **Fast retrieval.** Download your data over HTTPS by its PieceCID. The CLI and SDK check that the bytes match what you stored.
 
-## Warm or cold storage?
+## Warm or archival storage?
 
-|  | Warm storage | Cold storage |
+|  | Warm storage | Archival storage |
 | --- | --- | --- |
 | Best for | App data, media, agent files, anything you read often | Archives, research and company datasets, backups, from 1 TiB |
 | How it's proven | PDP: providers answer random checks onchain | PoRep: providers seal a unique copy and prove it every day |
 | Copies | One or more; the SDK default is two | One or more, your choice |
 | Getting data back | Fast, over HTTPS | From the provider's unsealed copy |
-| Start with | [Upload data](warm-storage/upload-data.md) | [Cold storage for archival data](cold-storage/cold-storage-for-archival-data.md) |
+| Start with | [Upload data](warm-storage/upload-data.md) | [Archival storage](cold-storage/cold-storage-for-archival-data.md) |
 
 Not sure which one you need? See [Choose a storage option](../getting-started/choose-a-storage-option.md).
 

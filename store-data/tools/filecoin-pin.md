@@ -35,8 +35,8 @@ For how Filecoin and IPFS fit together, see [Filecoin and IPFS](../../core-conce
 | Way | Use it when |
 | --- | --- |
 | [Filecoin Pin CLI](../../reference/filecoin-pin-cli.md) | You want to pin from a terminal |
-| [GitHub Action](../../build/cookbook/filecoin-pin/github-action.md) | You want to pin a website or build output on every release |
-| `publish` agent skill | You want an AI agent to pin content for you |
+| [GitHub Action](../../guides/pin-a-website-with-github-actions.md) | You want to pin a website or build output on every release |
+| [`publish` agent skill](../../agents/filecoin-skill/skills-catalog/publish.md) | You want an AI agent to pin content for you |
 | [Demo app](https://github.com/filecoin-project/filecoin-pin-website) | You want a browser upload example to fork |
 
 ## Guides
@@ -44,11 +44,11 @@ For how Filecoin and IPFS fit together, see [Filecoin and IPFS](../../core-conce
 | Use case | Guide |
 | --- | --- |
 | Pin your first file from the terminal | [Pin your first file](../../build/cookbook/filecoin-pin/getting-started.md) |
-| Move content you already pinned elsewhere | [Migrate pinned data with ipfs2foc](../../build/cookbook/filecoin-pin/migrate-ipfs-pins/README.md) |
-| [Host a static website](../../guides/host-a-static-website.md) | Host a static website |
-| Pin a website on every release | [Pin a website with GitHub Actions](../../build/cookbook/filecoin-pin/github-action.md) |
+| Move content you already pinned elsewhere | [Migrate pinned data with ipfs2foc](../../guides/migrate-pinned-data-with-ipfs2foc.md) |
+| Host a static website | [Host a static website](../../guides/host-a-static-website.md) |
+| Pin a website on every release | [Pin a website with GitHub Actions](../../guides/pin-a-website-with-github-actions.md) |
 | Give an agent memory that persists between sessions | [Give an agent persistent memory](../../guides/give-an-agent-persistent-memory.md) |
-| Back an agent's onchain identity with stored metadata | [Register an agent with ERC-8004](../../build/cookbook/filecoin-pin/erc-8004-agent-registration.md) |
+| Back an agent's onchain identity with stored metadata | [Register an agent with ERC-8004](../../guides/register-an-agent-with-erc-8004.md) |
 
 ## Learn more
 

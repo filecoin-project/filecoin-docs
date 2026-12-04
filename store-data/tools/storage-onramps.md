@@ -25,7 +25,7 @@ Fil One is object storage that works like Amazon S3, backed by Filecoin. Point a
 
 Best for teams that want to switch from S3 without changing their code.
 
-See the [Fil One docs](https://docs.fil.one/) for the endpoint, SDKs and API reference.
+See the [Fil One docs](https://docs.filone.com) for the endpoint, SDKs and API reference.
 
 ## Akave
 

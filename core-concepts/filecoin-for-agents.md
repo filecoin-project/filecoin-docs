@@ -1,8 +1,8 @@
 ---
 description: >-
   How AI agents can use Filecoin Cloud (FC) for storage that is
-  persistent, portable, open, and verifiable, without a human in
-  the loop.
+  persistent, portable, open, and verifiable, with a session key
+  you approve once.
 ---
 
 # Filecoin for Agents
@@ -18,14 +18,14 @@ Agents forget. When a session ends, a tool gets swapped, or a vendor shuts down,
 * **Persistent.** Your agent's context, artifacts, and records survive the session, the tool, and the vendor. Nothing it learns or makes disappears when the window closes.
 * **Portable.** Move useful state across agents, models, frameworks, and teammates, including across org boundaries.
 * **Open.** Neutral infrastructure with exportable ownership and no lock-in of valuable agent state.
-* **Verifiable.** Underneath it all, the retrieved bytes are the written bytes. This isn't the pitch, it's the reason the pitch is credible, and it surfaces where it earns its keep: enterprise audit conversations.
+* **Verifiable.** The bytes you retrieve are the bytes you wrote, and you can check it.
 
 ## Filecoin for agentic use cases
 
 A few patterns come up often when agents use FC:
 
 * **Durable agent memory and outputs.** Agents that need to persist state, logs, or generated artifacts (files, datasets, reports) across restarts or across a fleet can pin them to Filecoin and keep a verifiable, addressable record of what they produced and when.
-* **Verifiable identity and provenance.** Agents that register a verifiable identity (for example, under [ERC-8004](https://eips.ethereum.org/EIPS/eip-8004)) can back that identity with metadata stored on Filecoin, so other agents or services can verify both who an agent is and that its declared capabilities/data haven't disappeared. See [Filecoin Pin for ERC-8004 Agents](../build/cookbook/filecoin-pin/erc-8004-agent-registration.md) for a full walkthrough.
+* **Verifiable identity and provenance.** Agents that register a verifiable identity (for example, under [ERC-8004](https://eips.ethereum.org/EIPS/eip-8004)) can back that identity with metadata stored on Filecoin, so other agents or services can verify both who an agent is and that its declared capabilities/data haven't disappeared. See [Register an agent with ERC-8004](../guides/register-an-agent-with-erc-8004.md) for a full walkthrough.
 * **IPFS-compatible by default.** If an agent (or the framework it's built on) already speaks IPFS, adding Filecoin persistence doesn't require new tooling. Content stays addressable by the same Content Identifier (CID).
 * **Paying as it goes.** Storage and other services can be funded once and drawn against automatically, instead of a human provisioning and paying upfront for each use.
 

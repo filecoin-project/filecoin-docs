@@ -9,7 +9,7 @@ description: >-
 
 **Every storage provider must prove, in every proving period, that it still has your data.** If a provider misses a proof, the miss is recorded onchain and the provider isn't paid for that period. Your data is stored twice by default, so the other provider still has it.
 
-Warm storage is proven with Proof of Data Possession (PDP), which this page describes. Cold storage is proven with Proof of Replication (PoRep). See [Proofs for cold storage](#proofs-for-cold-storage).
+Warm storage is proven with Proof of Data Possession (PDP), which this page describes. Archival storage is proven with Proof of Replication (PoRep). See [Proofs for archival storage](#proofs-for-archival-storage).
 
 ## How your data is protected
 
@@ -27,9 +27,9 @@ Warm storage is proven with Proof of Data Possession (PDP), which this page desc
 5. **The miss stays on record.** Each missed period is emitted onchain as a `FaultRecord` event, so anyone can read a provider's history.
 6. **Your other copy is not affected.** You can still download your data from the other provider.
 
-## Proofs for cold storage
+## Proofs for archival storage
 
-Cold storage uses different proofs. Providers seal a unique copy of your data with Proof of Replication (PoRep), then prove every day that they still store it with Proof of Spacetime. They are paid according to how well they meet the service levels in your deal. If a provider stops delivering, a repair moves your dataset to a new provider. See [Cold storage for archival data](../cold-storage/cold-storage-for-archival-data.md).
+Archival storage uses different proofs. Providers seal a unique copy of your data with Proof of Replication (PoRep), then prove every day that they still store it with Proof of Spacetime. They are paid according to how well they meet the service levels in your deal. If a provider stops delivering, a repair moves your dataset to a new provider. See [Archival storage](../cold-storage/cold-storage-for-archival-data.md).
 
 ## What you can do
 

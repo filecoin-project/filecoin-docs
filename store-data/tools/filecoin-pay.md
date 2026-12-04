@@ -41,7 +41,7 @@ Part of your deposit is locked to guarantee providers get paid, even if your acc
 ## Learn more
 
 * [Payments and runway](../../core-concepts/payments-and-runway.md): how rails, lockup and settlement work.
-* [Filecoin Pay contract](../../reference/contracts.md).
+* [Filecoin Pay contract](../../reference/contracts/filecoin-pay.md).
 * [Source on GitHub](https://github.com/FilOzone/filecoin-pay).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/tools/filecoin-pay)

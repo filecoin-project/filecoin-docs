@@ -27,10 +27,6 @@ description: >-
 
 A cloud agent loses its key when its session ends. Give it a key as a secret instead. See [Delegate access with session keys](../store-data/warm-storage/delegate-access-with-session-keys.md).
 
-{% hint style="warning" %}
-**Beta.** The Filecoin Pay Console is in beta. Check each transaction in your wallet before you confirm it.
-{% endhint %}
-
 ## Fund the account
 
 You make the deposit, not the agent. See [Fund storage](../store-data/warm-storage/fund-storage.md). When funds run low, `filecoin status` reports it and uploads fail with `insufficient_funds`. Both give the agent a funding link to send you. See [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).

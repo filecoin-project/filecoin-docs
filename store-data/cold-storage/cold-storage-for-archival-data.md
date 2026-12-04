@@ -4,13 +4,13 @@ description: >-
   for the long term.
 ---
 
-# Cold storage for archival data
+# Archival storage
 
 **The Filecoin Cold Storage Service (FCSS) keeps large datasets, from 1 TiB, for the long term.** Each dataset is stored as sealed copies with separate storage providers, under a deal whose terms you set: how long, what price, and how quickly data must be retrievable. Providers are paid in USDFC only while they meet those terms.
 
 ## When to use it
 
-Use cold storage when you need:
+Use archival storage when you need:
 
 * **Long-term storage** of a large dataset that you rarely read, such as research data, media archives or backups.
 * **Service levels you can enforce,** written into an onchain deal rather than a vendor's promise.
@@ -20,7 +20,7 @@ For data your app reads often, use [warm storage](../warm-storage/upload-data.md
 
 ## How it works
 
-1. **Prepare the dataset.** Pack your files into CAR files, called pieces, with a manifest that lists them. The FCSS client app and the `fcss-client` agent skill do this for you. If the data is sensitive, encrypt the files before you pack them: the pieces sit in a public bucket before any private deal exists.
+1. **Prepare the dataset.** Pack your files into CAR files, called pieces, with a manifest that lists them. The `fcss-client` agent skill does this for you, and the client app links to the same guide. If the data is sensitive, encrypt the files before you pack them: the pieces sit in a public bucket before any private deal exists.
 2. **Publish the pieces.** Upload the pieces and the manifest to storage you control, such as an S3, Cloudflare R2 or Google Cloud Storage bucket, so providers can download them.
 3. **Propose a deal.** Propose a deal on the [PoRep Market](https://github.com/fidlabs/porep-market) with your terms. The market matches it to providers that meet them.
 4. **Fund the deal.** Deposit USDFC in Filecoin Pay, and allocate DataCap for the data.
@@ -29,7 +29,7 @@ For data your app reads often, use [warm storage](../warm-storage/upload-data.md
 
 ## Store a dataset
 
-Cold storage runs on Filecoin mainnet, so every step spends real FIL and USDFC.
+Archival storage runs on Filecoin mainnet, so every step spends real FIL and USDFC.
 
 You need:
 

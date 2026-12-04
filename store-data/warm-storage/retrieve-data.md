@@ -69,8 +69,8 @@ Files and folders stored with the CLI, unless you used `--raw`, and content stor
 
 ## Find what you stored
 
-* `filecoin ls` lists what you stored from this machine. A new machine starts with an empty list, but your data is still on Filecoin.
-* To list everything your wallet stored, use the MCP tool `list_pieces` with your wallet as `owner`, or `GET /{network}/pieces?owner=<wallet>` on [api.filecoin.io](https://api.filecoin.io/docs).
+* `filecoin ls` lists everything your wallet stores, including uploads from other machines.
+* Without the CLI, use the MCP tool `list_pieces` with your wallet as `owner`, or `GET /{network}/pieces?owner=<wallet>` on [api.filecoin.io](https://api.filecoin.io/docs).
 * To look up one data set, provider or PieceCID, use [PDP Explorer](https://pdp.filecoin.cloud).
 
 ## Next steps

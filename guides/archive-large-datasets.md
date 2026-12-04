@@ -11,7 +11,7 @@ description: >-
 
 {% code overflow="wrap" %}
 ```text
-Help me archive a large dataset with Filecoin cold storage by following this page:
+Help me archive a large dataset with Filecoin archival storage by following this page:
 https://docs.filecoin.io/guides/archive-large-datasets.md
 
 1. This guide runs on mainnet and spends real tokens. Tell me the cost before each paid step.
@@ -31,16 +31,15 @@ https://docs.filecoin.io/guides/archive-large-datasets.md
 
 ## Networks and tokens
 
-FCSS runs on mainnet only. Every step spends real tokens. Calibration is for testing only. Don't keep anything there that you need.
+FCSS runs on mainnet only. Every step spends real tokens.
 
 | Network | FIL, for transaction fees | USDFC, for storage |
 | --- | --- | --- |
-| Calibration testnet | Free from the [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) | Free from the [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc) |
 | Mainnet | Buy on an exchange, or bridge with [Squid Router](https://app.squidrouter.com) | Swap with [Squid Router](https://app.squidrouter.com), or mint on [usdfc.net](https://app.usdfc.net) |
 
 ## Fund your account
 
-FCSS deals are paid in USDFC through Filecoin Pay. How you deposit depends on the way you store: the client app, the agent skill, or the CLI. See [Cold storage for archival data](../store-data/cold-storage/cold-storage-for-archival-data.md).
+FCSS deals are paid in USDFC through Filecoin Pay. How you deposit depends on the way you store: the client app, the agent skill, or the CLI. See [Archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md).
 
 ## Step 1: Decide your terms
 
@@ -52,11 +51,11 @@ FCSS deals are paid in USDFC through Filecoin Pay. How you deposit depends on th
 | IPNI indexing | Whether the data is findable by CID |
 | Access | Public, or private to you and wallets you approve |
 
-See [Pricing](../store-data/overview/pricing.md) for cold storage prices.
+See [Pricing](../store-data/overview/pricing.md) for archival storage prices.
 
 ## Step 2: Store the dataset
 
-Pick one way, then follow its steps in [Cold storage for archival data](../store-data/cold-storage/cold-storage-for-archival-data.md):
+Pick one way, then follow its steps in [Archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md):
 
 | Way | Best for |
 | --- | --- |
@@ -87,11 +86,11 @@ Pieces are free or paid. Add `--dry-run` to see prices first. With the client ap
 | A deal isn't `ACTIVE` | Wait for the provider to seal and prove it. Check its state with `client get-deals` |
 | A provider stops meeting its terms | Start a repair from the client app or the CLI |
 
-For other errors, see [Cold storage for archival data](../store-data/cold-storage/cold-storage-for-archival-data.md).
+For other errors, see [Archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md).
 
 ## Next steps
 
-* [Cold storage for archival data](../store-data/cold-storage/cold-storage-for-archival-data.md)
+* [Archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md)
 * [Keep immutable, auditable records](keep-immutable-auditable-records.md)
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/archive-large-datasets)

@@ -1,7 +1,7 @@
 ---
 description: >-
   Filecoin Onchain Cloud is a programmable storage, retrieval, and payments
-  stack built on Filecoin, with a warm storage service and a cold storage
+  stack built on Filecoin, with a warm storage service and an archival storage
   service.
 ---
 
@@ -16,7 +16,7 @@ Both services pay storage providers through Filecoin Pay, in USDFC, on on-chain 
 
 ## Choose a service
 
-| | **Warm storage (FWSS)** | **Cold storage (FCSS)** |
+| | **Warm storage (FWSS)** | **Archival storage (FCSS)** |
 | --- | --- | --- |
 | **Best for** | Application data, media, agent artifacts, anything read often | Archives, research and enterprise datasets, backups, from 1 TiB up |
 | **Proof** | PDP: providers answer random on-chain challenges on the stored data | PoRep and Proof of Spacetime: providers seal a unique replica and prove it every day |
@@ -49,7 +49,7 @@ If you only need a managed IPFS pinning-style workflow, start with [Filecoin Pin
 | Filecoin Pin | You want a CLI or API path for pinning IPFS-compatible content to Filecoin-backed storage. | [Filecoin Pin](../cookbook/filecoin-pin/README.md) |
 | FCSS | You have a dataset of 1 TiB or more to preserve, and want to onboard it with a CLI, a web app, or an AI agent. | [Filecoin Cold Storage Service](fcss.md) |
 | Warm storage provider | You want to sell FWSS storage from your own hardware (≈5 min Docker setup). | [Run a PDP provider](../../storage-providers/pdp/install-and-run-pdp.md) · [Curio-PDP](https://docs.curiostorage.org/getting-started/curio-pdp) |
-| Cold storage provider | You run, or plan to run, a PoRep sealing cluster and want FCSS deals. | [Path D of the storage provider quickstart](../../storage-providers/agent-quickstart.md#path-d) |
+| Archival storage provider | You run, or plan to run, a PoRep sealing cluster and want FCSS deals. | [Path D of the storage provider quickstart](../../storage-providers/agent-quickstart.md#path-d) |
 | Full FOC docs | You need the complete FOC guides, API reference, architecture, pricing, or contract references. | [docs.filecoin.cloud](https://docs.filecoin.cloud/) |
 
 ## Learn more
@@ -64,6 +64,6 @@ The FOC documentation is the source of truth for detailed warm storage docs, pri
 * [Synapse SDK guide](https://docs.filecoin.cloud/developer-guides/synapse)
 * [Contract addresses](https://docs.filecoin.cloud/resources/contracts)
 
-For cold storage, see [Filecoin Cold Storage Service](fcss.md), the [PoRep Market contracts](https://github.com/fidlabs/porep-market), and the [PoRep Market CLI](https://github.com/fidlabs/filecoin-porep-market-tooling).
+For archival storage, see [Filecoin Cold Storage Service](fcss.md), the [PoRep Market contracts](https://github.com/fidlabs/porep-market), and the [PoRep Market CLI](https://github.com/fidlabs/filecoin-porep-market-tooling).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/build/filecoin-onchain-cloud)

@@ -30,7 +30,7 @@ Include what you ran, the network (mainnet or Calibration), and the full error.
 
 ## Talk to sales
 
-For enterprise storage, large datasets or storage platforms, [talk to sales](https://filecoin.cloud).
+For enterprise storage, large datasets or storage platforms, [talk to sales](https://filecoin.io).
 
 ## Report a security issue
 

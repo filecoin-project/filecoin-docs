@@ -36,7 +36,7 @@ import { Synapse, mainnet } from "@filoz/synapse-sdk"
 import { privateKeyToAccount } from "viem/accounts"
 
 const synapse = Synapse.create({
-  account: privateKeyToAccount(process.env.PRIVATE_KEY),
+  account: privateKeyToAccount(process.env.PRIVATE_KEY as `0x${string}`),
   source: "my-app",   // names your app in the data set metadata
   chain: mainnet,     // leave out to use the Calibration testnet
 })
