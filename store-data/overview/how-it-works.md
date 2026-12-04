@@ -38,7 +38,7 @@ To go deeper, read [Data sets and pieces](../../core-concepts/data-sets-and-piec
 
 ## Built on open contracts
 
-The contracts run on the Filecoin Virtual Machine (FVM), so anyone can read them or build on them. A storage platform, for example, can use Filecoin Pay to charge its own customers. To build on them, start with [FVM](../../core-concepts/filecoin-virtual-machine/README.md), then find the contract addresses in [Contracts](../../reference/contracts.md).
+The contracts run on the Filecoin Virtual Machine (FVM), so anyone can read them or build on them. A storage platform, for example, can use Filecoin Pay to charge its own customers. To build on them, start with [FVM](../../core-concepts/filecoin-virtual-machine/README.md), then find the contract addresses in [Contract addresses](../../reference/contracts/addresses.md).
 
 ## Next steps
 
