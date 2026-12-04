@@ -91,7 +91,7 @@ Look up your wallet in [Filecoin Pay Explorer](https://pay.filecoin.cloud) to se
 
 * **Keep it funded.** Records stay stored while your balance pays for them. See [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).
 * **No write-once lock.** The data owner can schedule a record for removal, so Filecoin can prove a record is unchanged but can't promise it stays. If a regulation needs a retention lock, such as write-once storage, check whether [Fil One's Object Lock](https://docs.filone.com) meets it.
-* **Large, rarely read archives** may fit cold storage better. See [Archive large datasets](archive-large-datasets.md).
+* **Large, rarely read archives** may fit archival storage better. See [Archive large datasets](archive-large-datasets.md).
 
 ## Troubleshooting
 

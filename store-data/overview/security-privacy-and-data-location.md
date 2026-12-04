@@ -12,7 +12,7 @@ description: >-
 ## Who can read your data
 
 * **Warm storage.** Providers serve your files over HTTPS to anyone who has the PieceCID. Links are not secret. Providers can also read what they store.
-* **Cold storage.** Each deal is public or private. Anyone can retrieve a public deal's data. Only you, and wallets you approve, can retrieve a private deal's data.
+* **Archival storage.** Each deal is public or private. Anyone can retrieve a public deal's data. Only you, and wallets you approve, can retrieve a private deal's data.
 
 If your data is sensitive, encrypt it first.
 
@@ -46,7 +46,7 @@ You can delete one file or a whole data set. The provider records each deletion 
 | Question | Answer |
 | --- | --- |
 | Does Filecoin Cloud encrypt my data? | No. Encrypt it before you upload. |
-| Who can download my data? | Anyone with its ID, for warm storage. Only you, for a private cold storage deal. |
+| Who can download my data? | Anyone with its ID, for warm storage. Only you, for a private archival storage deal. |
 | Can I keep data in one region? | Yes, by choosing providers in that region. |
 | Can I audit storage and payments? | Yes. Every proof and payment is onchain. |
 | What about certifications and contracts? | [Talk to sales](https://filecoin.cloud). |

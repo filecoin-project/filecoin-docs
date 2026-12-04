@@ -55,7 +55,7 @@
 * [Manage data sets](store-data/warm-storage/manage-data-sets.md)
 * [Monitor balance and proofs](store-data/warm-storage/monitor-balance-and-proofs.md)
 * [Delegate access with session keys](store-data/warm-storage/delegate-access-with-session-keys.md)
-* [Cold storage for archival data](store-data/cold-storage/cold-storage-for-archival-data.md)
+* [Archival storage](store-data/cold-storage/cold-storage-for-archival-data.md)
 * [Filecoin SDK](store-data/tools/filecoin-sdk.md)
 * [Filecoin CLI](store-data/tools/filecoin-cli.md)
 * [Filecoin Pin](store-data/tools/filecoin-pin.md)

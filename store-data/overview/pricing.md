@@ -58,9 +58,9 @@ Your deposit isn't spent all at once. It must always cover 30 days of storage at
 * **Agent and CLI:** `filecoin put ./path --dry-run` shows the cost and stores nothing.
 * **SDK:** `synapse.storage.prepare({ pieceSizes })` returns the deposit you need and your monthly rate.
 
-## Cold storage pricing
+## Archival storage pricing
 
-Cold storage has one price per TiB per month, for a term of at least 6 months. Retrieval is charged per TiB, with one free full retrieval of your dataset a year. Proofs are always free. See the [FCSS client app](https://clients.fcss.fidl.tech/#pricing) for current prices.
+Archival storage has one price per TiB per month, for a term of at least 6 months. Retrieval is charged per TiB, with one free full retrieval of your dataset a year. Proofs are always free. See the [FCSS client app](https://clients.fcss.fidl.tech/#pricing) for current prices.
 
 ## Learn more
 

@@ -1,8 +1,8 @@
 ---
 description: >-
   One page covering everything you need to start providing storage on Filecoin:
-  as a PDP service provider, a consensus miner, both on one Curio cluster, or a
-  cold storage (FCSS) provider.
+  as a PDP service provider, a consensus miner, both on one Curio cluster, or an
+  archival storage (FCSS) provider.
 keywords: "become storage provider, Filecoin storage provider quickstart, PDP service provider, Curio-PDP, Filecoin miner, consensus miner, Curio, Lotus, FWSS, FCSS, Filecoin Cold Storage Service, PoRep Market, Filecoin Onchain Cloud"
 ---
 
@@ -27,7 +27,7 @@ Read the whole page before you start. Then:
 
 This page walks you through becoming a Filecoin storage provider, from choosing a path to running your first proofs. It is optimized for agents, but a human should be able to follow, if you have read [Plan Your Filecoin Storage Provider Business](getting-started.md). It's written so that a person or an AI agent can follow it from top to bottom without needing any other page.
 
-There are three kinds of storage you can provide on Filecoin today: warm storage for the Filecoin Warm Storage Service (FWSS), proven with PDP; consensus mining, sealed with PoRep; and cold storage for the Filecoin Cold Storage Service (FCSS), which seals client datasets with PoRep on a consensus-mining cluster. Both FWSS and FCSS are part of Filecoin Onchain Cloud. This page has four paths. Pick one before you buy hardware, because they need very different machines, amounts of capital, and skills.
+There are three kinds of storage you can provide on Filecoin today: warm storage for the Filecoin Warm Storage Service (FWSS), proven with PDP; consensus mining, sealed with PoRep; and archival storage for the Filecoin Cold Storage Service (FCSS), which seals client datasets with PoRep on a consensus-mining cluster. Both FWSS and FCSS are part of Filecoin Onchain Cloud. This page has four paths. Pick one before you buy hardware, because they need very different machines, amounts of capital, and skills.
 
 ## Choose your path
 
@@ -313,7 +313,7 @@ cd ~/curio/cmd/pdptool && go build .   # use the path where you cloned Curio in 
 
 A consensus miner (the traditional Filecoin storage provider) commits storage to the network in **sectors**. Each sector is 32 GiB or 64 GiB of data, or empty "committed capacity," sealed with Proof of Replication. The sectors you prove give you **storage power**. Every 30-second epoch, the network elects miners in proportion to their power to produce blocks and earn **block rewards**.
 
-A PoRep-backed provider can also earn Filecoin Onchain Cloud (FOC) service revenue on the same cluster: sealed cold storage deals from FCSS (see [Path D](#path-d)), or PDP warm storage deals (see [Path C](#path-c)).
+A PoRep-backed provider can also earn Filecoin Onchain Cloud (FOC) service revenue on the same cluster: sealed archival storage deals from FCSS (see [Path D](#path-d)), or PDP warm storage deals (see [Path C](#path-c)).
 
 You'll run three pieces of software:
 
@@ -755,7 +755,7 @@ Then register with FWSS in the GUI's **PDP** page. The fields and suggested valu
 
 ## Path D: Cold Storage Service (FCSS) <a href="#path-d" id="path-d"></a>
 
-This path is for operators who run a consensus-mining Curio cluster (Path B) and want sealed client datasets from the Filecoin Cold Storage Service (FCSS), the cold storage service of Filecoin Onchain Cloud.
+This path is for operators who run a consensus-mining Curio cluster (Path B) and want sealed client datasets from the Filecoin Cold Storage Service (FCSS), the archival storage service of Filecoin Onchain Cloud.
 
 **How FCSS deals work.** A client prepares a dataset, publishes its pieces and a manifest, and proposes a deal on the PoRep Market with its terms: duration, price, retrievability, bandwidth, latency, and IPNI indexing. The market matches the deal to a provider offer that meets those terms. You download the pieces, seal them, and claim the deal's DataCap allocations. While the deal is active, an oracle records your service-level indicators on chain, and Filecoin Pay pays you in USDFC according to how well you meet the deal's terms. See [Filecoin Cold Storage Service](../build/filecoin-onchain-cloud/fcss.md) for the client side.
 

@@ -25,20 +25,20 @@ Yes. Storage providers' proofs are recorded onchain, so you, or an auditor, can 
 With independent storage providers. See [Security, privacy and data location](../../store-data/overview/security-privacy-and-data-location.md) for how providers are chosen and where they operate.
 
 **What will it cost?**
-Warm storage has a fixed price per TiB per month. Cold storage has a price per TiB per month for a term of 6 months or more. See [Pricing](../../store-data/overview/pricing.md).
+Warm storage has a fixed price per TiB per month. Archival storage has a price per TiB per month for a term of 6 months or more. See [Pricing](../../store-data/overview/pricing.md).
 
 **Is there lock-in?**
-Your data is addressed by its content and stored with independent providers, and you can retrieve it at any time. Warm storage is paid as you go, with 30 days of payment held as a guarantee. Cold storage deals run for the term you set.
+Your data is addressed by its content and stored with independent providers, and you can retrieve it at any time. Warm storage is paid as you go, with 30 days of payment held as a guarantee. Archival storage deals run for the term you set.
 
 **Is our data encrypted?**
-Filecoin doesn't encrypt your data for you, so encrypt sensitive data before you upload it. Cold storage deals can also be private, so only you and the wallets you authorize can retrieve the data. See [Security, privacy and data location](../../store-data/overview/security-privacy-and-data-location.md).
+Filecoin doesn't encrypt your data for you, so encrypt sensitive data before you upload it. Archival storage deals can also be private, so only you and the wallets you authorize can retrieve the data. See [Security, privacy and data location](../../store-data/overview/security-privacy-and-data-location.md).
 
 **Does it work with the tools we use?**
 Fil One works with any S3 SDK or tool. Filecoin Cloud has a TypeScript SDK and command-line tools.
 
 ## Start here
 
-* [Choose a storage option](../choose-a-storage-option.md): compare warm storage, cold storage, and Fil One.
+* [Choose a storage option](../choose-a-storage-option.md): compare warm storage, archival storage, and Fil One.
 * [Filecoin Cold Storage Service](../../store-data/cold-storage/cold-storage-for-archival-data.md): preserve datasets of 1 TiB or more.
 
 ## Talk to sales

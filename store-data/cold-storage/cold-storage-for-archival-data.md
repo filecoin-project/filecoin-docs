@@ -4,13 +4,13 @@ description: >-
   for the long term.
 ---
 
-# Cold storage for archival data
+# Archival storage
 
 **The Filecoin Cold Storage Service (FCSS) keeps large datasets, from 1 TiB, for the long term.** Each dataset is stored as sealed copies with separate storage providers, under a deal whose terms you set: how long, what price, and how quickly data must be retrievable. Providers are paid in USDFC only while they meet those terms.
 
 ## When to use it
 
-Use cold storage when you need:
+Use archival storage when you need:
 
 * **Long-term storage** of a large dataset that you rarely read, such as research data, media archives or backups.
 * **Service levels you can enforce,** written into an onchain deal rather than a vendor's promise.
@@ -29,7 +29,7 @@ For data your app reads often, use [warm storage](../warm-storage/upload-data.md
 
 ## Store a dataset
 
-Cold storage runs on Filecoin mainnet, so every step spends real FIL and USDFC.
+Archival storage runs on Filecoin mainnet, so every step spends real FIL and USDFC.
 
 You need:
 

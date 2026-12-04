@@ -37,7 +37,7 @@ Use [Lassie](https://github.com/filecoin-project/lassie) for CID-based retrieval
 ## Where to go next
 
 - [Filecoin Onchain Cloud retrieval](https://docs.filecoin.cloud/core-concepts/retrieval/) covers retrieval for data stored through Filecoin Onchain Cloud.
-- [FCSS retrieval](../../build/filecoin-onchain-cloud/fcss.md#retrieve-a-dataset) covers free and paid retrieval of cold storage datasets.
+- [FCSS retrieval](../../build/filecoin-onchain-cloud/fcss.md#retrieve-a-dataset) covers free and paid retrieval of archival storage datasets.
 - [Fil One docs](https://docs.fil.one/) cover retrieval through S3-compatible object storage APIs.
 - [Basic retrieval](../how-retrieval-works/basic-retrieval.md) covers fetching CID-addressed data with Lassie.
 - [Serving retrievals](../how-retrieval-works/serving-retrievals.md) explains provider advertisements, IPNI, and retrieval protocols.

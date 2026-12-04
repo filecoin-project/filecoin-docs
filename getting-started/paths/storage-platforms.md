@@ -19,7 +19,7 @@ description: >-
 ## Common questions
 
 **What volume can Filecoin handle?**
-Warm storage spreads data across independent providers, and cold storage is built for datasets of 1 TiB and up. For large deployments, [talk to sales](TALK_TO_SALES_LINK).
+Warm storage spreads data across independent providers, and archival storage is built for datasets of 1 TiB and up. For large deployments, [talk to sales](TALK_TO_SALES_LINK).
 
 **What does egress cost?**
 Downloading directly from a warm storage provider over HTTP has no egress charge. See [Retrieval and CDN](../../core-concepts/retrieval-and-cdn.md).
@@ -28,7 +28,7 @@ Downloading directly from a warm storage provider over HTTP has no egress charge
 See [Select providers by region](../../guides/select-providers-by-region.md).
 
 **What happens to our service if a provider fails a proof?**
-In warm storage, a provider isn't paid for a period it fails to prove, and the data stays available from the second copy. In cold storage, payments follow the deal's service levels, and a repair can move the dataset to a new provider. See [Reliability and proofs](../../store-data/overview/reliability-and-proofs.md).
+In warm storage, a provider isn't paid for a period it fails to prove, and the data stays available from the second copy. In archival storage, payments follow the deal's service levels, and a repair can move the dataset to a new provider. See [Reliability and proofs](../../store-data/overview/reliability-and-proofs.md).
 
 ## Start here
 
