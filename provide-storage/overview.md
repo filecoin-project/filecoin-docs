@@ -49,7 +49,7 @@ For archival storage, your size depends on your sealing cluster and the datasets
 
 Ask in the Filecoin Slack: `#fil-curio-help` for Curio, `#fil-sp-help` for PDP, FWSS and FCSS, and `#fil-lotus-help` for Lotus. Not on the Filecoin Slack yet? [Join here](https://filecoin.io/slack).
 
-Planning a large deployment? [Talk to sales](TALK_TO_SALES_LINK).
+Planning a large deployment? [Talk to sales](https://filecoin.io).
 
 ## Next steps
 
