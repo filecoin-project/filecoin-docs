@@ -91,7 +91,7 @@ Filecoin's performance is set mainly by its security parameters and proof constr
 
 Because of this, native Filecoin storage compares to warm or archival storage.
 
-> **Note:** These timings describe working with the network directly. If you store data through Filecoin Onchain Cloud (FOC), the service handles deals and onchain consensus in the background, so your upload can complete in seconds. See [Build a storage service](../../guides/build-a-storage-service.md).
+> **Note:** These timings describe working with the network directly. If you store data through Filecoin Cloud, the service handles deals and onchain consensus in the background, so your upload can complete in seconds. See [Build a storage service](../../guides/build-a-storage-service.md).
 
 ## Resources
 

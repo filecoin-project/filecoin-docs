@@ -8,7 +8,7 @@ description: >-
 
 **A local testnet is a private Filecoin network on your own machine. It has one storage provider node and one client node, uses 2 KiB sectors so sealing is fast, and gives you as much test FIL as you need.**
 
-> **Which local testnet?** This page sets up a private Filecoin network with Lotus, to test the base protocol: storage providers, sealing and the chain itself. If you are building on Filecoin Onchain Cloud (FOC), use the FOC local devnet in [Store Data](../../store-data/resources/local-devnet.md) instead. It is a separate setup.
+> **Which local testnet?** This page sets up a private Filecoin network with Lotus, to test the base protocol: storage providers, sealing and the chain itself. If you are building on Filecoin Cloud, use the Filecoin Cloud local devnet in [Store Data](../../store-data/resources/local-devnet.md) instead. It is a separate setup.
 >
 > This page uses Lotus, the reference implementation of the Filecoin protocol, to run the local network. To run a storage provider on Mainnet, we recommend Curio instead. See [Provide Storage](../../provide-storage/overview.md).
 

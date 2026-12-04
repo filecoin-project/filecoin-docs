@@ -21,7 +21,7 @@ Because contracts run on the same chain as the storage market, they can call the
 
 ## What you can build
 
-Use the FVM to build smart storage services: contracts that handle storage deals, payments and proofs for users, so that they never deal with providers directly. Filecoin Onchain Cloud (FOC) is built this way.
+Use the FVM to build smart storage services: contracts that handle storage deals, payments and proofs for users, so that they never deal with providers directly. Filecoin Cloud is built this way.
 
 To build your own, start with [Build a storage service](../../guides/build-a-storage-service.md).
 
