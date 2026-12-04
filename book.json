@@ -13,7 +13,7 @@
             { "title": "Overview", "href": "#" },
             { "title": "Crypto-economics", "href": "getting-started/what-is-filecoin/crypto-economics.md" },
             { "title": "Storage model", "href": "getting-started/what-is-filecoin/storage-model.md" },
-            { "title": "Reference", "href": "reference/general/README.md" }
+            { "title": "Reference", "href": "reference/tools.md" }
           ]
         },
         {

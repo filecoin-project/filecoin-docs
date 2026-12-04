@@ -65,7 +65,7 @@ redirects:
   archive/archived-filecoin-backed-pinning-services: store-data/resources/faq.md
   archive/archived-get-started: storage-providers/getting-started.md
   archive/archived-infura-example: storage-providers/infrastructure/README.md
-  archive/archived-powergate: reference/general/README.md
+  archive/archived-powergate: reference/tools.md
   archive/archived-textile-buckets: protocol/README.md
   archive/overview: getting-started/what-is-filecoin/README.md
   archive/store/overview/start-storing: storage-providers/getting-started.md
@@ -144,10 +144,10 @@ redirects:
   build/filecoin-onchain-cloud/quick-start: build/filecoin-onchain-cloud/synapse-quickstart.md
   build/filecoin-onchain-cloud/synapse: build/filecoin-onchain-cloud/synapse-quickstart.md
   build/core-products/filecoin-backed-pinning-services: protocol/README.md
-  build/core-products/powergate: reference/general/README.md
+  build/core-products/powergate: reference/tools.md
   build/core-products/protocol-implementations: storage-providers/nodes/implementations/README.md
-  build/developer-tools/wallets-signing-tools-api-clients: reference/general/README.md
-  build/estuary: reference/general/README.md
+  build/developer-tools/wallets-signing-tools-api-clients: reference/tools.md
+  build/estuary: reference/tools.md
   build/examples: protocol/README.md
   build/examples/meme-marketplace/overview: getting-started/what-is-filecoin/README.md
   build/examples/meme-marketplace/step-1-blockchain-and-contracts-setup: build/developing-contracts/README.md
@@ -169,14 +169,14 @@ redirects:
   build/lotus/api-tokens: storage-providers/nodes/implementations/lotus.md
   build/overview: protocol/README.md
   build/powergate: getting-started/choose-a-storage-option.md
-  build/signing-libraries: reference/general/README.md
+  build/signing-libraries: reference/tools.md
   build/start-building/deploy-your-application-to-the-filecoin-testnet: protocol/networks/local-testnet.md
   build/start-building/interacting-with-the-network: getting-started/what-is-filecoin/README.md
   build/storage-helpers: getting-started/choose-a-storage-option.md
   build/textile-buckets: protocol/README.md
-  build/the-filecoin-ecosystem: reference/general/README.md
+  build/the-filecoin-ecosystem: reference/tools.md
   build/tools/filecoin-backed-pinning-services: protocol/README.md
-  build/tools/powergate: reference/general/README.md
+  build/tools/powergate: reference/tools.md
   builder-cookbook: build/cookbook/README.md
   builder-cookbook/dapps: build/cookbook/README.md
   builder-cookbook/dapps/chain-data-query: store-data/README.md
@@ -323,7 +323,7 @@ redirects:
   get-started/lotus/configuration-and-advanced-usage: storage-providers/architecture/lotus-components.md
   get-started/lotus/installation: storage-providers/architecture/lotus-components.md
   get-started/lotus/ledger: protocol/fil/transfer-fil.md
-  get-started/lotus/multisig: reference/general/README.md
+  get-started/lotus/multisig: reference/tools.md
   get-started/lotus/send-and-receive-fil: protocol/fil/the-fil-token.md
   get-started/lotus/switch-networks: getting-started/what-is-filecoin/networks.md
   get-started/lotus/tips-running-in-china: storage-providers/getting-started.md
@@ -344,7 +344,7 @@ redirects:
   getstarted/lotus/switing-networks: getting-started/what-is-filecoin/networks.md
   glossary: reference/glossary.md
   go-filecoin-tutorial/Explorer-and-Dashboard: protocol/networks/mainnet.md
-  go-filecoin-tutorial/Explorer-and-Dashboard.html: reference/general/README.md
+  go-filecoin-tutorial/Explorer-and-Dashboard.html: reference/tools.md
   go-filecoin-tutorial/Getting-Started.html: storage-providers/getting-started.md
   go-filecoin-tutorial/How-Filecoin-Works: core-concepts/filecoin-and-ipfs.md
   go-filecoin-tutorial/How-Filecoin-Works.html: getting-started/what-is-filecoin/README.md
@@ -450,23 +450,23 @@ redirects:
   nodes/nodes: storage-providers/nodes/README.md
   project: getting-started/what-is-filecoin/README.md
   project/related-projects: getting-started/what-is-filecoin/README.md
-  reference: reference/general/README.md
+  reference: reference/tools.md
   reference/built-in-actors: reference/built-in-actors/README.md
   reference/built-in-actors/filecoin-sol: reference/built-in-actors/README.md
   reference/built-in-actors/overview: reference/built-in-actors/README.md
   reference/exchanges: reference/exchanges/README.md
-  reference/general: reference/general/README.md
+  reference/general: reference/tools.md
   reference/general/glossary: reference/glossary.md
   reference/general/legacy-content: store-data/README.md
-  reference/general/overview: reference/general/README.md
+  reference/general/overview: reference/tools.md
   reference/general/specifications: reference/specifications.md
   reference/general/tools: reference/tools.md
-  reference/json-rpc/beacon: reference/general/README.md
+  reference/json-rpc/beacon: reference/tools.md
   reference/json-rpc/introduction: reference/json-rpc/README.md
   reference/lotus-api: reference/built-in-actors/protocol-api.md
-  reference/overview: reference/general/README.md
+  reference/overview: reference/tools.md
   reference/reference/glossary: reference/glossary.md
-  reference/reference/overview: reference/general/README.md
+  reference/reference/overview: reference/tools.md
   smart-contracts: protocol/README.md
   smart-contracts/advanced: build/advanced/README.md
   smart-contracts/advanced/aggregated-deal-making: store-data/README.md
@@ -571,7 +571,7 @@ redirects:
   storage-provider/videos/implementations: storage-providers/nodes/implementations/README.md
   storage-provider/videos/opendata: getting-started/what-is-filecoin/README.md
   storage-provider/videos/pl: getting-started/what-is-filecoin/README.md
-  storage-provider/videos/rclone: reference/general/README.md
+  storage-provider/videos/rclone: reference/tools.md
   storage-provider/videos/roadmap2022: getting-started/what-is-filecoin/README.md
   storage-provider/videos/seagate: getting-started/what-is-filecoin/README.md
   storage-provider/videos/supermicro: getting-started/what-is-filecoin/README.md
@@ -605,7 +605,7 @@ redirects:
   store/slate: getting-started/what-is-filecoin/README.md
   store/starling: getting-started/what-is-filecoin/README.md
   store/tools: getting-started/choose-a-storage-option.md
-  store/tools/estuary: reference/general/README.md
+  store/tools/estuary: reference/tools.md
   store/tools/starling: store-data/resources/faq.md
   v: storage-providers/getting-started.md
   getting-started/how-storage-works/README: getting-started/how-filecoin-works.md
