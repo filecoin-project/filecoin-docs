@@ -35,16 +35,16 @@ Each data set is checked once per proving period:
 | Mainnet | 2,880 epochs (1 day) | The last 20 epochs (10 minutes) of each period |
 | Calibration | 240 epochs (2 hours) | The last 20 epochs (10 minutes) of each period |
 
-An [epoch](../reference/general/glossary.md#epoch) is 30 seconds. If the provider doesn't submit a valid proof in time, the period is a fault. The fault is recorded onchain, and the provider is paid nothing for that period. What a fault means for your data is covered in [Reliability and proofs](../store-data/overview/reliability-and-proofs.md).
+An [epoch](../reference/glossary.md#epoch) is 30 seconds. If the provider doesn't submit a valid proof in time, the period is a fault. The fault is recorded onchain, and the provider is paid nothing for that period. What a fault means for your data is covered in [Reliability and proofs](../store-data/overview/reliability-and-proofs.md).
 
 ## PDP and PoRep
 
 Filecoin has two kinds of storage proof:
 
-| Compared | PDP | [PoRep](../reference/general/glossary.md#proof-of-replication-porep) |
+| Compared | PDP | [PoRep](../reference/glossary.md#proof-of-replication-porep) |
 | --- | --- | --- |
 | Used for | Warm storage | Archival storage and consensus mining |
-| How the data is kept | As uploaded, ready to download | Encoded into a unique copy first ([sealed](../reference/general/glossary.md#seal)), which takes longer to read back |
+| How the data is kept | As uploaded, ready to download | Encoded into a unique copy first ([sealed](../reference/glossary.md#seal)), which takes longer to read back |
 | How often it's proven | Every proving period | Every 24 hours |
 
 For how providers earn with each, see [How storage providers earn](../provide-storage/how-storage-providers-earn.md).
@@ -52,9 +52,9 @@ For how providers earn with each, see [How storage providers earn](../provide-st
 ## The contracts involved
 
 * **PDP Verifier** keeps the list of pieces in each data set, issues challenges and checks proofs. It has no payment logic.
-* **Warm Storage service** ([FWSS](../reference/general/glossary.md#filecoin-warm-storage-service-fwss)) sets the proving schedule, records faults, and tells Filecoin Pay how much to pay for each period.
+* **Warm Storage service** ([FWSS](../reference/glossary.md#filecoin-warm-storage-service-fwss)) sets the proving schedule, records faults, and tells Filecoin Pay how much to pay for each period.
 
-For addresses, see [Contracts](../reference/contracts.md).
+For addresses, see [Contracts](../reference/contracts/addresses.md).
 
 ## Common questions
 

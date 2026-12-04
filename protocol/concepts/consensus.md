@@ -6,7 +6,7 @@ description: >-
 
 # Consensus
 
-**Filecoin reaches consensus with Expected Consensus (EC). EC tolerates malicious participants (it is Byzantine fault tolerant) and gives probabilistic finality: a block becomes more certain as more blocks build on it. Each [epoch](../../reference/general/glossary.md#epoch), storage providers are elected at random, weighted by their storage power, to propose a block.**
+**Filecoin reaches consensus with Expected Consensus (EC). EC tolerates malicious participants (it is Byzantine fault tolerant) and gives probabilistic finality: a block becomes more certain as more blocks build on it. Each [epoch](../../reference/glossary.md#epoch), storage providers are elected at random, weighted by their storage power, to propose a block.**
 
 For what winners earn, see [Block rewards](../economics/block-rewards.md).
 
@@ -21,8 +21,8 @@ For what winners earn, see [Block rewards](../economics/block-rewards.md).
 ## Steps in each epoch
 
 1. **Election.** Each storage provider checks whether it is elected by generating an _election proof_. The election uses randomness from [drand](drand.md). Zero, one, or several providers can be elected. If none is, a new election runs in the next epoch, so the network stays live.
-2. **Proof.** Each elected provider generates a [WinningPoSt](../../reference/general/glossary.md#winning-proof-of-spacetime-winningpost) proof for a randomly selected [sector](../../reference/general/glossary.md#sector), within a short window. A provider that fails is not eligible to produce a block. If every elected provider fails, EC returns to step 1.
-3. **Tipset.** The blocks from providers that pass are grouped into a [tipset](../../reference/general/glossary.md#tipset).
+2. **Proof.** Each elected provider generates a [WinningPoSt](../../reference/glossary.md#winning-proof-of-spacetime-winningpost) proof for a randomly selected [sector](../../reference/glossary.md#sector), within a short window. A provider that fails is not eligible to produce a block. If every elected provider fails, EC returns to step 1.
+3. **Tipset.** The blocks from providers that pass are grouped into a [tipset](../../reference/glossary.md#tipset).
 4. **Selection.** The tipset that reflects the most committed storage on the network is selected, and the chain state is propagated from it.
 5. **Repeat.** EC starts again in the next epoch.
 

@@ -18,7 +18,7 @@ This is a concept page. To deposit funds, see [Fund storage](../store-data/warm-
 1. **You deposit** USDFC into your Filecoin Pay account. You can withdraw anything that isn't locked.
 2. **You approve the Warm Storage service** to manage payments for you, within limits you set.
 3. **A payment rail opens for each data set.** A rail is a payment stream from you to one provider.
-4. **Payment accrues every [epoch](../reference/general/glossary.md#epoch) (30 seconds)**, at a rate set by how much the data set stores.
+4. **Payment accrues every [epoch](../reference/glossary.md#epoch) (30 seconds)**, at a rate set by how much the data set stores.
 5. **The provider settles**, moving what it's owed from your account to its own. The Warm Storage service checks the proofs first and pays nothing for periods with a missed proof. See [Proof of Data Possession](proof-of-data-possession.md).
 
 For how Filecoin Pay works (accounts, payment rails, operators and validators), see [Filecoin Pay](../store-data/tools/filecoin-pay.md). For this flow as a diagram, see [How Filecoin works](../getting-started/how-filecoin-works.md).
@@ -48,7 +48,7 @@ When a data set's payment rail ends and is settled, its lockup is released, and 
 
 * [Fund storage](../store-data/warm-storage/fund-storage.md): deposit and approve the Warm Storage service.
 * [Data sets and pieces](data-sets-and-pieces.md): what each rail pays for.
-* [Contracts](../reference/contracts.md): Filecoin Pay and Warm Storage contract addresses.
+* [Contracts](../reference/contracts/addresses.md): Filecoin Pay and Warm Storage contract addresses.
 * [FAQ](../store-data/resources/faq.md): short answers to common questions.
 
 *Applies to: Warm Storage contracts 1.4.0 and Filecoin SDK 2.x.*
