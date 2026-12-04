@@ -14,7 +14,7 @@ description: >-
 | --- | --- |
 | Move content you've pinned elsewhere to Filecoin | [Migrate pinned data with ipfs2foc](../../build/cookbook/filecoin-pin/migrate-ipfs-pins/README.md) |
 | Keep real-world asset records on IPFS and Filecoin | [Store RWAs with IPFS](../../guides/store-rwas-with-ipfs.md) |
-| Keep CIDs and IPNS names resolving after you move | [Keep CIDs and IPNS names resolving](../../guides/keep-cids-and-ipns-names-resolving.md) |
+| Keep CIDs resolving after you move | [Keep CIDs resolving](../../guides/keep-cids-resolving.md) |
 
 ## Common questions
 

@@ -23,7 +23,7 @@ Prices as of October 2026, from [Filecoin Cloud](https://docs.filecoin.cloud/int
 
 ## How to choose
 
-* **Do you read the data often?** Use warm storage. If you read it rarely and have 1 TiB or more, use cold storage.
+* **Do you read the data often?** Use warm storage. If you read it rarely and have 1 TiB or more, use archival storage.
 * **Is your data already on IPFS?** Use Filecoin Pin to keep your CIDs. See [Migrate from IPFS](paths/migrate-from-ipfs.md).
 * **Do your tools already use S3?** Use Fil One.
 * **Is the data for an AI agent?** See [Filecoin for Agents](../core-concepts/filecoin-for-agents.md) to connect your agent to warm storage.
@@ -36,7 +36,7 @@ These services store data on Filecoin for you:
 * [Fil One](https://fil.one/): S3-compatible object storage backed by Filecoin. See the [Fil One docs](https://docs.fil.one/).
 * [Akave](https://www.akave.ai/): a decentralized data lake and object storage layer backed by Filecoin.
 * [Lighthouse](https://lighthouse.storage/): permanent, decentralized storage powered by Filecoin.
-* [CID Gravity](https://www.cidgravity.com/): a web UI for uploading files to Filecoin and IPFS.
+* [CID Gravity](https://app.cidgravity.com/): a web UI for uploading files to Filecoin and IPFS.
 
 ## Make deals directly
 

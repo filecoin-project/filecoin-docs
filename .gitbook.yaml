@@ -6,7 +6,7 @@ structure:
 
 redirects:
   about: getting-started/what-is-filecoin/README.md
-  about-Filecoin/ipfs-and-Filecoin: getting-started/how-storage-works/filecoin-and-ipfs.md
+  about-Filecoin/ipfs-and-Filecoin: core-concepts/filecoin-and-ipfs.md
   about-filecoin: getting-started/what-is-filecoin/README.md
   about-filecoin/chat-and-discussion-forums: getting-started/what-is-filecoin/README.md
   about-filecoin/contribution-tutorial: getting-started/what-is-filecoin/README.md
@@ -14,7 +14,7 @@ redirects:
   about-filecoin/filecoin-compared-to: getting-started/what-is-filecoin/README.md
   about-filecoin/grammar-formatting-and-style: getting-started/what-is-filecoin/README.md
   about-filecoin/how-filecoin-works: getting-started/how-filecoin-works.md
-  about-filecoin/ipfs-and-filecoin: getting-started/how-storage-works/filecoin-and-ipfs.md
+  about-filecoin/ipfs-and-filecoin: core-concepts/filecoin-and-ipfs.md
   about-filecoin/managing-assets: storage-providers/getting-started.md
   about-filecoin/network-performance: networks-and-tools/networks/mainnet/network-performance.md
   about-filecoin/project: getting-started/what-is-filecoin/README.md
@@ -24,7 +24,7 @@ redirects:
   about-filecoin/what-is-filecoin: getting-started/what-is-filecoin/README.md
   about-filecoin/what-is-filecoin/?ref=blog.dclimate.net: getting-started/what-is-filecoin/README.md
   about-filecoin/what-is-filecoin/?ref=infura.ghost.io: getting-started/what-is-filecoin/README.md
-  about-filecoin/why-filecoin: getting-started/how-storage-works/filecoin-and-ipfs.md
+  about-filecoin/why-filecoin: core-concepts/filecoin-and-ipfs.md
   about-filecoin/wrapped-filecoin: build/advanced/wrapped-fil.md
   about-filecoin/writing-guide: getting-started/what-is-filecoin/README.md
   about/assets/fil-token: networks-and-tools/assets/the-fil-token.md
@@ -80,7 +80,7 @@ redirects:
   basics/how-retrieval-works/basic-retrieval: getting-started/how-retrieval-works/basic-retrieval.md
   basics/how-retrieval-works/saturn: reference/general/legacy-content.md
   basics/how-storage-works: getting-started/how-filecoin-works.md
-  basics/how-storage-works/filecoin-and-ipfs: getting-started/how-storage-works/filecoin-and-ipfs.md
+  basics/how-storage-works/filecoin-and-ipfs: core-concepts/filecoin-and-ipfs.md
   basics/how-storage-works/filecoin-plus: getting-started/choose-a-storage-option.md
   basics/how-storage-works/storage-onramps: getting-started/choose-a-storage-option.md
   basics/how-storage-works/upload-to-filecoin: getting-started/choose-a-storage-option.md
@@ -138,6 +138,21 @@ redirects:
   build/filecoin-evm-runtime/difference-with-ethereum: core-concepts/filecoin-evm-runtime/difference-with-ethereum.md
   build/filecoin-evm-runtime/filforwarder: core-concepts/filecoin-evm-runtime/filforwarder.md
   build/filecoin-evm-runtime/how-gas-works: core-concepts/filecoin-evm-runtime/how-gas-works.md
+  build/filecoin-for-agents: core-concepts/filecoin-for-agents.md
+  build/filecoin-for-agents/README: core-concepts/filecoin-for-agents.md
+  build/filecoin-for-agents/quickstart: agents/filecoin-skill/README.md
+  build/filecoin-for-agents/connect-an-agent: agents/filecoin-skill/README.md
+  build/filecoin-for-agents/cli: agents/filecoin-skill/filecoin-cli-agent-mode.md
+  build/filecoin-for-agents/api-and-mcp: agents/mcp-server.md
+  build/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
+  build-on-filecoin/filecoin-for-agents: core-concepts/filecoin-for-agents.md
+  build-on-filecoin/filecoin-for-agents/README: core-concepts/filecoin-for-agents.md
+  build-on-filecoin/filecoin-for-agents/quickstart: agents/filecoin-skill/README.md
+  build-on-filecoin/filecoin-for-agents/connect-an-agent: agents/filecoin-skill/README.md
+  build-on-filecoin/filecoin-for-agents/cli: agents/filecoin-skill/filecoin-cli-agent-mode.md
+  build-on-filecoin/filecoin-for-agents/api-and-mcp: agents/mcp-server.md
+  build-on-filecoin/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
+  core-concepts/filecoin-for-agents: core-concepts/filecoin-for-agents.md
   build/filecoin-evm-runtime/precompiles: core-concepts/filecoin-evm-runtime/precompiles.md
   build/advanced/filecoin-onchain-cloud: build/filecoin-onchain-cloud/README.md
   build/filecoin-onchain-cloud/getting-started: build/filecoin-onchain-cloud/synapse-quickstart.md
@@ -216,7 +231,7 @@ redirects:
   developers/infrastructure/network-performance: networks-and-tools/networks/mainnet/network-performance.md
   developers/infrastructure/networks: getting-started/what-is-filecoin/networks.md
   developers/infrastructure/node-providers: storage-providers/nodes/full-nodes/node-providers.md
-  developers/introduction/apps-and-filecoin: getting-started/how-storage-works/filecoin-and-ipfs.md
+  developers/introduction/apps-and-filecoin: core-concepts/filecoin-and-ipfs.md
   developers/introduction/filecoin-and-ipfs: core-concepts/filecoin-virtual-machine/README.md
   developers/introduction/overview: core-concepts/filecoin-virtual-machine/README.md
   developers/reference/built-in-actors/account-actor: reference/built-in-actors/protocol-api.md
@@ -346,7 +361,7 @@ redirects:
   go-filecoin-tutorial/Explorer-and-Dashboard: networks-and-tools/networks/mainnet/explorers.md
   go-filecoin-tutorial/Explorer-and-Dashboard.html: reference/general/README.md
   go-filecoin-tutorial/Getting-Started.html: storage-providers/getting-started.md
-  go-filecoin-tutorial/How-Filecoin-Works: getting-started/how-storage-works/filecoin-and-ipfs.md
+  go-filecoin-tutorial/How-Filecoin-Works: core-concepts/filecoin-and-ipfs.md
   go-filecoin-tutorial/How-Filecoin-Works.html: getting-started/what-is-filecoin/README.md
   go-filecoin-tutorial/Mining-Filecoin: getting-started/how-filecoin-works.md
   go-filecoin-tutorial/Mining-Filecoin.html: getting-started/how-filecoin-works.md
@@ -369,7 +384,7 @@ redirects:
   intro/intro-to-filecoin/storage-model: getting-started/how-filecoin-works.md
   intro/intro-to-filecoin/what-is-filecoin: getting-started/what-is-filecoin/README.md
   introduction/faq: store-data/resources/faq.md
-  introduction/ipfs-and-filecoin: getting-started/how-storage-works/filecoin-and-ipfs.md
+  introduction/ipfs-and-filecoin: core-concepts/filecoin-and-ipfs.md
   introduction/what-is-filecoin: getting-started/what-is-filecoin/README.md
   introduction/why-filecoin: store-data/resources/faq.md
   mine: storage-providers/getting-started.md
@@ -596,7 +611,7 @@ redirects:
   store/lotus: storage-providers/nodes/implementations/lotus.md
   store/lotus/retrieve-data: getting-started/how-filecoin-works.md
   store/lotus/store-data: getting-started/how-filecoin-works.md
-  store/lotus/very-large-files: getting-started/how-storage-works/filecoin-and-ipfs.md
+  store/lotus/very-large-files: core-concepts/filecoin-and-ipfs.md
   store/overview: getting-started/how-filecoin-works.md
   store/overview/start-storing: getting-started/choose-a-storage-option.md
   store/slate: getting-started/what-is-filecoin/README.md
@@ -672,3 +687,4 @@ redirects:
   provide-storage/pdp: provide-storage/overview.md
   provide-storage/pdp/about: provide-storage/how-storage-providers-earn.md
   provide-storage/pdp/install-and-run-pdp: provide-storage/provide-warm-storage.md
+  getting-started/how-storage-works/filecoin-and-ipfs: core-concepts/filecoin-and-ipfs.md

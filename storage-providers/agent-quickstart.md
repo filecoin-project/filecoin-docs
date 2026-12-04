@@ -1,8 +1,8 @@
 ---
 description: >-
   One page covering everything you need to start providing storage on Filecoin:
-  as a PDP service provider, a consensus miner, both on one Curio cluster, or a
-  cold storage (FCSS) provider.
+  as a PDP service provider, a consensus miner, both on one Curio cluster, or an
+  archival storage (FCSS) provider.
 keywords: "become storage provider, Filecoin storage provider quickstart, PDP service provider, Curio-PDP, Filecoin miner, consensus miner, Curio, Lotus, FWSS, FCSS, Filecoin Cold Storage Service, PoRep Market, Filecoin Onchain Cloud"
 ---
 
@@ -27,7 +27,7 @@ Read the whole page before you start. Then:
 
 This page walks you through becoming a Filecoin storage provider, from choosing a path to running your first proofs. It is optimized for agents, but a human should be able to follow, if you have read [Plan Your Filecoin Storage Provider Business](getting-started.md). It's written so that a person or an AI agent can follow it from top to bottom without needing any other page.
 
-There are three kinds of storage you can provide on Filecoin today: warm storage for the Filecoin Warm Storage Service (FWSS), proven with PDP; consensus mining, sealed with PoRep; and cold storage for the Filecoin Cold Storage Service (FCSS), which seals client datasets with PoRep on a consensus-mining cluster. Both FWSS and FCSS are part of Filecoin Onchain Cloud. This page has four paths. Pick one before you buy hardware, because they need very different machines, amounts of capital, and skills.
+There are three kinds of storage you can provide on Filecoin today: warm storage for the Filecoin Warm Storage Service (FWSS), proven with PDP; consensus mining, sealed with PoRep; and archival storage for the Filecoin Cold Storage Service (FCSS), which seals client datasets with PoRep on a consensus-mining cluster. Both FWSS and FCSS are part of Filecoin Onchain Cloud. This page has four paths. Pick one before you buy hardware, because they need very different machines, amounts of capital, and skills.
 
 ## Choose your path
 
@@ -196,13 +196,13 @@ To stop the stack later, run `docker compose down`. Your data remains in the dir
 
 ### A5. Open the admin GUI
 
-The admin GUI listens on `127.0.0.1:4701` on the server. **It has no login.** Anyone who can reach it can manage your keys, so never expose port 4701 to the internet.
+The admin GUI listens on `127.0.0.1:4701` on the server. The GUI is HTTPS-only and asks you to create an admin username and password on first visit. Subsequent access requires login. A self-signed certificate warning is expected at the local address. Keep port 4701 bound to localhost and use SSH forwarding for remote access. Unauthorized access to the admin GUI can expose private keys, allowing an attacker to steal funds and terminate your storage provider.
 
 From your laptop, open an SSH tunnel to the server and browse to it locally:
 
 ```sh
 ssh -fN -L 4701:127.0.0.1:4701 youruser@your-server
-# then open http://127.0.0.1:4701 in your browser
+# then open https://127.0.0.1:4701 in your browser
 ```
 
 ### A6. Attach piece storage
@@ -313,7 +313,7 @@ cd ~/curio/cmd/pdptool && go build .   # use the path where you cloned Curio in 
 
 A consensus miner (the traditional Filecoin storage provider) commits storage to the network in **sectors**. Each sector is 32 GiB or 64 GiB of data, or empty "committed capacity," sealed with Proof of Replication. The sectors you prove give you **storage power**. Every 30-second epoch, the network elects miners in proportion to their power to produce blocks and earn **block rewards**.
 
-A PoRep-backed provider can also earn Filecoin Onchain Cloud (FOC) service revenue on the same cluster: sealed cold storage deals from FCSS (see [Path D](#path-d)), or PDP warm storage deals (see [Path C](#path-c)).
+A PoRep-backed provider can also earn Filecoin Onchain Cloud (FOC) service revenue on the same cluster: sealed archival storage deals from FCSS (see [Path D](#path-d)), or PDP warm storage deals (see [Path C](#path-c)).
 
 You'll run three pieces of software:
 
@@ -572,7 +572,7 @@ sudo systemctl enable --now curio.service
 systemctl status curio.service
 ```
 
-To reach the web GUI, open an SSH tunnel to port 4701 (`ssh -fN -L 4701:127.0.0.1:4701 youruser@your-server`) and browse to `http://127.0.0.1:4701`. The GUI has no login, so don't expose it publicly. To add more machines, install Curio on each one, give it the same `/etc/curio.env` with the `CURIO_LAYERS` that match its role, and start the service.
+To reach the web GUI, open an SSH tunnel to port 4701 (`ssh -fN -L 4701:127.0.0.1:4701 youruser@your-server`) and browse to `https://127.0.0.1:4701`. On first visit, create an admin username and password; subsequent access requires login. A self-signed certificate warning is expected at the local address. Keep the GUI bound to localhost and use the SSH tunnel for remote access. To add more machines, install Curio on each one, give it the same `/etc/curio.env` with the `CURIO_LAYERS` that match its role, and start the service.
 
 ### B10. Attach storage
 
@@ -643,7 +643,8 @@ To find clients, join FCSS ([Path D](#path-d)), or look at data onboarding progr
 * **Keep balances funded.** Keep enough FIL in your worker and sender wallets for messages, and in the miner actor for FIP-0100 daily fees. Fee debt blocks block rewards.
 * **Keep the database healthy.** Losing YugabyteDB stops Curio, so run a multi-node cluster and back it up regularly.
 * **Upgrade on time.** Network upgrades have hard deadlines, and outdated Lotus or Curio builds stop working at the upgrade epoch.
-* **Protect your keys.** Store the owner key offline, restrict SSH access, and never expose ports 4701 (GUI) or 12300 (Curio API) to the internet.
+* **Protect your keys.** Store the owner key offline, restrict SSH access, and never expose ports 4701 (GUI) or 12300 (Curio API) to the internet. Unauthorized administrative access can expose private keys, allowing an attacker to steal funds and terminate your storage provider.
+* **Use stable infrastructure.** Customer data needs reliable storage, power, and network connectivity. Keep hosts updated, restrict administrative access, and expose only required public services through your firewall. If you use a VPS, ensure it meets the same resource, durability, and security requirements.
 
 ***
 
@@ -754,7 +755,7 @@ Then register with FWSS in the GUI's **PDP** page. The fields and suggested valu
 
 ## Path D: Cold Storage Service (FCSS) <a href="#path-d" id="path-d"></a>
 
-This path is for operators who run a consensus-mining Curio cluster (Path B) and want sealed client datasets from the Filecoin Cold Storage Service (FCSS), the cold storage service of Filecoin Onchain Cloud.
+This path is for operators who run a consensus-mining Curio cluster (Path B) and want sealed client datasets from the Filecoin Cold Storage Service (FCSS), the archival storage service of Filecoin Onchain Cloud.
 
 **How FCSS deals work.** A client prepares a dataset, publishes its pieces and a manifest, and proposes a deal on the PoRep Market with its terms: duration, price, retrievability, bandwidth, latency, and IPNI indexing. The market matches the deal to a provider offer that meets those terms. You download the pieces, seal them, and claim the deal's DataCap allocations. While the deal is active, an oracle records your service-level indicators on chain, and Filecoin Pay pays you in USDFC according to how well you meet the deal's terms. See [Filecoin Cold Storage Service](../build/filecoin-onchain-cloud/fcss.md) for the client side.
 
