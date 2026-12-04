@@ -13,7 +13,7 @@ description: >-
 | --- | --- | --- |
 | Chain ID | 314 | 314159 |
 | Token | FIL | tFIL |
-| RPC | `https://api.node.glif.io/rpc/v1` | `https://api.calibration.node.glif.io/rpc/v1` |
+| RPC | `https://filecoin.chain.love/rpc/v1` | `https://calibration.filecoin.chain.love/rpc/v1` |
 | Explorer | [filecoin.blockscout.com](https://filecoin.blockscout.com) | [filecoin-testnet.blockscout.com](https://filecoin-testnet.blockscout.com) |
 
 ## Mainnet
