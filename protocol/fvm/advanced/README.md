@@ -19,7 +19,7 @@ Most of these pages describe third-party services, so check each service's own d
 | [FEVM indexers](fevm-indexers.md) | Query chain data without running a node |
 | [Cross-chain bridges](cross-chain-bridges.md) | Move assets between Filecoin and other networks |
 
-For storage, retrieval and payments from a contract, see [Filecoin Cloud](../../../store-data/overview/filecoin-cloud.md).
+For storage, retrieval and payments from a contract, see [Filecoin Cloud](../../../store-data/README.md).
 
 ## Related pages
 

@@ -66,7 +66,7 @@ If one line of the deed changes, so does its CID, and the check fails:
 
 The [implementation](https://github.com/SgtPooki/Avalanche-IPFS-Filecoin-RWA-reference-Architecture) does three things:
 
-* It stores the bytes with [Filecoin Cloud](../../../store-data/overview/filecoin-cloud.md), through the Filecoin SDK.
+* It stores the bytes with [Filecoin Cloud](../../../store-data/README.md), through the Filecoin SDK.
 * It anchors a pointer to the manifest in a plain EVM registry contract on Avalanche.
 * It verifies by hashing the retrieved bytes again and reading the proof state of the data set.
 
