@@ -32,7 +32,7 @@ https://docs.filecoin.io/agents/filecoin-skill.md
 
 * An agent that can run shell commands, such as Claude Code, Codex, or Cursor
 * Node.js 24 or newer, to run the [`filecoin` package on npm](https://www.npmjs.com/package/filecoin) (`npx -y filecoin`, or install it directly with `npm install -g filecoin`)
-* A wallet with USDFC, to approve the agent and pay for storage. See [Agent wallets and funding](../agent-wallets-and-funding.md)
+* A wallet with FIL for gas and USDFC for storage, to approve the agent and pay. See [Agent wallets and funding](../agent-wallets-and-funding.md)
 {% endhint %}
 
 ## How the skill works
