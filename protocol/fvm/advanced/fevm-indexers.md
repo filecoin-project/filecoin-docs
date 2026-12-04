@@ -1,7 +1,7 @@
 ---
 description: >-
-  Index and query Filecoin contract events with Goldsky or The Graph instead of
-  scanning tipsets yourself, with setup steps for each.
+  Index and query Filecoin contract events with Goldsky instead of scanning
+  tipsets yourself, with setup steps.
 ---
 
 # FEVM indexers
@@ -72,53 +72,6 @@ Send a query to the endpoint, or use the Goldsky Playground. This one returns th
   }
 }
 ```
-
-## The Graph
-
-[The Graph](https://thegraph.com) is a decentralized protocol for indexing blockchain data. You publish a subgraph, which defines how to index a contract's events, and apps query it with GraphQL.
-
-### Query an existing subgraph
-
-Querying a subgraph is about as simple as calling an RPC node. You need to know its schema first, as you would need to know the tables and columns of a SQL database. Two ways to find it:
-
-* The Playground, which opens when you send a GET request to the subgraph's query URL.
-* The [introspection query](https://graphql.org/learn/introspection/), which every subgraph supports.
-
-There are client libraries for [JavaScript](https://thegraph.com/docs/en/querying/querying-from-an-application/) and [Python](https://thegraph.com/docs/en/querying/querying-with-python/).
-
-### Build and host a subgraph
-
-To write a subgraph, see [The Graph documentation](https://thegraph.com/docs/). You can host it yourself, but a self-hosted subgraph is a poor choice for production because you have to keep it available. Use a hosting service instead, such as [Glif Nodes](https://api.node.glif.io/graph), which is run by Protofire.
-
-To deploy on Glif Nodes:
-
-1. On the [Glif Nodes subgraphs page](https://api.node.glif.io/graph), connect a [Filecoin-compatible wallet](../../fil/wallets.md).
-2. Open the **API keys** tab, click **Create new key**, and generate a key.
-3. Open the **Subscription** tab. A pending Graph subscription appears for your key. Click **Pay** and follow the steps to activate it. Check the current pricing there.
-4. Go back to the **Subgraphs** tab and click **Create a New Subgraph**.
-5. Select **MY** in the switcher, then select your subgraph to see its deployment instructions and endpoints.
-
-### Example: query blocks
-
-One popular subgraph on Glif Nodes holds block data. It is an alternative to the `eth_getBlock` calls. To query a block:
-
-1. On the [Glif Nodes subgraphs page](https://api.node.glif.io/graph), open the subgraph, then its **Playground** tab.
-2. Click **Show GraphQL Explorer** to check the schema.
-3. Build and run a query, for example for block `2867000`:
-
-   ```graphql
-   query MyQuery {
-     blocks(block: {number: 2867000}) {
-       number
-       id
-       timestamp
-       gasLimit
-       gasUsed
-     }
-   }
-   ```
-
-4. Copy the **Queries (HTTP)** URL and the query into your code. Querying needs an API key.
 
 ## Related pages
 

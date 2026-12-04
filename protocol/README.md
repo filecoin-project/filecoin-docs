@@ -86,7 +86,7 @@ description: >-
 | [Oracles](fvm/advanced/oracles.md) | Oracle networks with contracts on Filecoin (RedStone and Tellor) and their contract addresses. |
 | [Multicall](fvm/advanced/multicall.md) | Batch contract reads and writes with Multicall3 on Filecoin. Same address on Mainnet and Calibration, with ethers and cast examples. |
 | [Multisig](fvm/advanced/multisig.md) | The native multisig actor and Safe on the FEVM, with Safe contract addresses and troubleshooting. |
-| [FEVM indexers](fvm/advanced/fevm-indexers.md) | Index and query Filecoin contract events with Goldsky or The Graph instead of scanning tipsets yourself. |
+| [FEVM indexers](fvm/advanced/fevm-indexers.md) | Index and query Filecoin contract events with Goldsky instead of scanning tipsets yourself. |
 | [Cross-chain bridges](fvm/advanced/cross-chain-bridges.md) | Bridges with contracts on Filecoin: Axelar and Celer, their token addresses on Mainnet, and wrapped FIL. |
 
 ### FVM legacy
