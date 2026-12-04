@@ -98,7 +98,7 @@ filecoin inspect res_… --check
 filecoin get res_… --output ./restored
 ```
 
-`get` checks every byte against the PieceCID and unpacks folders. If anything doesn't match, it keeps nothing.
+`get` checks every block against its CID as it unpacks the file or folder. If anything doesn't match, it keeps nothing.
 
 ## Keep it private
 
@@ -114,7 +114,7 @@ An encrypted upload holds up to about 1 GiB, so this suits small datasets. You c
 
 ## Good to know
 
-* **Two copies.** The Filecoin CLI stores each upload with two providers. See [Filecoin SDK](../store-data/tools/filecoin-sdk.md).
+* **Two copies.** The Filecoin CLI stores each upload with two providers. See [Filecoin CLI](../store-data/tools/filecoin-cli.md).
 * **Keep it funded.** Files stay stored while your balance pays for them. See [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).
 * **Agents** with the [Filecoin Skill](../agents/filecoin-skill/README.md) run the same commands.
 
