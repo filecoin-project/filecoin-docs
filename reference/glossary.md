@@ -158,7 +158,7 @@ Storage capacity that a provider has promised to reserve for the Filecoin networ
 
 ## PoRep Market
 
-On-chain contracts that match [FCSS](#filecoin-cold-storage-service-fcss) deals to storage provider offers, track provider capacity, and pay providers through Filecoin Pay according to how well they meet each deal's service levels. See the [PoRep Market contracts](https://github.com/fidlabs/porep-market).
+Onchain contracts that match [FCSS](#filecoin-cold-storage-service-fcss) deals to storage provider offers, track provider capacity, and pay providers through Filecoin Pay according to how well they meet each deal's service levels. See the [PoRep Market contracts](https://github.com/fidlabs/porep-market).
 
 ## Proof of Data Possession (PDP)
 
