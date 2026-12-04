@@ -46,6 +46,6 @@ Check cost, security, and reliability before you store production data.
 
 <table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Pricing</strong></td><td>What storage and retrieval cost.</td><td><a href="store-data/overview/pricing.md">pricing.md</a></td></tr><tr><td><strong>Security and data location</strong></td><td>Who holds your data, where, and how to keep it private.</td><td><a href="store-data/overview/security-privacy-and-data-location.md">security-privacy-and-data-location.md</a></td></tr><tr><td><strong>Reliability</strong></td><td>How proofs work and what happens when a provider fails one.</td><td><a href="store-data/overview/reliability-and-proofs.md">reliability-and-proofs.md</a></td></tr></tbody></table>
 
-Planning a large deployment? [Talk to sales](TALK_TO_SALES_LINK).
+Planning a large deployment? [Talk to sales](https://filecoin.io).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/)

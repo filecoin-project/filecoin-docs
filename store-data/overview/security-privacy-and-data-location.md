@@ -49,7 +49,7 @@ You can delete one file or a whole data set. The provider records each deletion 
 | Who can download my data? | Anyone with its ID, for warm storage. Only you, for a private archival storage deal. |
 | Can I keep data in one region? | Yes, by choosing providers in that region. |
 | Can I audit storage and payments? | Yes. Every proof and payment is onchain. |
-| What about certifications and contracts? | [Talk to sales](https://filecoin.cloud). |
+| What about certifications and contracts? | [Talk to sales](https://filecoin.io). |
 
 ## Next steps
 
