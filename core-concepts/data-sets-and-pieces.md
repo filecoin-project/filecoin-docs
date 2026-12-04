@@ -13,7 +13,7 @@ This is a concept page. To upload, inspect or delete data, see [Upload data](../
 
 ## Pieces and PieceCID
 
-A piece is usually one file you upload. Its ID, the PieceCID (built on [CommP](../reference/general/glossary.md#commp)), is calculated from the file's bytes. So the same piece has the same PieceCID on every provider, and any copy can be checked against it. The Filecoin SDK does this check on every download.
+A piece is usually one file you upload. Its ID, the PieceCID (built on [CommP](../reference/glossary.md#commp)), is calculated from the file's bytes. So the same piece has the same PieceCID on every provider, and any copy can be checked against it. The Filecoin SDK does this check on every download.
 
 A piece can be from 127 bytes to 63.5 GiB. A larger file isn't split for you: split it into parts before you upload. Each part is its own piece, with its own PieceCID, and the parts can go in the same data set. This is different from a copy: a copy of a piece on another provider has the same PieceCID.
 

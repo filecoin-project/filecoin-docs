@@ -14,7 +14,7 @@ These proofs apply to sealed, archival storage. For the proof used for warm stor
 
 A provider proves replication once, when it takes on data:
 
-1. The data is placed in a [sector](../../reference/general/glossary.md#sector).
+1. The data is placed in a [sector](../../reference/glossary.md#sector).
 2. The provider _seals_ the sector.
 3. Sealing produces a unique encoding, which proves the provider holds its own copy of the data.
 4. The proof is compressed and submitted to the network.

@@ -15,7 +15,7 @@ This is a concept page. To store IPFS content on Filecoin, see [Filecoin Pin](..
 
 | Job | IPFS | Filecoin Cloud |
 | --- | --- | --- |
-| Name the content | A [CID](../reference/general/glossary.md#content-identifier-cid), calculated from the content | A PieceCID for each piece, plus the Root CID for content stored with Filecoin Pin |
+| Name the content | A [CID](../reference/glossary.md#content-identifier-cid), calculated from the content | A PieceCID for each piece, plus the Root CID for content stored with Filecoin Pin |
 | Find who holds it | IPNI, a shared index of which servers hold which CID | Data set records onchain, plus IPNI for content stored with Filecoin Pin |
 | Keep it stored | Only while someone chooses to pin it | Providers store it under a paid agreement |
 | Prove it is still stored | No | Yes, every proving period. See [Proof of Data Possession](proof-of-data-possession.md) |
