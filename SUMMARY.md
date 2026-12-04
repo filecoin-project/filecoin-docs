@@ -39,6 +39,8 @@
   * [Filecoin CLI agent mode](agents/filecoin-skill/filecoin-cli-agent-mode.md)
   * [Skills Catalog](agents/filecoin-skill/skills-catalog/README.md)
     * [publish](agents/filecoin-skill/skills-catalog/publish.md)
+    * [private-share](agents/filecoin-skill/skills-catalog/private-share.md)
+    * [session-share](agents/filecoin-skill/skills-catalog/session-share.md)
 * [MCP server](agents/mcp-server.md)
 * [Agent wallets and funding](agents/agent-wallets-and-funding.md)
 * [llms.txt and markdown docs](agents/llms-txt.md)
