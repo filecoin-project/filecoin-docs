@@ -15,7 +15,7 @@ description: >-
 | Name | Type | What it does | Install | Status |
 | --- | --- | --- | --- | --- |
 | [Filecoin Skill](../README.md) | Skill and plugin | Stores files and folders on Filecoin with the `filecoin` CLI, and returns links to share. | `npx skills add filecoin-project/agents --skill filecoin` | Prototype |
-| [`publish`](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/publish) | Skill | Publishes a file or folder with Filecoin Pin and returns a link | `npx skills add filecoin-project/filecoin-skills --skill publish` | Stable |
+| [`publish`](publish.md) | Skill | Publishes a file or folder with Filecoin Pin and returns a link | `npx skills add filecoin-project/filecoin-skills --skill publish` | Stable |
 | [`private-share`](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/private-share) | Skill | Encrypts a file or folder and shares it with one person or agent, as a Share link and a separate Access key. Also opens a share you received. | `npx skills add filecoin-project/filecoin-skills --skill private-share` | Preview |
 | [`session-share`](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/session-share) | Skill | Saves an agent session as an encrypted handoff, shares it, and restores it in another agent. | `npx skills add filecoin-project/filecoin-skills --skill session-share` | Preview |
 | [`filecoin-pdp-agent`](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/filecoin-pdp-agent) | Skill | Deploys and runs a Curio PDP storage provider, with health and earnings checks, recovery, and upgrades. | `npx skills add filecoin-project/filecoin-skills --skill filecoin-pdp-agent` | Preview |
