@@ -18,8 +18,8 @@ Ask your agent what you have stored. Agents with a shell run `filecoin ls` and `
 
 {% tab title="CLI" %}
 ```sh
-filecoin ls                     # what you stored from this machine
-filecoin ls --all               # also shows files waiting to be removed
+filecoin ls                     # everything your wallet stores
+filecoin ls --all               # also shows removed files
 filecoin inspect res_… --check  # details, and whether the link works
 ```
 {% endtab %}
