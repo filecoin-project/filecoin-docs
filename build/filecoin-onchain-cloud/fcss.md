@@ -8,7 +8,7 @@ keywords: "Filecoin cold storage, FCSS, archival storage, PoRep Market, data pre
 
 # Filecoin Cold Storage Service
 
-The Filecoin Cold Storage Service (FCSS) is the cold storage service of [Filecoin Onchain Cloud](README.md), next to the Filecoin Warm Storage Service (FWSS). It gives clients verifiable, off-site preservation for datasets of 1 TiB and up.
+The Filecoin Cold Storage Service (FCSS) is the archival storage service of [Filecoin Onchain Cloud](README.md), next to the Filecoin Warm Storage Service (FWSS). It gives clients verifiable, off-site preservation for datasets of 1 TiB and up.
 
 Each dataset is stored as sealed copies with separate storage providers. The client sets the terms of each deal: how long the data is kept, the price, and the service levels the provider must meet for retrievability, bandwidth, latency, and IPNI indexing. Providers prove the data with Proof of Replication (PoRep) and Proof of Spacetime, and are paid in USDFC through Filecoin Pay only while they meet those terms.
 
@@ -135,7 +135,7 @@ Add `--dry-run` to see the prices without paying. Anyone can retrieve a public d
 * **Service levels.** Each deal's payments already depend on the provider's service levels. SLA dashboards that show them over time are coming soon.
 * **Repairs.** If a provider stops delivering, a repair moves the dataset to a new provider. Trigger it from the client app's dashboard or the PoRep Market CLI. Once triggered, the repair runs automatically.
 
-## Provide cold storage
+## Provide archival storage
 
 FCSS deals are sealed PoRep deals, so FCSS providers run a PoRep sealing cluster. See [Path D of the storage provider quickstart](../../storage-providers/agent-quickstart.md#path-d) to register, publish offers, and take FCSS deals.
 
