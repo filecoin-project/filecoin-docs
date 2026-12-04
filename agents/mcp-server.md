@@ -79,6 +79,6 @@ Add `https://mcp.filecoin.io` as a custom connector.
 
 To search and read these docs, add `https://docs.filecoin.io/~gitbook/mcp`. See [llms.txt and markdown docs](llms-txt.md).
 
-For MCP servers built by the community, see [Additional resources](../store-data/resources/additional-resources.md#community-tools).
+For tools built by the community, see [Additional resources](../store-data/resources/additional-resources.md#community-tools).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/mcp-server)
