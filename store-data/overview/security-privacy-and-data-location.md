@@ -20,7 +20,7 @@ If your data is sensitive, encrypt it first.
 
 Encrypt files on your own machine, then upload the encrypted files. You keep the keys, and Filecoin Cloud never sees them. To read the data later, download it and decrypt it with your key.
 
-See [Encryption](https://docs.filecoin.io/build-on-filecoin/advanced/encryption) and [Privacy and access control](https://docs.filecoin.io/build-on-filecoin/advanced/privacy-and-access-control) for more on encrypting data and controlling who can access it.
+See [Encryption](../../build/advanced/encryption/README.md) and [Privacy and access control](../../build/advanced/privacy-and-access-control.md) for more on encrypting data and controlling who can access it.
 
 ## Control who can store and delete
 
