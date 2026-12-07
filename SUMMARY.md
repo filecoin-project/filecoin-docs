@@ -15,16 +15,6 @@
   * [Migrate from IPFS](getting-started/paths/migrate-from-ipfs.md)
   * [Storage providers](getting-started/paths/storage-providers.md)
 
-## Agents
-
-* [Overview](agents/README.md)
-* [Agent setup](agents/setup.md)
-* [Filecoin plugin](agents/plugin.md)
-* [Skills](agents/skills.md)
-* [CLI](agents/cli.md)
-* [MCP server](agents/mcp.md)
-* [Docs for agents](agents/docs-for-agents.md)
-
 ## Guides
 
 * [Overview](guides/README.md)
@@ -42,6 +32,16 @@
 * [Select providers by region](guides/select-providers-by-region.md)
 * [Keep immutable, auditable records](guides/keep-immutable-auditable-records.md)
 * [Archive large datasets](guides/archive-large-datasets.md)
+
+## Agents
+
+* [Overview](agents/README.md)
+* [Agent setup](agents/setup.md)
+* [Filecoin plugin](agents/plugin.md)
+* [Skills](agents/skills.md)
+* [CLI](agents/cli.md)
+* [MCP server](agents/mcp.md)
+* [Docs for agents](agents/docs-for-agents.md)
 
 ## Store Data
 
