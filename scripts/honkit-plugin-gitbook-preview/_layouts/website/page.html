@@ -1,5 +1,6 @@
 {% macro tree(articles) %}
   {% for a in articles %}
+  {% if not config.pluginsConfig["gitbook-preview"].hidden[a.path] %}
   {% set open = page.level and (page.level + ".").indexOf(a.level + ".") == 0 %}
   <li class="{% if a.path == file.path and not a.anchor %}active {% endif %}{% if open %}open{% endif %}">
     <div class="nav-row">
@@ -10,6 +11,7 @@
     </div>
     {% if a.articles.length %}<ul>{{ tree(a.articles) }}</ul>{% endif %}
   </li>
+  {% endif %}
   {% endfor %}
 {% endmacro %}
 {% set preview = config.pluginsConfig["gitbook-preview"] or {} %}
@@ -62,8 +64,9 @@
             {{ page.content|safe }}
           </article>
           <nav class="pager" aria-label="Previous and next">
-            {% if page.previous and page.previous.path %}<a class="prev" href="{{ page.previous.path|resolveFile }}"><span><small>Previous</small>{{ page.previous.title }}</span></a>{% endif %}
-            {% if page.next and page.next.path %}<a class="next" href="{{ page.next.path|resolveFile }}"><span><small>Next</small>{{ page.next.title }}</span></a>{% endif %}
+            {% set pager = preview.pager[file.path] or {} %}
+            {% if pager.previous %}<a class="prev" href="{{ pager.previous.path|resolveFile }}"><span><small>Previous</small>{{ pager.previous.title }}</span></a>{% endif %}
+            {% if pager.next %}<a class="next" href="{{ pager.next.path|resolveFile }}"><span><small>Next</small>{{ pager.next.title }}</span></a>{% endif %}
           </nav>
           {% set updated = preview.updated[file.path] %}
           {% if updated %}<p class="last-updated">Last updated <time datetime="{{ updated }}">{{ updated }}</time></p>{% endif %}

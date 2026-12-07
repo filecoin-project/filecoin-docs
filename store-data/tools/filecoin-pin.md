@@ -36,7 +36,7 @@ For how Filecoin and IPFS fit together, see [Filecoin and IPFS](../../core-conce
 | --- | --- |
 | [Filecoin Pin CLI](../../reference/filecoin-pin-cli.md) | You want to pin from a terminal |
 | [GitHub Action](../../guides/pin-a-website-with-github-actions.md) | You want to pin a website or build output on every release |
-| [`publish` agent skill](../../agents/filecoin-skill/skills-catalog/publish.md) | You want an AI agent to pin content for you |
+| [`publish` agent skill](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/publish) | You want an AI agent to pin content for you |
 | [Demo app](https://github.com/filecoin-project/filecoin-pin-website) | You want a browser upload example to fork |
 
 ## Guides

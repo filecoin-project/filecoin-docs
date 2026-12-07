@@ -90,6 +90,6 @@ For other errors, see [Errors and troubleshooting](../store-data/resources/error
 
 * [Register an agent with ERC-8004](register-an-agent-with-erc-8004.md)
 * [Give an agent persistent memory](give-an-agent-persistent-memory.md)
-* [`publish` skill](../agents/filecoin-skill/skills-catalog/publish.md)
+* [`publish` skill](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/publish)
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/keep-verifiable-agent-records)

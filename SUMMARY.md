@@ -32,16 +32,17 @@
 * [Select providers by region](guides/select-providers-by-region.md)
 * [Keep immutable, auditable records](guides/keep-immutable-auditable-records.md)
 * [Archive large datasets](guides/archive-large-datasets.md)
+
 ## Agents
 
-* [Overview](core-concepts/filecoin-for-agents.md)
-* [Filecoin Skill](agents/filecoin-skill/README.md)
-  * [Filecoin CLI agent mode](agents/filecoin-skill/filecoin-cli-agent-mode.md)
-  * [Skills Catalog](agents/filecoin-skill/skills-catalog/README.md)
-    * [publish](agents/filecoin-skill/skills-catalog/publish.md)
-* [MCP server](agents/mcp-server.md)
-* [Agent wallets and funding](agents/agent-wallets-and-funding.md)
-* [llms.txt and markdown docs](agents/llms-txt.md)
+* [Overview](agents/README.md)
+* [Agent setup](agents/setup.md)
+* [Filecoin plugin](agents/plugin.md)
+* [Skills](agents/skills.md)
+* [CLI](agents/cli.md)
+* [MCP server](agents/mcp.md)
+* [Docs for agents](agents/docs-for-agents.md)
+
 ## Store Data
 
 * [Filecoin Cloud](store-data/README.md)
@@ -195,6 +196,7 @@
   * [Filecoin Pay](reference/contracts/filecoin-pay.md)
   * [PDP Verifier](reference/contracts/pdp-verifier.md)
   * [Service Provider Registry](reference/contracts/service-provider-registry.md)
+* [API](reference/api.md)
 * [JSON-RPC](reference/json-rpc/README.md)
   * [Auth](reference/json-rpc/auth.md)
   * [Chain](reference/json-rpc/chain.md)

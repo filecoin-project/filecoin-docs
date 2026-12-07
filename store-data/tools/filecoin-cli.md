@@ -50,7 +50,7 @@ Or run it without installing: `npx -y filecoin`.
 * `filecoin --help` lists commands, and `filecoin <command> --help` shows examples.
 * `filecoin schema <command>` prints a command's inputs, outputs and error codes as JSON Schema.
 
-See [Agents](../../core-concepts/filecoin-for-agents.md) to connect an agent.
+See [Agents](../../agents/README.md) to connect an agent.
 
 ## Settings
 

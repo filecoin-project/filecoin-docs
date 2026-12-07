@@ -226,31 +226,62 @@ function addIcons(html, pageIcon) {
 // HonKit gives repeated headings the same ID, so outline and anchor links
 // land on the first one. Number the repeats as GitBook does: "setup",
 // "setup-1", "setup-2". The first keeps the ID HonKit adds later.
+// GitBook's heading blocks are the Markdown ##, ### and #### headings, and each
+// gets a "#" link to itself that shows on hover, as in GitBook's HashLinkButton.
+// The # heading is the page title and gets none.
+const hashLink = (id) =>
+  `<span class="hash"><a href="#${id}" aria-label="Direct link to heading">${faIcon("hashtag")}</a></span>`;
+
 function uniqueHeadingIds(html) {
   const seen = new Map();
   return html.replace(/<h([1-6])\b([^>]*)>([\s\S]*?)<\/h\1>/g, (whole, level, attrs, inner) => {
     const own = attrs.match(/\sid="([^"]*)"/);
-    const id = own ? own[1] : slugid(cheerio.load(inner, null, false).text());
+    let id = own ? own[1] : slugid(cheerio.load(inner, null, false).text());
     const n = seen.get(id) || 0;
     seen.set(id, n + 1);
-    return own || !n ? whole : `<h${level}${attrs} id="${id}-${n}">${inner}</h${level}>`;
+    if (!own && id) {
+      if (n) id = `${id}-${n}`;
+      attrs += ` id="${id}"`;
+    }
+    if (level < 2 || level > 4 || !id) return `<h${level}${attrs}>${inner}</h${level}>`;
+    attrs = /\sclass="/.test(attrs) ? attrs.replace(/\sclass="/, ' class="gb-heading ') : `${attrs} class="gb-heading"`;
+    return `<h${level}${attrs}>${hashLink(id)}<span>${inner}</span></h${level}>`;
   });
 }
 
-// Path -> icon from the front matter, for the title and the sidebar.
-function pageIcons(book) {
+// Front matter the navigation needs: each page's icon, for the title and the
+// sidebar, and the pages GitBook hides from navigation with `hidden: true`.
+// Also the Previous and Next links, which skip hidden pages and their
+// children, and which a hidden page doesn't get, as in GitBook's
+// resolvePrevNextPages.
+function pageMeta(book) {
   const icons = {};
-  book.summary.walk(({ path: file }) => {
+  const hidden = {};
+  const visible = [];
+  let hiddenLevel;
+  book.summary.walk(({ path: file, title, level }) => {
+    if (hiddenLevel && level.startsWith(`${hiddenLevel}.`)) return;
+    hiddenLevel = undefined;
     if (!file) return;
     try {
       const matter = fs.readFileSync(book.resolve(file), "utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/);
       const icon = matter && matter[1].match(/^icon:\s*["']?([\w-]+)/m);
       if (icon && faIcon(icon[1])) icons[file] = faIcon(icon[1]);
+      if (matter && /^hidden:\s*true\s*$/m.test(matter[1])) {
+        hidden[file] = true;
+        hiddenLevel = level;
+        return;
+      }
+      visible.push({ path: file, title });
     } catch {
       // Not a file in the repository.
     }
   });
-  return icons;
+  const pager = {};
+  visible.forEach((page, i) => {
+    pager[page.path] = { previous: visible[i - 1], next: visible[i + 1] };
+  });
+  return { icons, hidden, pager };
 }
 
 const ICONS = {
@@ -444,7 +475,10 @@ module.exports = {
   hooks: {
     init: function () {
       this.config.set("pluginsConfig.gitbook-preview.updated", lastUpdated(this.resolve("")));
-      this.config.set("pluginsConfig.gitbook-preview.icons", pageIcons(this));
+      const { icons, hidden, pager } = pageMeta(this);
+      this.config.set("pluginsConfig.gitbook-preview.icons", icons);
+      this.config.set("pluginsConfig.gitbook-preview.hidden", hidden);
+      this.config.set("pluginsConfig.gitbook-preview.pager", pager);
     },
     "finish:before": function () {
       const dir = path.join(this.output.root(), "gitbook/fonts");
@@ -454,6 +488,17 @@ module.exports = {
       fs.cpSync(path.dirname(require.resolve("katex/dist/katex.min.css")), katexDir, {
         recursive: true,
         filter: (src) => /dist$|fonts$|katex\.min\.css$|\.woff2$/.test(src),
+      });
+      // GitBook serves each page as Markdown at its path plus `.md`:
+      // agents/cli.md for cli.md, and agents.md for a README.
+      const root = this.output.root();
+      this.summary.walk(({ path: file }) => {
+        if (!file || !file.endsWith(".md") || !fs.existsSync(this.resolve(file))) return;
+        const dir = path.posix.dirname(file);
+        const url = path.posix.basename(file) === "README.md" && dir !== "." ? `${dir}.md` : file;
+        const out = path.join(root, url);
+        fs.mkdirSync(path.dirname(out), { recursive: true });
+        fs.copyFileSync(this.resolve(file), out);
       });
     },
     "page:before": async function (page) {

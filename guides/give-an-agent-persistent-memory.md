@@ -112,7 +112,7 @@ For other errors, see [Errors and troubleshooting](../store-data/resources/error
 ## Next steps
 
 * [Keep verifiable agent records](keep-verifiable-agent-records.md)
-* [Filecoin Skill](../agents/filecoin-skill/README.md)
+* [Agents](../agents/README.md)
 * [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md)
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/give-an-agent-persistent-memory)

@@ -710,19 +710,21 @@ redirects:
   storage-providers/filecoin-economics/block-rewards: protocol/economics/block-rewards.md
   storage-providers/filecoin-economics/slashing: protocol/economics/slashing.md
   storage-providers/filecoin-economics/committed-capacity: protocol/economics/committed-capacity.md
-  build/filecoin-for-agents: core-concepts/filecoin-for-agents.md
-  build/filecoin-for-agents/README: core-concepts/filecoin-for-agents.md
-  build/filecoin-for-agents/quickstart: agents/filecoin-skill/README.md
-  build/filecoin-for-agents/connect-an-agent: agents/filecoin-skill/README.md
-  build/filecoin-for-agents/cli: agents/filecoin-skill/filecoin-cli-agent-mode.md
-  build/filecoin-for-agents/api-and-mcp: agents/mcp-server.md
-  build/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
-  build-on-filecoin/filecoin-for-agents: core-concepts/filecoin-for-agents.md
-  build-on-filecoin/filecoin-for-agents/README: core-concepts/filecoin-for-agents.md
-  build-on-filecoin/filecoin-for-agents/quickstart: agents/filecoin-skill/README.md
-  build-on-filecoin/filecoin-for-agents/connect-an-agent: agents/filecoin-skill/README.md
-  build-on-filecoin/filecoin-for-agents/cli: agents/filecoin-skill/filecoin-cli-agent-mode.md
-  build-on-filecoin/filecoin-for-agents/api-and-mcp: agents/mcp-server.md
-  build-on-filecoin/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
-  core-concepts/filecoin-for-agents: core-concepts/filecoin-for-agents.md
+  build/filecoin-for-agents: agents/README.md
+  build/filecoin-for-agents/README: agents/README.md
+  build/filecoin-for-agents/quickstart: agents/README.md
+  build/filecoin-for-agents/connect-an-agent: agents/README.md
+  build/filecoin-for-agents/cli: agents/README.md
+  build/filecoin-for-agents/api-and-mcp: agents/README.md
+  build/filecoin-for-agents/console-and-explorer: agents/README.md
+  build/filecoin-for-agents/retrieve-and-verify: agents/README.md
+  build-on-filecoin/filecoin-for-agents: agents/README.md
+  build-on-filecoin/filecoin-for-agents/README: agents/README.md
+  build-on-filecoin/filecoin-for-agents/quickstart: agents/README.md
+  build-on-filecoin/filecoin-for-agents/connect-an-agent: agents/README.md
+  build-on-filecoin/filecoin-for-agents/cli: agents/README.md
+  build-on-filecoin/filecoin-for-agents/api-and-mcp: agents/README.md
+  build-on-filecoin/filecoin-for-agents/console-and-explorer: agents/README.md
+  build-on-filecoin/filecoin-for-agents/retrieve-and-verify: agents/README.md
+  core-concepts/filecoin-for-agents: agents/README.md
   getting-started/how-storage-works/filecoin-and-ipfs: core-concepts/filecoin-and-ipfs.md
