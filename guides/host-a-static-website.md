@@ -92,7 +92,7 @@ To upload on every push, see [Pin a website with GitHub Actions](pin-a-website-w
 
 ## Use an agent instead
 
-With the [`publish` skill](../agents/filecoin-skill/skills-catalog/publish.md) installed, ask: "publish ./dist". The agent returns the same `inbrowser.link` link.
+With the [`publish` skill](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/publish) installed, ask: "publish ./dist". The agent returns the same `inbrowser.link` link.
 
 ## Troubleshooting
 
