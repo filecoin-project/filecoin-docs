@@ -104,7 +104,7 @@ Only `f0` and `f410f` addresses have a `0x` form.
 
 ## Next steps
 
-* [Actors](actors.md): the three actor types the Filecoin EVM runtime adds.
+* [Actors](actors.md): the three actor types the [Filecoin EVM runtime](../fvm/filecoin-evm-runtime.md) adds.
 * [Transfer FIL](../fil/transfer-fil.md): send FIL between address types.
 * [Wallets](../fil/wallets.md): choose a wallet and connect it to Filecoin.
 * [Precompiles](../fvm/precompiles.md): built-in contracts at fixed addresses.

@@ -49,7 +49,7 @@ To store a first file, follow the [Quickstart](../getting-started/quickstart.md)
 ## Common questions
 
 **How does an agent verify its data is still stored, instead of just trusting the upload succeeded?**
-Storage providers submit proof, on a recurring schedule, that they still hold the data (Proof of Data Possession, or PDP). An agent can query this directly at any time (for example with `filecoin-pin data-set show <DATASET_ID>`) rather than relying on a one-time confirmation.
+Storage providers submit proof, on a recurring schedule, that they still hold the data ([Proof of Data Possession](proof-of-data-possession.md), or PDP). An agent can query this directly at any time (for example with `filecoin-pin data-set show <DATASET_ID>`) rather than relying on a one-time confirmation.
 
 **Can an AI agent use Filecoin without a human approving each transaction?**
 Yes. Once you've funded your account and approved the agent's session key (a one-time step), the agent can store data and pay for it from your deposit. No per-transaction approval is required.
