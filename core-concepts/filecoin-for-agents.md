@@ -60,5 +60,5 @@ No. You keep FIL (for transaction fees) and USDFC (Filecoin Cloud's storage-paym
 **How does an agent authenticate for payments today?**
 With a scoped, revocable session key instead of your wallet's private key. The agent runs `filecoin login` (or `filecoin-pin login` for the [`publish` skill](../agents/filecoin-skill/skills-catalog/publish.md)) and sends you a link. You approve the key once from your wallet, and the agent holds only that limited key afterward. See [Agent wallets and funding](../agents/agent-wallets-and-funding.md).
 
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/filecoin-for-agents)
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/core-concepts/filecoin-for-agents)
 

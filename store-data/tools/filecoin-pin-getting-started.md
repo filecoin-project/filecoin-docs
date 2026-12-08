@@ -315,6 +315,8 @@ You've successfully pinned your first file to Filecoin. You now have:
 
 * 📖 Run `filecoin-pin --help` to explore advanced usage, including auto-funding and custom provider selection.
 * 🔍 Want to understand what's happening behind the scenes? Read [Behind the Scenes of Adding a File](https://github.com/filecoin-project/filecoin-pin/blob/master/documentation/behind-the-scenes-of-adding-a-file.md) for a deep dive into each step.
-* 🤖 Automate pinning in your CI/CD pipeline with the [Filecoin Pin GitHub Action](../../build/cookbook/filecoin-pin/github-action.md).
+* 🤖 Automate pinning in your CI/CD pipeline with the [Filecoin Pin GitHub Action](../../guides/pin-a-website-with-github-actions.md).
 * 💬 Join the community in Filecoin Slack [#fil-foc](https://filecoinproject.slack.com/archives/C07CGTXHHT4) for help, discussion, and updates.
 * 🐛 Found a bug or have a feature request? [Open an issue](https://github.com/filecoin-project/filecoin-pin/issues) on GitHub.
+
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/tools/filecoin-pin-getting-started)
