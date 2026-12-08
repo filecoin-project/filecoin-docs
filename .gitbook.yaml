@@ -260,11 +260,11 @@ redirects:
   developers/smart-contracts/concepts/gas: reference/glossary.md
   developers/smart-contracts/concepts/tipsets: protocol/concepts/blocks-and-tipsets.md
   developers/smart-contracts/filecoin-virtual-machine: protocol/README.md
-  developers/smart-contracts/hardhat: build/development-frameworks/hardhat.md
+  developers/smart-contracts/hardhat: protocol/fvm/legacy/deploy-with-hardhat.md
   developers/smart-contracts/how-tos/add-to-metamask: protocol/fil/wallets.md
   developers/smart-contracts/how-tos/calculate-gas: protocol/fvm/gas.md
   developers/smart-contracts/how-tos/call-built-in-actor: protocol/concepts/actors.md
-  developers/smart-contracts/how-tos/deploy-a-contract: build/development-frameworks/remix.md
+  developers/smart-contracts/how-tos/deploy-a-contract: protocol/fvm/erc-20-quickstart.md
   developers/smart-contracts/how-tos/future-proof: protocol/fvm/best-practices.md
   developers/smart-contracts/how-tos/get-test-tokens: build/developing-contracts/get-test-tokens.md
   developers/smart-contracts/how-tos/invoke-a-contract: protocol/README.md
@@ -486,10 +486,10 @@ redirects:
   smart-contracts/developing-contracts/client-contract-tutorial: store-data/README.md
   smart-contracts/developing-contracts/erc-20-quickstart: build/developing-contracts/erc-20-quickstart.md
   smart-contracts/developing-contracts/filecoin.sol: build/developing-contracts/filecoin.sol.md
-  smart-contracts/developing-contracts/foundry: build/development-frameworks/foundry.md
+  smart-contracts/developing-contracts/foundry: protocol/fvm/legacy/deploy-with-foundry.md
   smart-contracts/developing-contracts/get-test-tokens: build/developing-contracts/get-test-tokens.md
-  smart-contracts/developing-contracts/hardhat: build/development-frameworks/hardhat.md
-  smart-contracts/developing-contracts/remix: build/development-frameworks/remix.md
+  smart-contracts/developing-contracts/hardhat: protocol/fvm/legacy/deploy-with-hardhat.md
+  smart-contracts/developing-contracts/remix: protocol/fvm/erc-20-quickstart.md
   smart-contracts/developing-contracts/solidity-libraries: build/developing-contracts/solidity-libraries.md
   smart-contracts/developing-contracts/support: build/developing-contracts/support.md
   smart-contracts/developing-contracts/using-raas: store-data/README.md
@@ -503,10 +503,10 @@ redirects:
   smart-contracts/developing-contracts/verify-a-contract/web-interface/blockscout: build/verification/blockscout.md
   smart-contracts/developing-contracts/verify-a-contract/web-interface/filfox: build/verification/filfox.md
   smart-contracts/developing-contracts/verify-a-contract/web-interface/web-interface: build/verification/README.md
-  smart-contracts/development-frameworks: build/development-frameworks/README.md
-  smart-contracts/development-frameworks/foundry: build/development-frameworks/foundry.md
-  smart-contracts/development-frameworks/hardhat: build/development-frameworks/hardhat.md
-  smart-contracts/development-frameworks/remix: build/development-frameworks/remix.md
+  smart-contracts/development-frameworks: protocol/fvm/README.md
+  smart-contracts/development-frameworks/foundry: protocol/fvm/legacy/deploy-with-foundry.md
+  smart-contracts/development-frameworks/hardhat: protocol/fvm/legacy/deploy-with-hardhat.md
+  smart-contracts/development-frameworks/remix: protocol/fvm/erc-20-quickstart.md
   smart-contracts/filecoin-evm-runtime: protocol/concepts/actors.md
   smart-contracts/filecoin-evm-runtime/actor-types: protocol/concepts/actors.md
   smart-contracts/filecoin-evm-runtime/address-types: protocol/concepts/addresses.md

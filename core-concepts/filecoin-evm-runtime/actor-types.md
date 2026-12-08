@@ -40,7 +40,7 @@ An EVM smart contract actor hosts a single EVM smart contract. Every EVM smart c
 An EVM smart contract can be deployed in one of three ways:
 
 1. An existing EVM smart contract can use the EVM’s `CREATE`/`CREATE2` opcode.
-2. Ethereum-native tooling can be used in conjunction with an Ethereum-style account such as [Remix](../../build/development-frameworks/remix.md) or [Hardhat](../../build/development-frameworks/hardhat.md).
+2. Ethereum-native tooling can be used in conjunction with an Ethereum-style account such as [Remix](../../protocol/fvm/erc-20-quickstart.md) or [Hardhat](../../protocol/fvm/legacy/deploy-with-hardhat.md).
 3. A native account can call method `4` on the Ethereum account manager `f010`, passing the EVM init code as a CBOR-encoded byte-string (major type 2) in the message parameters.
 
 ### Calling

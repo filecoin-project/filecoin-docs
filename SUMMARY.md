@@ -181,6 +181,8 @@
   * [Legacy FVM](protocol/fvm/legacy/README.md)
     * [Decentralized databases](protocol/fvm/legacy/decentralized-databases.md)
     * [Interplanetary consensus](protocol/fvm/legacy/interplanetary-consensus.md)
+    * [Deploy with Hardhat](protocol/fvm/legacy/deploy-with-hardhat.md)
+    * [Deploy with Foundry](protocol/fvm/legacy/deploy-with-foundry.md)
   * [Real-world assets reference architecture](protocol/fvm/cookbooks/rwa-reference-architecture.md)
 ## Reference
 

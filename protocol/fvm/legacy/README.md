@@ -1,7 +1,7 @@
 ---
 description: >-
-  Legacy FVM pages: Tableland decentralized databases and Interplanetary
-  Consensus (IPC). Third-party and archived projects that are not actively
+  Legacy FVM pages: Tableland decentralized databases, Interplanetary
+  Consensus (IPC), and the Hardhat and Foundry deploy guides. Third-party and archived projects that are not actively
   maintained in these docs.
 ---
 
@@ -13,6 +13,8 @@ description: >-
 | --- | --- |
 | [Decentralized databases](decentralized-databases.md) | Store storage-deal metadata in Tableland SQL tables instead of contract state, using SQL from a smart contract. |
 | [Interplanetary consensus](interplanetary-consensus.md) | What Interplanetary Consensus (IPC) is: a framework for scaling with subnets that have their own consensus, and how it relates to Filecoin. |
+| [Deploy with Hardhat](deploy-with-hardhat.md) | Deploy and test contracts on Filecoin with the FEVM Hardhat Kit. |
+| [Deploy with Foundry](deploy-with-foundry.md) | Deploy a contract on Filecoin with the FEVM Foundry Kit. |
 
 ## Related pages
 
