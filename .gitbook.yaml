@@ -211,7 +211,7 @@ redirects:
   developers/infrastructure/chain-indexers: storage-providers/architecture/network-indexer.md
   developers/infrastructure/development-wallets: protocol/fil/wallets.md
   developers/infrastructure/how-tos/run-a-local-network: protocol/networks/local-testnet.md
-  developers/infrastructure/how-tos/spin-up-a-lite-node: storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md
+  developers/infrastructure/how-tos/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
   developers/infrastructure/libraries: store-data/README.md
   developers/infrastructure/network-performance: protocol/networks/mainnet.md
   developers/infrastructure/networks: getting-started/what-is-filecoin/networks.md
@@ -442,7 +442,7 @@ redirects:
   nodes/implementations/overview: storage-providers/nodes/implementations/README.md
   nodes/implementations/venus: storage-providers/nodes/implementations/venus.md
   nodes/lite-nodes: storage-providers/nodes/lite-nodes/README.md
-  nodes/lite-nodes/spin-up-a-lite-node: storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md
+  nodes/lite-nodes/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
   nodes/node-providers: storage-providers/nodes/full-nodes/node-providers.md
   nodes/node-providers/ankr: storage-providers/nodes/full-nodes/node-providers.md
   nodes/node-providers/chainstack: storage-providers/nodes/full-nodes/node-providers.md
@@ -648,7 +648,7 @@ redirects:
   provide-storage/nodes/implementations/lotus: provide-storage/how-it-works.md
   provide-storage/nodes/implementations/venus: provide-storage/how-it-works.md
   provide-storage/nodes/lite-nodes: storage-providers/nodes/lite-nodes/README.md
-  provide-storage/nodes/lite-nodes/spin-up-a-lite-node: storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md
+  provide-storage/nodes/lite-nodes/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
   provide-storage/nodes/full-nodes: provide-storage/how-it-works.md
   provide-storage/nodes/full-nodes/pre-requisites: storage-providers/nodes/full-nodes/pre-requisites.md
   provide-storage/nodes/full-nodes/basic-setup: storage-providers/nodes/full-nodes/basic-setup.md
@@ -731,3 +731,4 @@ redirects:
   build/advanced/privacy-and-access-control: store-data/overview/privacy-and-access-control.md
   build/cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin-getting-started.md
   build/developing-contracts/call-built-in-actors: reference/built-in-actors/call-built-in-actors.md
+  storage-providers/nodes/lite-nodes/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
