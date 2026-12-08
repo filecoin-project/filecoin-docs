@@ -10,7 +10,7 @@ Filecoin Pin stores IPFS content on the Filecoin Network of decentralized Storag
 
 Three paths are available:
 
-* **CLI:** Upload files from your terminal on Filecoin Mainnet. Fund storage from your own wallet. [Get started here](../../../store-data/tools/filecoin-pin.md#getting-started).
+* **CLI:** Upload files from your terminal on Filecoin Mainnet. Fund storage from your own wallet. [Get started here](../../../store-data/tools/filecoin-pin.md#pin-your-first-file).
 * **GitHub Action:** Automate pinning of websites or build artifacts in your CI/CD pipeline.
 * **Website (demo):** Upload files in your browser using a pre-funded test wallet on Calibration testnet.
 
