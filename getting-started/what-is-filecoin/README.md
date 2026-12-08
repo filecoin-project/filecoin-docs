@@ -28,7 +28,7 @@ description: >-
 
 ## How it works, in brief
 
-Warm storage keeps data ready to read, and providers prove it with Proof of Data Possession (PDP). Archival storage keeps sealed copies of archives, and providers prove it with Proof of Replication (PoRep) and Proof of Spacetime. [How Filecoin works](../how-filecoin-works.md) walks through storing, proving, paying, and retrieving.
+Warm storage keeps data ready to read, and providers prove it with [Proof of Data Possession](../../core-concepts/proof-of-data-possession.md) (PDP). Archival storage keeps sealed copies of archives, and providers prove it with Proof of Replication (PoRep) and Proof of Spacetime. [How Filecoin works](../how-filecoin-works.md) walks through storing, proving, paying, and retrieving.
 
 ## Next steps
 

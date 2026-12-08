@@ -24,7 +24,7 @@ In order to check the current benchmarked performance of each of the below endpo
 
 ## Additional Notes:
 
-*   Chain.Love offers a [Lotus Lite node](../../../storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md) endpoint with the following command:
+*   Chain.Love offers a [Lotus Lite node](../../../protocol/networks/spin-up-a-lite-node.md) endpoint with the following command:
 
     ```shell
     FULLNODE_API_INFO=wss://filecoin.chain.love/ws lotus daemon --lite

@@ -11,7 +11,7 @@ description: >-
 
 ## What you get
 
-* **Warm storage** for data you read often. Providers keep it ready to download over HTTPS and prove they have it with Proof of Data Possession (PDP). The Filecoin SDK keeps two copies, with two different providers, by default.
+* **Warm storage** for data you read often. Providers keep it ready to download over HTTPS and prove they have it with [Proof of Data Possession](../core-concepts/proof-of-data-possession.md) (PDP). The Filecoin SDK keeps two copies, with two different providers, by default.
 * **Archival storage** for large datasets you rarely read but must keep. Providers seal the data and prove it with Proof of Replication (PoRep).
 * **Payments with Filecoin Pay.** You deposit funds once. Filecoin Pay pays providers over time, while they keep proving.
 * **A record anyone can check.** Every proof and every payment is recorded onchain.

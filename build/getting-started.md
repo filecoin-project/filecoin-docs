@@ -27,7 +27,7 @@ Filecoin provides multiple storage paths depending on how much control you need.
 
 Filecoin runs an EVM-compatible runtime, so you can write Solidity contracts and deploy them using familiar Ethereum tooling. Choose a [development framework](development-frameworks/README.md) (Remix, Hardhat, or Foundry), get [test tokens](developing-contracts/get-test-tokens.md) on Calibration, and deploy your first contract with the [ERC-20 quickstart](developing-contracts/erc-20-quickstart.md). Once deployed, [verify your contract](verification/README.md) through a block explorer.
 
-Filecoin contracts can also interact with the storage network directly. Use [Filecoin.sol](developing-contracts/filecoin.sol.md) to access storage primitives from Solidity, or [call built-in actors](developing-contracts/call-built-in-actors.md) to work with miner, market, and power actors on-chain.
+Filecoin contracts can also interact with the storage network directly. Use [Filecoin.sol](developing-contracts/filecoin.sol.md) to access storage primitives from Solidity, or [call built-in actors](../reference/built-in-actors/call-built-in-actors.md) to work with miner, market, and power actors on-chain.
 
 ### Integrate advanced features
 

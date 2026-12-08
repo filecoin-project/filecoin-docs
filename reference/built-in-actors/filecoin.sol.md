@@ -8,7 +8,7 @@ For conceptual information on built-in actors, including their purposes, how the
 
 ## Prerequisites
 
-Before you can call a built-in actor using the API, you must [import Filecoin.sol using one of the available methods](../../build/developing-contracts/call-built-in-actors.md#import-filecoinsol).
+Before you can call a built-in actor using the API, you must [import Filecoin.sol using one of the available methods](call-built-in-actors.md#import-filecoinsol).
 
 ## Works on
 
@@ -16,7 +16,7 @@ Filecoin.sol is for contracts deployed to Filecoin EVM networks that expose File
 
 ## Call a built-in actor
 
-For available actors and methods see [Available actors and methods](../../build/developing-contracts/call-built-in-actors.md#available-actors-and-methods).
+For available actors and methods see [Available actors and methods](call-built-in-actors.md#available-actors-and-methods).
 
 Once you’ve either imported particular contracts manually or installed `filecoin-solidity-api` using `npm`, create a callable method to access the built-in actor methods the way you normally would in a Solidity smart contract. Working examples of smart contracts that call built-in actor methods are available below.
 

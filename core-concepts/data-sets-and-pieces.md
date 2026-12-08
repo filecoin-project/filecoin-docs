@@ -33,7 +33,7 @@ Each data set has its own monthly fee, so fewer data sets cost less. See [Pricin
 
 The Filecoin SDK and [Filecoin Pin](../store-data/tools/filecoin-pin.md) store each file with two different providers by default. The Filecoin CLI stores one copy. Each copy is its own data set, with its own proofs and payment rail. If one provider fails, you can still download the other copy.
 
-The SDK picks providers from the Service Provider Registry, the onchain list of storage providers that offer Filecoin Cloud storage. The contracts call them service providers; they are the same thing.
+The SDK picks providers from the [Service Provider Registry](../reference/contracts/service-provider-registry.md), the onchain list of storage providers that offer Filecoin Cloud storage. The contracts call them service providers; they are the same thing.
 
 * **First copy:** an endorsed provider, one that has made extra operational commitments.
 * **Other copies:** approved providers, which meet published quality criteria.

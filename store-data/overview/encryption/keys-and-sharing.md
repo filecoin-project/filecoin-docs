@@ -66,3 +66,5 @@ Holding a keyspace or scope key enables both encryption and decryption beneath i
 Revoking a session key does not erase encryption keys already shared. Creating a child scope also leaves an ancestor-key holder with access. To exclude that holder from new versions, create a new keyspace and re-encrypt the content with new keys. Previously shared keys and copies remain usable.
 
 For API details, see [Keysmith](https://github.com/FilOzone/synapse-sdk/blob/master/packages/keysmith/README.md#api) and the [encryption envelope](https://github.com/FilOzone/synapse-sdk/blob/master/packages/filecoin-encryption-envelope/README.md).
+
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/overview/encryption/keys-and-sharing)
