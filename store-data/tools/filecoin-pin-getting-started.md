@@ -19,7 +19,7 @@ This guide walks you through pinning your first file to Filecoin using the Filec
 
 Before starting, make sure you have:
 
-* **An Ethereum-style wallet on Filecoin** - MetaMask is the easiest option. If you don't have one set up, see [Wallets](../../../protocol/fil/wallets.md) and [Metamask setup](../../../protocol/fil/wallets.md).
+* **An Ethereum-style wallet on Filecoin** - MetaMask is the easiest option. If you don't have one set up, see [Wallets](../../protocol/fil/wallets.md) and [Metamask setup](../../protocol/fil/wallets.md).
 * **FIL in your wallet** - to pay transaction gas fees on Filecoin.
 * **USDFC in your wallet** - to pay for storage. USDFC is the stablecoin used by Filecoin Onchain Cloud. The easiest way to get some is to [swap FIL for USDFC on Sushi](https://www.sushi.com/filecoin/swap?token0=NATIVE&token1=0x80b98d3aa09ffff255c3ba4a241111ff1262f045).
 * **Node.js 24 or later** - the Filecoin Pin CLI runs on Node.js. Install from [nodejs.org](https://nodejs.org/) or via your package manager.
@@ -315,6 +315,6 @@ You've successfully pinned your first file to Filecoin. You now have:
 
 * 📖 Run `filecoin-pin --help` to explore advanced usage, including auto-funding and custom provider selection.
 * 🔍 Want to understand what's happening behind the scenes? Read [Behind the Scenes of Adding a File](https://github.com/filecoin-project/filecoin-pin/blob/master/documentation/behind-the-scenes-of-adding-a-file.md) for a deep dive into each step.
-* 🤖 Automate pinning in your CI/CD pipeline with the [Filecoin Pin GitHub Action](github-action.md).
+* 🤖 Automate pinning in your CI/CD pipeline with the [Filecoin Pin GitHub Action](../../build/cookbook/filecoin-pin/github-action.md).
 * 💬 Join the community in Filecoin Slack [#fil-foc](https://filecoinproject.slack.com/archives/C07CGTXHHT4) for help, discussion, and updates.
 * 🐛 Found a bug or have a feature request? [Open an issue](https://github.com/filecoin-project/filecoin-pin/issues) on GitHub.

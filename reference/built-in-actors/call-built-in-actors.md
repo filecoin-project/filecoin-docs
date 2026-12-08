@@ -6,7 +6,7 @@ description: >-
 # Call built-in actors
 
 {% hint style="info" %}
-For conceptual information on built-in actors, including their purposes, how they work and available types, see the [conceptual guide](../../reference/built-in-actors/)
+For conceptual information on built-in actors, including their purposes, how they work and available types, see the [conceptual guide](.)
 {% endhint %}
 
 Built-in actors can be invoked using the Protocol _JSON-RPC_ API or the Filecoin.sol API.
@@ -249,7 +249,7 @@ cd libs
 
 ### Call a built-in actor
 
-Once you’ve either imported particular contracts manually or installed `filecoin-solidity-api` using npm, create a callable method to access the built-in actor methods the way you normally would in a Solidity smart contract. See the [Filecoin.sol guide](filecoin.sol.md) for npm import examples and the [reference guide](../../reference/built-in-actors/filecoin.sol.md) for actor-specific method examples.
+Once you’ve either imported particular contracts manually or installed `filecoin-solidity-api` using npm, create a callable method to access the built-in actor methods the way you normally would in a Solidity smart contract. See the [Filecoin.sol guide](../../build/developing-contracts/filecoin.sol.md) for npm import examples and the [reference guide](filecoin.sol.md) for actor-specific method examples.
 
 
 

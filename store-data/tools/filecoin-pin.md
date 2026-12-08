@@ -43,7 +43,7 @@ For how Filecoin and IPFS fit together, see [Filecoin and IPFS](../../core-conce
 
 | Use case | Guide |
 | --- | --- |
-| Pin your first file from the terminal | [Pin your first file](../../build/cookbook/filecoin-pin/getting-started.md) |
+| Pin your first file from the terminal | [Pin your first file](filecoin-pin-getting-started.md) |
 | Move content you already pinned elsewhere | [Migrate pinned data with ipfs2foc](../../guides/migrate-pinned-data-with-ipfs2foc.md) |
 | Host a static website | [Host a static website](../../guides/host-a-static-website.md) |
 | Pin a website on every release | [Pin a website with GitHub Actions](../../guides/pin-a-website-with-github-actions.md) |

@@ -184,19 +184,19 @@ redirects:
   builder-cookbook/dapps/decentralized-database: build/advanced/decentralized-databases.md
   builder-cookbook/dapps/oracles: build/advanced/oracles.md
   builder-cookbook/data-storage: build/cookbook/README.md
-  builder-cookbook/data-storage/privacy-and-access-control: build/advanced/privacy-and-access-control.md
+  builder-cookbook/data-storage/privacy-and-access-control: store-data/overview/privacy-and-access-control.md
   builder-cookbook/data-storage/retrieve-data: build/cookbook/retrieve-data.md
   builder-cookbook/data-storage/store-data: build/cookbook/store-data.md
   builder-cookbook/overview: build/cookbook/README.md
   builder-cookbook/table-of-contents: build/cookbook/README.md
   builder-cookbook/filecoin-pin/dapp-demo: build/cookbook/filecoin-pin/dapp-demo.md
   builder-cookbook/filecoin-pin/erc-8004-agent-registration: build/cookbook/filecoin-pin/erc-8004-agent-registration.md
-  builder-cookbook/filecoin-pin/filecoin-pin-cli: build/cookbook/filecoin-pin/getting-started.md
-  builder-cookbook/filecoin-pin/getting-started: build/cookbook/filecoin-pin/getting-started.md
+  builder-cookbook/filecoin-pin/filecoin-pin-cli: store-data/tools/filecoin-pin-getting-started.md
+  builder-cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin-getting-started.md
   builder-cookbook/filecoin-pin/github-action: build/cookbook/filecoin-pin/github-action.md
   builder-cookbook/filecoin-pin/faq: build/cookbook/filecoin-pin/faq.md
   builder-cookbook/filecoin-pin: build/cookbook/filecoin-pin/README.md
-  build/cookbook/filecoin-pin/filecoin-pin-cli: build/cookbook/filecoin-pin/getting-started.md
+  build/cookbook/filecoin-pin/filecoin-pin-cli: store-data/tools/filecoin-pin-getting-started.md
   community: getting-started/what-is-filecoin/README.md
   community/chat-and-discussion-forums: getting-started/what-is-filecoin/README.md
   community/contribute/contribution-tutorial: getting-started/what-is-filecoin/README.md
@@ -482,7 +482,7 @@ redirects:
   smart-contracts/advanced/wrapped-fil: build/advanced/wrapped-fil.md
   smart-contracts/developing-contracts: build/developing-contracts/best-practices.md
   smart-contracts/developing-contracts/best-practices: build/developing-contracts/best-practices.md
-  smart-contracts/developing-contracts/call-built-in-actors: build/developing-contracts/call-built-in-actors.md
+  smart-contracts/developing-contracts/call-built-in-actors: reference/built-in-actors/call-built-in-actors.md
   smart-contracts/developing-contracts/client-contract-tutorial: store-data/README.md
   smart-contracts/developing-contracts/erc-20-quickstart: build/developing-contracts/erc-20-quickstart.md
   smart-contracts/developing-contracts/filecoin.sol: build/developing-contracts/filecoin.sol.md
@@ -726,3 +726,8 @@ redirects:
   build-on-filecoin/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
   core-concepts/filecoin-for-agents: core-concepts/filecoin-for-agents.md
   getting-started/how-storage-works/filecoin-and-ipfs: core-concepts/filecoin-and-ipfs.md
+  build/advanced/encryption: store-data/overview/encryption/README.md
+  build/advanced/encryption/keys-and-sharing: store-data/overview/encryption/keys-and-sharing.md
+  build/advanced/privacy-and-access-control: store-data/overview/privacy-and-access-control.md
+  build/cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin-getting-started.md
+  build/developing-contracts/call-built-in-actors: reference/built-in-actors/call-built-in-actors.md

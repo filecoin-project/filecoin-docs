@@ -40,7 +40,7 @@ Your application encrypts the file before passing it to the storage API. Provide
 
 Keep data with different readers in separate encrypted files. Sharing the key to a single encrypted archive gives access to everything inside it.
 
-See [Encryption](../advanced/encryption/README.md) under Advanced for an upload and download example, recovery requirements, and instructions for sharing access.
+See [Encryption](../../store-data/overview/encryption/README.md) under Advanced for an upload and download example, recovery requirements, and instructions for sharing access.
 
 ### <mark style="color:blue;">Store large data with Filecoin Onchain Cloud</mark>
 
@@ -57,7 +57,7 @@ Use the FOC stack for programmatic, verifiable storage at scale:
 For smaller datasets and managed ingestion paths:
 
 * [Storage onramps overview](../../getting-started/choose-a-storage-option.md)
-* [Filecoin Pin getting started](filecoin-pin/getting-started.md)
+* [Filecoin Pin getting started](../../store-data/tools/filecoin-pin-getting-started.md)
 * [Lighthouse documentation](https://docs.lighthouse.storage/)
 
 ### <mark style="color:blue;">Monitor storage deal status from a smart contract</mark>
