@@ -32,7 +32,6 @@ Filecoin Pin stores your content on warm storage, at 2.50 USDFC per TiB per mont
 
 ## Start here
 
-* [Filecoin Pin](../../store-data/tools/filecoin-pin.md): what it is and how it works.
-* [Filecoin Pin quickstart](../../store-data/tools/filecoin-pin-getting-started.md): store your first file from the command line.
+* [Filecoin Pin](../../store-data/tools/filecoin-pin.md): what it is, how it works, and how to store your first file from the command line.
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/paths/migrate-from-ipfs)

@@ -57,7 +57,7 @@ Use the FOC stack for programmatic, verifiable storage at scale:
 For smaller datasets and managed ingestion paths:
 
 * [Storage onramps overview](../../getting-started/choose-a-storage-option.md)
-* [Filecoin Pin getting started](../../store-data/tools/filecoin-pin-getting-started.md)
+* [Filecoin Pin getting started](../../store-data/tools/filecoin-pin.md#pin-your-first-file)
 * [Lighthouse documentation](https://docs.lighthouse.storage/)
 
 ### <mark style="color:blue;">Monitor storage deal status from a smart contract</mark>

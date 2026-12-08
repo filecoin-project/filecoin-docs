@@ -62,7 +62,6 @@
 * [Filecoin SDK](store-data/tools/filecoin-sdk.md)
 * [Filecoin CLI](store-data/tools/filecoin-cli.md)
 * [Filecoin Pin](store-data/tools/filecoin-pin.md)
-  * [Getting started](store-data/tools/filecoin-pin-getting-started.md)
 * [Filecoin Pay](store-data/tools/filecoin-pay.md)
 * [Storage onramps](store-data/tools/storage-onramps.md)
 * [Local devnet](store-data/resources/local-devnet.md)

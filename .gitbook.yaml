@@ -191,12 +191,12 @@ redirects:
   builder-cookbook/table-of-contents: build/cookbook/README.md
   builder-cookbook/filecoin-pin/dapp-demo: build/cookbook/filecoin-pin/dapp-demo.md
   builder-cookbook/filecoin-pin/erc-8004-agent-registration: build/cookbook/filecoin-pin/erc-8004-agent-registration.md
-  builder-cookbook/filecoin-pin/filecoin-pin-cli: store-data/tools/filecoin-pin-getting-started.md
-  builder-cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin-getting-started.md
+  builder-cookbook/filecoin-pin/filecoin-pin-cli: store-data/tools/filecoin-pin.md
+  builder-cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin.md
   builder-cookbook/filecoin-pin/github-action: build/cookbook/filecoin-pin/github-action.md
   builder-cookbook/filecoin-pin/faq: build/cookbook/filecoin-pin/faq.md
   builder-cookbook/filecoin-pin: build/cookbook/filecoin-pin/README.md
-  build/cookbook/filecoin-pin/filecoin-pin-cli: store-data/tools/filecoin-pin-getting-started.md
+  build/cookbook/filecoin-pin/filecoin-pin-cli: store-data/tools/filecoin-pin.md
   community: getting-started/what-is-filecoin/README.md
   community/chat-and-discussion-forums: getting-started/what-is-filecoin/README.md
   community/contribute/contribution-tutorial: getting-started/what-is-filecoin/README.md
@@ -729,7 +729,7 @@ redirects:
   build/advanced/encryption: store-data/overview/encryption/README.md
   build/advanced/encryption/keys-and-sharing: store-data/overview/encryption/keys-and-sharing.md
   build/advanced/privacy-and-access-control: store-data/overview/privacy-and-access-control.md
-  build/cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin-getting-started.md
+  build/cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin.md
   build/developing-contracts/call-built-in-actors: reference/built-in-actors/call-built-in-actors.md
   storage-providers/nodes/lite-nodes/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
   build/developing-contracts/best-practices: protocol/fvm/best-practices.md

@@ -30,6 +30,36 @@ description: >-
 
 For how Filecoin and IPFS fit together, see [Filecoin and IPFS](../../core-concepts/filecoin-and-ipfs.md).
 
+## Install
+
+You need Node.js 24 or newer.
+
+```sh
+npm install -g filecoin-pin
+```
+
+It uses Filecoin mainnet unless you choose another network, so storage costs real USDFC.
+
+## Pin your first file
+
+1. **Log in.** Run `filecoin-pin login`. It opens the [Filecoin Pay Console](https://pay.filecoin.cloud/console), where you approve a session key for this machine from your wallet. The key can store data but can't move funds.
+2. **Fund your account.** A session key can't move funds, so you do this step yourself from your wallet, in the Pay Console. See [Fund storage](../warm-storage/fund-storage.md). `filecoin-pin balance` then shows your funds and how many days of storage they cover.
+3. **Pin a file.** Run `filecoin-pin add ./my-file.txt`. Add `--dry-run` first to see the cost without uploading. The command prints the file's root CID.
+4. **Get it back.** Run `filecoin-pin get <cid> ./output`. It downloads the upload into `./output` and checks it against its CID.
+
+## What you can do
+
+| Command | What it does | Guide |
+| --- | --- | --- |
+| `filecoin-pin login` | Approve a session key for this machine | [Delegate access with session keys](../warm-storage/delegate-access-with-session-keys.md) |
+| `filecoin-pin payments setup`, `payments fund` | Approve payments and set your deposit, signed with your wallet's private key | [Fund storage](../warm-storage/fund-storage.md) |
+| `filecoin-pin add`, `import` | Upload a file, a folder or a CAR file | [Upload data](../warm-storage/upload-data.md) |
+| `filecoin-pin get` | Download an upload and check it | [Retrieve data](../warm-storage/retrieve-data.md) |
+| `filecoin-pin data-set ls`, `remove` | List data sets and remove pieces | [Manage data sets](../warm-storage/manage-data-sets.md) |
+| `filecoin-pin balance` | Show your balances and runway | [Monitor balance and proofs](../warm-storage/monitor-balance-and-proofs.md) |
+
+The [Filecoin Pin CLI reference](../../reference/filecoin-pin-cli.md) lists every command and option.
+
 ## Ways to use it
 
 | Way | Use it when |
@@ -43,7 +73,6 @@ For how Filecoin and IPFS fit together, see [Filecoin and IPFS](../../core-conce
 
 | Use case | Guide |
 | --- | --- |
-| Pin your first file from the terminal | [Pin your first file](filecoin-pin-getting-started.md) |
 | Move content you already pinned elsewhere | [Migrate pinned data with ipfs2foc](../../guides/migrate-pinned-data-with-ipfs2foc.md) |
 | Host a static website | [Host a static website](../../guides/host-a-static-website.md) |
 | Pin a website on every release | [Pin a website with GitHub Actions](../../guides/pin-a-website-with-github-actions.md) |

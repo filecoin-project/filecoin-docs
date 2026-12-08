@@ -37,7 +37,7 @@ Filecoin Pin is for anyone who needs reliable, verifiable IPFS pinning:
 
 The fastest path to pinning your first file is the **Getting Started** guide below. It walks you through installing the CLI, connecting your wallet, depositing storage credit, and pinning content - end to end.
 
-1. [**Getting Started**](../../../store-data/tools/filecoin-pin-getting-started.md) - Install Filecoin Pin and pin your first file in around 10 minutes. Start here.
+1. [**Getting Started**](../../../store-data/tools/filecoin-pin.md#pin-your-first-file) - Install Filecoin Pin and pin your first file in around 10 minutes. Start here.
 2. [**Migrating IPFS pins to Filecoin Onchain Cloud**](migrate-ipfs-pins/README.md) - Bring CIDs you have already pinned on IPFS onto Filecoin Onchain Cloud, unchanged.
 3. [Filecoin Pin GitHub Actions](github-action.md) - Automate pinning of websites or build artifacts as part of your CI/CD pipeline.
 4. [Filecoin Pin dApp Demo](dapp-demo.md) - Run or fork a demo dApp showing browser-based file uploads to Filecoin.

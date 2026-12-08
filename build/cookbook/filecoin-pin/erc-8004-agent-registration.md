@@ -51,7 +51,7 @@ Agent cards need persistent storage with provable guarantees. Unlike generic IPF
 Before starting, you'll need:
 
 1. **Filecoin Pin CLI** - Follow the complete setup guide here:
-   * [Filecoin Pin Getting Started](../../../store-data/tools/filecoin-pin-getting-started.md)
+   * [Filecoin Pin Getting Started](../../../store-data/tools/filecoin-pin.md#pin-your-first-file)
    * This covers wallet creation, funding your wallet with FIL and USDFC, and payment setup
 2.  **Foundry** - Ethereum development toolkit for contract interactions
 
@@ -752,7 +752,7 @@ Coming soon, stay tuned!
 
 * [**ERC-8004 Specification**](https://eips.ethereum.org/EIPS/eip-8004)
 * [**Reference Implementation**](https://github.com/ChaosChain/trustless-agents-erc-ri)
-* [**Filecoin Pin Getting Started**](../../../store-data/tools/filecoin-pin-getting-started.md)
+* [**Filecoin Pin Getting Started**](../../../store-data/tools/filecoin-pin.md#pin-your-first-file)
 * [**Base Sepolia Explorer**](https://sepolia.basescan.org)
 * [**GitHub MCP Server**](https://github.com/github/github-mcp-server)
 

@@ -54,6 +54,6 @@ The `publish` skill runs on mainnet only. It has no testnet mode. Everything you
 
 4. **Ask the agent to publish something.** Say "publish this," "share this file," or "pin this." The agent hands back a link like `https://inbrowser.link/ipfs/<cid>`, first as soon as the CID is known, then confirmed once the upload is checked.
 
-To run the CLI without the skill, see [Filecoin Pin: Getting Started](../../../store-data/tools/filecoin-pin-getting-started.md).
+To run the CLI without the skill, see [Pin your first file](../../../store-data/tools/filecoin-pin.md#pin-your-first-file).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/filecoin-skill/skills-catalog/publish)
