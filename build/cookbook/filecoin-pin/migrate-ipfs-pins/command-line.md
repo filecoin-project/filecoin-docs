@@ -11,7 +11,7 @@ The `ipfs2foc` CLI migrates your pins in a single command. It handles files of a
 This is the recommended path for any serious migration.
 
 {% hint style="info" %}
-**`ipfs2foc` is a bridge.** This migration logic is actively being moved into a native `filecoin-pin migrate` subcommand. Everything on this page works today, but once that subcommand lands it becomes the supported path, and migrating will be one command inside the [Filecoin Pin](../README.md) tool you already use for new uploads.
+**`ipfs2foc` is a bridge.** This migration logic is now built into Filecoin Pin 3.0 as `filecoin-pin backup` (alias `migrate`), which is the supported path: one command inside the [Filecoin Pin](../README.md) tool you already use for new uploads. Everything on this page still works.
 {% endhint %}
 
 ***
