@@ -45,7 +45,7 @@ Performance is a critical aspect of a storage provider setup, particularly when 
 
 By using iperf or iperf3, you can determine the maximum network throughput between two systems. This can help you identify potential performance issues, such as network congestion or insufficient bandwidth. By running network benchmarks, you can also determine the impact of changes to the network setup, such as adding or removing hardware components.
 
-As we are dealing with high network throughput requirements between multiple systems (to and from Boost, between the PC1 and PC2 workers and from PC2 to lotus-miner) it is worth learning to work with [`iperf` and `iperf3`](https://iperf.fr), which allow for easy network benchmarking.
+As we are dealing with high network throughput requirements between multiple systems (to and from the deal market, between the PC1 and PC2 workers, and from the sealing workers to long-term storage) it is worth learning to work with [`iperf` and `iperf3`](https://iperf.fr), which allow for easy network benchmarking.
 
 As a storage provider, you also need to make trade-offs between performance and cost. Higher bandwidth networks typically offer better performance but come with a higher cost. Therefore, you need to perform calculations to determine whether investing in a higher bandwidth network is worth the cost.
 

@@ -30,7 +30,7 @@ echo 'net.core.rmem_max=2097152'     | sudo tee -a /etc/sysctl.conf
 echo 'net.core.rmem_default=2097152' | sudo tee -a /etc/sysctl.conf
 ```
 
-To build from source (needed for Calibration Testnet), also install Go (the version in Curio's `go.mod`) and Rust. On GPU machines, install your NVIDIA driver and CUDA Toolkit 12 or later.
+To build from source (needed for Calibration Testnet), also install Go (at least the versions in Lotus's and Curio's `go.mod`: 1.26.10 for Lotus v1.39.2) and Rust. On GPU machines, install your NVIDIA driver and CUDA Toolkit 12 or later.
 
 ## Step 2: Run the Lotus chain node
 
@@ -78,8 +78,8 @@ echo "$(whoami) soft nofile 1048576" | sudo tee -a /etc/security/limits.conf
 echo "$(whoami) hard nofile 1048576" | sudo tee -a /etc/security/limits.conf
 ulimit -n 1048576
 
-wget https://software.yugabyte.com/releases/2.25.1.0/yugabyte-2.25.1.0-b381-linux-x86_64.tar.gz
-tar xvfz yugabyte-2.25.1.0-b381-linux-x86_64.tar.gz && cd yugabyte-2.25.1.0
+wget https://software.yugabyte.com/releases/2025.2.7.0/yugabyte-2025.2.7.0-b107-linux-x86_64.tar.gz
+tar xvfz yugabyte-2025.2.7.0-b107-linux-x86_64.tar.gz && cd yugabyte-2025.2.7.0
 ./bin/post_install.sh
 ./bin/yugabyted start --advertise_address 127.0.0.1 \
   --master_flags rpc_bind_addresses=127.0.0.1 \
@@ -164,7 +164,7 @@ sudo systemctl enable --now curio.service
 
 If you built from source, create the systemd unit first. See [Curio service](https://docs.curiostorage.org/curio-service).
 
-Open the dashboard through an SSH tunnel to port 4701. It has no login, so never open that port to the internet. To add machines, install Curio on each one, copy `/etc/curio.env` with the right layers, and start the service.
+Open the dashboard through an SSH tunnel to port 4701, at `https://127.0.0.1:4701` (expect a self-signed certificate warning). On first visit, create an admin username and password. Never open that port to the internet. To add machines, install Curio on each one, copy `/etc/curio.env` with the right layers, and start the service.
 
 ## Step 8: Attach storage
 
