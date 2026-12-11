@@ -60,7 +60,7 @@ Your deposit isn't spent all at once. It must always cover 30 days of storage at
 
 ## Archival storage pricing
 
-Archival storage has one price per TiB per month, for a term of at least 6 months. Retrieval is charged per TiB, with one free full retrieval of your dataset a year. Proofs are always free. See the [FCSS client app](https://clients.fcss.fidl.tech/#pricing) for current prices.
+Archival storage costs $4 per TiB per month in total for the two copies of your dataset, for a term of at least 6 months. Retrieval costs about $10 per TiB, with one free full retrieval of your dataset a year. Proofs are always free.
 
 ## Learn more
 

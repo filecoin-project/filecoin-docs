@@ -22,7 +22,7 @@ You don't lock up any FIL. You only keep a small FIL balance to pay for proof me
 
 ## Archival storage (FCSS)
 
-A client publishes a deal on the PoRep Market with its terms: how long, the price, and how fast and reliably the data must be ready to download. The market matches the deal to an offer you publish. You download the data and seal it. While the deal runs, Filecoin Pay pays you in USDFC based on how well you meet its terms. You can also charge for downloads.
+A client publishes a deal on the PoRep Market with its terms: how long, and how fast and reliably the data must be ready to download. The market matches the deal to an offer you publish. You download the data and seal it. While the deal runs, Filecoin Pay pays you in USDFC only while you meet its terms. A 0.5% network fee comes off when payments settle. You can also charge for downloads.
 
 The data is sealed into your sectors, so it also counts toward your storage power and block rewards.
 

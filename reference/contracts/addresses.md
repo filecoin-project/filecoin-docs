@@ -5,7 +5,7 @@ description: >-
 
 # Contract addresses
 
-**Filecoin Cloud contract addresses, chain IDs and RPC endpoints for Mainnet and the Calibration Testnet.** The Filecoin SDK has these built in, so you only need them to call a contract directly.
+**Filecoin Cloud contract addresses, chain IDs and RPC endpoints for Mainnet and the Calibration Testnet.** The Filecoin SDK has these built in, so you only need them to call a contract directly. Archival storage (FCSS) contracts are listed under [Archival storage (PoRep Market)](#archival-storage-porep-market).
 
 ## Networks
 
@@ -44,11 +44,28 @@ description: >-
 | Endorsements | `0xAA2f7CfC7ecAc616EC9C1f6d700fAd19087FAC84` |
 | Multicall3 | `0xcA11bde05977b3631167028862bE2a173976CA11` |
 
+## Archival storage (PoRep Market)
+
+FCSS runs on Mainnet only. These are the proxy addresses of the PoRep Market contracts on Mainnet:
+
+| Contract | Address |
+| --- | --- |
+| PoRep Market | `0x02328379543e47bA8AeD039B08aA8cC836584E74` |
+| SP Registry (PoRep Market) | `0x929CB130db8c2186f0a16809B7E5e25d6Aad5608` |
+| Validator Factory | `0x655634a735245FD8A7e84F7A73cadc59277E5c7c` |
+| Sector Evidence Adapter | `0x207E4965691D658bcD5239d689887d0E9C9e8233` |
+| SLI Oracle | `0x262f148B10858A09343392D3daCc05A072a0250e` |
+| SLI Scorer | `0x4Ea6b6f6125E51Aa90554450aefeD251D69F1D50` |
+| PoRep Market View Helper | `0xf989F4d004409bdf185d5d1CAddB2BBd8f26a025` |
+
+PoRep Market deals are paid through the same Filecoin Pay contract as warm storage. See [PoRep Market contracts](porep-market.md).
+
 ## Next steps
 
 * [Filecoin Warm Storage Service contract](fwss.md): the functions of the main storage contract.
 * [Filecoin Pay contract](filecoin-pay.md): deposits, operator approvals and payment rails.
 * [PDP Verifier contract](pdp-verifier.md): the contract that checks storage proofs.
 * [Service Provider Registry contract](service-provider-registry.md): how providers register.
+* [PoRep Market contracts](porep-market.md): the contracts behind archival storage (FCSS).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/contracts/addresses)

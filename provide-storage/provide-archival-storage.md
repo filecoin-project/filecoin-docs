@@ -10,10 +10,10 @@ description: >-
 
 ## How it works
 
-1. A client proposes a deal on the PoRep Market with its terms: how long, the price, how often the data must be downloadable, and how fast.
+1. A client proposes a deal on the PoRep Market with its terms: how long, how often the data must be downloadable, and how fast.
 2. The market matches the deal to an offer you publish.
 3. You download the data, seal it, and keep a copy ready to download.
-4. While the deal runs, Filecoin Pay pays you in USDFC based on how well you meet its terms.
+4. While the deal runs, Filecoin Pay pays you in USDFC only while you meet its terms. A 0.5% network fee comes off when payments settle.
 
 ## Tools you'll use
 
@@ -28,6 +28,7 @@ description: >-
 ## Before you start
 
 * A running sealing cluster with Curio's storage market on, reachable at `https://<your-domain>` from outside. See [Build a sealing cluster](build-a-sealing-cluster.md), Steps 1 to 10.
+* Curio's Market 2.0 set up to take DDO deals. In the Curio GUI's [Market 2.0](https://docs.curiostorage.org/market-2.0) settings, enable the `ddo_v1` and `retrieval_v1` products and the `offline` data source. Also enable the `http` data source if you want Curio to download pieces itself when a client gives a source URL. Clients' tooling checks these before it sends you any piece, and stops if they're off.
 * Disk for a ready-to-download copy of client data.
 * Bandwidth to download large datasets, often many TiB, and to serve downloads.
 * Python 3.10 or newer and `aria2` (`sudo apt install aria2`) on the machine that downloads deal data.
@@ -84,10 +85,10 @@ List the deals matched to you, then download and seal one:
 
 ```sh
 python3 ./porep_tooling_cli.py sp get-deals ACCEPTED
-python3 ./porep_tooling_cli.py sp onboard-data <deal-id> --output-dir /mnt/fcss-downloads --port 443 --claim-allocations curio
+python3 ./porep_tooling_cli.py sp onboard-data <deal-id> --output-dir /mnt/fcss-downloads --port 443
 ```
 
-`onboard-data` downloads every piece of the deal and hands each one to Curio to seal. Track progress with `sp get-allocations <deal-id>` and `sp get-claims`.
+Your Curio already knows every piece of the deal: the client submitted each one to it as a deal. `onboard-data` downloads the pieces from the client's bucket, named the way Curio expects, so Curio can seal them. Curio seals each piece with the notification the market needs to activate the deal. If the client submitted the deal with a source URL, Curio downloads the pieces itself and you don't run `onboard-data`. To see which pieces are still waiting, run `sp get-piece-notifications <deal-id> --not-accepted`.
 
 ## Step 6: Serve downloads
 
