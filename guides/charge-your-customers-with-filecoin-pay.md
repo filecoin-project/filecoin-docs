@@ -100,7 +100,7 @@ The customer's lockup grows to cover `ratePerEpoch × lockupPeriod`, plus any fi
 
 ## Step 5: Settle and end
 
-* The payer, payee, or operator can settle a rail to release due payments.
+* Anyone can settle a rail to release due payments. Usually the payee or your contract does it.
 * To stop, terminate the rail. The payee can still be paid from the lockup until the rail's end epoch.
 
 ## Check it worked

@@ -28,24 +28,9 @@ const endpoints = [
   {
     network: "Filecoin mainnet",
     source: "networks-and-tools/networks/mainnet/rpcs.md",
-    url: "https://filecoin.chainup.net/rpc/v1",
-  },
-  {
-    network: "Filecoin mainnet",
-    source: "networks-and-tools/networks/mainnet/rpcs.md",
-    url: "wss://filecoin.chainup.net/rpc/v1",
-  },
-  {
-    network: "Filecoin mainnet",
-    source: "networks-and-tools/networks/mainnet/rpcs.md",
     url: "https://fil.nownodes.io",
     expected: "auth",
     note: "Docs say signup/API access may be required.",
-  },
-  {
-    network: "Filecoin mainnet",
-    source: "networks-and-tools/networks/mainnet/rpcs.md",
-    url: "https://filecoin.lava.build",
   },
   {
     network: "Filecoin Calibration",

@@ -47,7 +47,7 @@ curl -X POST -H "Content-Type: application/json" \
 Test FIL (`tFIL`) has no value. Get it from a faucet:
 
 * [Chainsafe faucet](https://faucet.calibnet.chainsafe-fil.io)
-* [Zondax faucet](https://beryx.zondax.ch/faucet/)
+* [Beryx faucet](https://beryx.io/faucet)
 * [Forest Explorer faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet)
 * [USDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc), for test USDFC
 
@@ -79,7 +79,7 @@ Bootstrap peers are in the Lotus repository, at `build/bootstrap/calibnet.pi` on
 
 ## Block explorers
 
-* [Beryx](https://beryx.zondax.ch)
+* [Beryx](https://beryx.io)
 * [Filfox](https://calibration.filfox.info)
 * [Filscan](https://calibration.filscan.io/)
 * [Blockscout](https://filecoin-testnet.blockscout.com): an open-source explorer for the EVM runtime

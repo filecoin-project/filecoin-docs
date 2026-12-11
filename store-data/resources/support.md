@@ -38,6 +38,15 @@ Don't report security issues in public channels. Contact the team privately at t
 
 ## Ask the community
 
-Ask questions and get help from other builders and the team in the [Filecoin community channels](https://github.com/filecoin-project/filecoin-pin?tab=readme-ov-file#community-and-support).
+Ask questions and get help from other builders and the team in the Filecoin Slack. Not on it yet? [Join here](https://filecoin.io/slack).
+
+| Channel | For |
+| --- | --- |
+| `#fil-foc` | Filecoin Cloud, the Filecoin SDK, the Filecoin CLI and Filecoin Pin |
+| `#fil-sp-help` | Running a warm or archival storage provider (PDP, FWSS and FCSS) |
+| `#fil-curio-help` | Curio |
+| `#fil-lotus-help` | Lotus |
+| `#fil-help` | General questions about Filecoin |
+| `#fil-network-announcements` | Network upgrades and other announcements |
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/resources/support)
