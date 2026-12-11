@@ -79,7 +79,7 @@ To build the nodes, you’ll need some specific software. Run the following comm
 2.  Install Go and add `/usr/local/go/bin` to your `$PATH` variable:\\
 
     ```shell
-    wget -c https://golang.org/dl/go1.18.8.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
+    wget -c https://go.dev/dl/go1.26.10.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
     ```
 3. You may need to export `/usr/local/go/bin` to your `$PATH`. This process changes depending on which shell you’re using:
 

@@ -17,11 +17,11 @@ A deal moves through these steps:
 1. **Prepare the data.** Pack your files into CAR files that fit a sector. A sector is 32 GiB or 64 GiB, and a piece is padded to a power-of-two size. Each piece has a piece CID. Tools such as [Singularity](https://github.com/data-preservation-programs/singularity) and the [data-prep-tools](https://github.com/filecoin-project/data-prep-tools) CLIs do this. A provider can also prepare the data for you.
 2. **Agree the terms.** Choose a provider and agree the price per epoch, the duration, the start epoch and the collateral. A deal must last between 180 days and 1,278 days.
 3. **Fund the deal.** Both sides lock FIL in the Market actor. The client adds its balance with `AddBalance`. The provider adds the deal's collateral, which must be at least a network minimum that depends on the size of the deal and the circulating supply. The client's collateral is optional: its minimum is zero.
-4. **Propose the deal.** The client signs a deal proposal with the piece CID, piece size, provider, price, start and end epoch, and collateral, and sends the signed proposal and the data to the provider. The data goes offchain, usually over HTTP. Deal-market software such as [Boost](https://boost.filecoin.io/) receives it on the provider's side.
+4. **Propose the deal.** The client signs a deal proposal with the piece CID, piece size, provider, price, start and end epoch, and collateral, and sends the signed proposal and the data to the provider. The data goes offchain, usually over HTTP. Deal-market software, such as Curio's built-in storage market, receives it on the provider's side.
 5. **Publish the deal.** The provider checks the proposal, then calls `PublishStorageDeals` on the Market actor from its worker or control address. The chain returns a deal ID.
 6. **Seal the sector.** The provider puts the piece in a sector and seals it. See [Storage proving](economics/storage-proving.md). The deal becomes active when the sealed sector is proven onchain. This must happen before the start epoch. If it doesn't, the deal is invalid and the provider loses its deal collateral.
 7. **Payment and proof.** Payment accrues in a straight line between the start and end epoch, at the agreed price per epoch. For the whole term, the provider keeps proving the sector with WindowPoSt, and faults are [slashed](economics/slashing.md).
-8. **Retrieve.** The provider can keep an unsealed copy to serve retrievals, and sets its own price for them. Boost handles HTTP retrievals.
+8. **Retrieve.** The provider can keep an unsealed copy to serve retrievals, and sets its own price for them. Curio's storage market serves HTTP retrievals.
 
 ## DataCap and verified deals
 
