@@ -63,6 +63,10 @@ The majority of the Account, DataCap, Storage Market, Miner, Storage Owner and V
 
 #### **DataCap**
 
+{% hint style="warning" %}
+Since the Solstice upgrade on 19 October 2026 ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), DataCap and the verified registry are deprecated, and their state-changing methods are disabled. Read methods such as `GetClaims` still work. Don't build new contracts on them. See [Manual storage deals](../../protocol/manual-storage-deals.md#datacap-and-verified-deals).
+{% endhint %}
+
 | Method            | Supported? |
 | ----------------- | ---------- |
 | Allowance         | ✔️         |
@@ -191,6 +195,10 @@ The majority of the Account, DataCap, Storage Market, Miner, Storage Owner and V
 | UpdatePledgeTotal                        | ✖️         |
 
 #### **Verified registry**
+
+{% hint style="warning" %}
+Since the Solstice upgrade on 19 October 2026 ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), DataCap and the verified registry are deprecated, and their state-changing methods are disabled. Read methods such as `GetClaims` still work. Don't build new contracts on them. See [Manual storage deals](../../protocol/manual-storage-deals.md#datacap-and-verified-deals).
+{% endhint %}
 
 | Method                      | Supported? |
 | --------------------------- | ---------- |
