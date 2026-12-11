@@ -27,7 +27,8 @@ Or run it without installing: `npx -y filecoin`.
 | `filecoin status` | Shows the session, balances, runway and storage, plus a funding link if you need one |
 | `filecoin doctor` | Shows the settings in use and checks the local database and the RPC |
 | `filecoin put <path>` | Stores a file or folder as two copies |
-| `filecoin get <target>` | Downloads a file, folder or piece and checks it |
+| `filecoin get <target>` | Downloads a file, folder or piece and checks it. Also opens `#v1/` share links |
+| `filecoin share <target>` | Creates a share link for an encrypted upload |
 | `filecoin ls` | Lists your stored pieces, newest first |
 | `filecoin inspect <target>` | Shows a stored item and its copies |
 | `filecoin delete <target>` | Schedules removal of stored copies |
@@ -36,8 +37,11 @@ Or run it without installing: `npx -y filecoin`.
 | `filecoin operations ls` | Lists put and delete operations |
 | `filecoin operations inspect <id>` | Shows one operation |
 | `filecoin operations resume <id>` | Continues an unfinished put or delete |
+| `filecoin grants ls` | Shows the saved group key Grants for encrypted uploads |
+| `filecoin grants request` | Asks the wallet owner for a Grant in the Filecoin Pay Console |
+| `filecoin grants import <grant>` | Checks and saves a Grant (`fgr1_…`) |
 | `filecoin skills install`, `status`, `uninstall` | Manages the bundled agent skill |
-| `filecoin schema [command]` | Prints a command's input and output as JSON Schema |
+| `filecoin schema [command]`, `filecoin schema --list` | Prints a command's input and output as JSON Schema, or lists every command |
 | `filecoin completion <shell>` | Prints a completion script for bash, zsh or fish |
 
 A **target** is a ref (`res_…`), a PieceCID, a root CID, or the `<dataSetId>/<pieceId>` that `ls` prints.
@@ -59,22 +63,31 @@ A **target** is a ref (`res_…`), a PieceCID, a root CID, or the `<dataSetId>/<
 | `login` | `--name` | Key name the wallet owner sees. Default: `filecoin-cli` |
 | `login` | `--days` | Days until the approval expires. Default: 30 |
 | `login` | `--wait`, `--timeout` | Waits for approval, up to 600 seconds by default |
-| `login` | `--fresh` | Creates a new key and replaces the saved one |
 | `login` | `--check` | Only checks the saved key |
+| `login` | `--encrypt`, `--group <path>` | Also asks for a group key Grant for encrypted uploads, for the whole group key or one group |
 | `put` | `--name` | Display name. Default: the file or folder name |
 | `put` | `--provider <id>` | Provider for the first copy |
 | `put` | `--raw` | Stores the exact bytes of a file, with no IPFS indexing |
+| `put` | `--include-hidden` | Also stores dot-named files and folders, such as `.env` |
+| `put` | `--encrypt`, `--group <path>` | Encrypts on your machine before upload. `--group` implies `--encrypt` |
+| `put`, `get`, `share`, `status`, `grants ls` | `--grant <fgr1_…>` | Uses this Grant instead of the saved ones |
 | `put`, `delete` | `--dry-run` | Shows what would happen and changes nothing |
-| `get` | `--output <path>` | Where to save. `--force` overwrites |
+| `get` | `--output <path>` | Where to save. The path must not exist |
+| `get` | `--no-decrypt` | Keeps an encrypted upload's ciphertext |
+| `share` | `--restricted` | Returns the share link and its Access key separately |
+| `share` | `--viewer-url <url>` | Viewer for the share link. Default: `https://filecoin.page/` |
 | `ls` | `--limit`, `--cursor` | Page size (default 20) and next page |
 | `ls`, `delete` | `--provider <id>` | Only copies on this provider |
-| `ls` | `--all` | Includes removed pieces |
+| `ls`, `datasets ls` | `--all` | Includes removed pieces, or data sets deleted onchain |
+| `datasets ls` | `--provider <id>` | Only data sets with this provider |
+| `datasets inspect` | `--removed` | Includes removed pieces |
+| `operations ls` | `--incomplete` | Only unfinished operations |
 | `inspect` | `--check` | Checks that the piece link answers |
 | `delete` | `--yes` | Confirms without a prompt |
 
 ## Limits
 
-Each upload is 127 bytes to 63.5 GiB. Folders skip dotfiles, and symlinks are rejected.
+Each upload is 127 bytes to 63.5 GiB, including the encryption overhead for an encrypted upload. Folders skip dot-named files and folders unless you pass `--include-hidden`. A folder that holds a symlink, a FIFO, a socket, a device or a name with a backslash is rejected, and so is a path that is itself a symlink.
 
 ## Environment variables
 
@@ -82,6 +95,9 @@ Each upload is 127 bytes to 63.5 GiB. Folders skip dotfiles, and symlinks are re
 | --- | --- |
 | `FILECOIN_NETWORK` | `mainnet` or `calibration` |
 | `FILECOIN_SESSION_KEY`, `FILECOIN_ROOT_ADDRESS` | Session key and wallet address, for CI instead of `login` |
+| `FILECOIN_GRANT` | One or more comma-separated group key Grants, instead of `--grant` |
+| `FILECOIN_ACCESS_KEY` | Access key (`fak1_…`) for opening a restricted share link with `get` |
+| `FILECOIN_VIEWER_URL` | Share link viewer, instead of `--viewer-url` |
 | `FILECOIN_CONFIG_DIR` | Folder for settings and local state |
 | `FILECOIN_RPC_URL` | RPC endpoint |
 | `FILECOIN_CONSOLE_URL` | Filecoin Pay Console address. Default: `https://pay.filecoin.cloud` |
@@ -99,10 +115,12 @@ With `--json`, when an agent runs it, or when output isn't a terminal, `filecoin
 | Code | Meaning |
 | --- | --- |
 | `auth_required`, `login_pending`, `session_expired`, `permission_denied` | Log in or approve the key |
-| `session_conflict` | A new `login --scopes` would replace your key. Keep it with `--check` or replace it with `--fresh` |
+| `session_conflict` | The saved key changed while a command ran, or `login` was asked for a new Grant on an approved key. Follow the `next` steps. To replace a live key, run `logout`, then `login` |
+| `grant_pending`, `grant_refused`, `grant_required` | A Grant for encrypted uploads is waiting, failed a check, or is missing. Follow the `next` steps |
+| `decrypt_failed` | `get` or `share` couldn't open an encrypted upload or share link. Nothing was written |
 | `insufficient_funds` | Add funds or approve Warm Storage at the Console link |
 | `not_found` | Nothing has that name |
-| `output_exists` | The `get` output path exists. Add `--force` |
+| `output_exists` | The `get` output path exists. Choose another path with `--output`, or move the existing one |
 | `operation_failed`, `commit_rejected`, `removal_reverted`, `source_changed`, `staging_missing`, `operation_running` | A put or delete stopped. Follow the `next` steps |
 | `verification_failed` | Downloaded data doesn't match its CID |
 | `unsafe_path` | A download tried to write outside the output folder |

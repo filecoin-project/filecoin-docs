@@ -24,7 +24,7 @@ description: >-
 
 To install any of these skills for your user instead of the current project, add `-g` to the install command above (for example, `npx skills add filecoin-project/filecoin-skills --skill publish -g`). This is the generic skills installer's flag. The `filecoin` CLI's own installer, covered on the Filecoin Skill page, works differently: `filecoin skills install` uses `--scope global` for the same thing.
 
-`private-share` and `session-share` run the [filecoin-pin](https://github.com/filecoin-project/filecoin-pin) CLI, version 2.3.0 or later, and store on mainnet by default. To send a share, the login needs the `encrypt` scope:
+`private-share` and `session-share` run the [filecoin-pin](https://github.com/filecoin-project/filecoin-pin) CLI, version 2.3.0 or later, and store on mainnet by default. Filecoin Pin 3.0 uses a new encryption format and can't open encrypted uploads or share links made with 2.3 or 2.4, so a share made with one major version needs the same major version to open. To send a share, the login needs the `encrypt` scope:
 
 ```sh
 filecoin-pin login --scopes createDataSet,addPieces,encrypt

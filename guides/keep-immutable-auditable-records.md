@@ -44,7 +44,7 @@ npm install -g filecoin-pin
 filecoin-pin login --scopes createDataSet,addPieces,encrypt
 ```
 
-`login` prints a link. Open it, connect your wallet, and approve the session key. The `encrypt` scope lets the key encrypt uploads. The key can store data but can't move your funds.
+`login` prints a link. Open it, connect your wallet, and approve the session key. With `encrypt`, the Console also gives the key a group key Grant, so it can encrypt and decrypt your uploads. `encrypt` isn't an onchain permission. The key can store data but can't move your funds.
 
 ## Fund your account
 
@@ -64,7 +64,7 @@ If an upload costs more than your balance, it stops and shows a link to add fund
 filecoin-pin add ./records-2026-q3 --encrypt
 ```
 
-Only encrypted bytes leave your machine. Only your wallet, and session keys you grant, can decrypt them. An encrypted upload holds up to about 1 GiB.
+Only encrypted bytes leave your machine. Only your wallet, and session keys you grant, can decrypt them. An encrypted upload holds up to about 63.5 GiB. The ciphertext itself is public; to have providers serve it only to readers you authorize, use `--private` instead of `--encrypt` (it needs providers on Curio 1.29.4 or newer).
 
 ## Step 2: Log what you stored
 

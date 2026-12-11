@@ -12,7 +12,7 @@ Your application encrypts each file before upload. Filecoin stores the encrypted
 
 Keysmith manages key derivation, recovery, and sharing. It derives file keys from a signature made by the owner's wallet. Public recovery metadata travels with each encrypted file, allowing the owner to regenerate its key using a compatible wallet rather than maintain a separate secret-key backup for every file. Your application can share access to individual files or groups of files without sharing the owner's wallet credentials.
 
-This guide uses Keysmith to derive keys, Filecoin Encryption Envelope to encrypt and decrypt files, and the Synapse SDK to upload and retrieve the encrypted data.
+This guide uses Keysmith to derive keys, Filecoin Encryption Envelope to encrypt and decrypt files, and the Filecoin SDK (`@filoz/synapse-sdk`) to upload and retrieve the encrypted data.
 
 File contents are encrypted; public envelope metadata remains visible. Recovery requires a compatible owner wallet and access to the encrypted files.
 
@@ -42,7 +42,7 @@ cd filecoin-encryption
 npm init -y
 npm pkg set type=module
 npm pkg set overrides.zod=4.6.6
-npm install @filoz/synapse-sdk@2.0.2 @filoz/keysmith@0.1.0 filecoin-encryption-envelope@0.1.0 viem@2.55.19
+npm install @filoz/synapse-sdk@3.2.0 @filoz/keysmith@0.3.0 filecoin-encryption-envelope@0.1.2 viem@2.58.13
 printf '.env\nnode_modules/\n' > .gitignore
 ```
 
@@ -69,9 +69,9 @@ node --input-type=module -e "import { writeFileSync } from 'node:fs'; writeFileS
 
 ## Encrypt, upload, and decrypt
 
-Save the following as `encrypt-file.ts`. Keysmith creates a keyspace for the encryption keys and uses the `documents` scope within it. A fresh salt derives a unique key for this file.
+Save the following as `encrypt-file.ts`. Keysmith creates a group key for the encryption keys and uses the `documents` group within it. A fresh salt derives a unique key for this file.
 
-Keep the generated recovery labels in the envelope and record the keyspace identifier and commitment in the data set metadata. The example does both. No encryption keys are written on-chain.
+Keep the generated recovery labels in the envelope and record the group key id and commitment in the data set metadata. The example does both. No encryption keys are written on-chain.
 
 ```ts
 import { deepStrictEqual } from 'node:assert'
@@ -94,12 +94,12 @@ const synapse = Synapse.create({
 const original = new Uint8Array(await readFile('sample.txt'))
 
 // 1. Derive the encryption key and public envelope metadata.
-const ref = { owner: account.address, keyspace: Keysmith.newKeyspace() }
-const { kk: keyspaceKey, commitment, descriptor } = await Keysmith.keyspaceKeys(account, ref)
-const target = Keysmith.writeTarget(descriptor, keyspaceKey, 'documents')
+const ref = { owner: account.address, groupKeyId: Keysmith.newGroupKeyId() }
+const { groupKey, commitment, descriptor } = await Keysmith.deriveGroupKey(account, ref)
+const target = Keysmith.writeTarget(descriptor, groupKey, 'documents')
 const salt = Keysmith.newSalt()
 const key = Keysmith.pieceKey(target.key, salt)
-const appMetadata = Keysmith.pieceMetadata(target.ref, { salt, scope: target.scope })
+const appMetadata = Keysmith.pieceMetadata(target.ref, { salt, group: target.group })
 
 // 2. Finish encryption before preparing storage or uploading bytes.
 const encrypted = await through(original, fee.encrypt({
@@ -107,10 +107,7 @@ const encrypted = await through(original, fee.encrypt({
   appMetadata,
   contentLength: original.byteLength,
 }))
-const metadata = {
-  [Keysmith.KEYSPACE_ID_KEY]: ref.keyspace,
-  [Keysmith.COMMITMENT_KEY]: commitment,
-}
+const metadata = Keysmith.dataSetMetadata(ref, commitment)
 const contexts = await synapse.storage.createContexts({ metadata })
 const preparation = await synapse.storage.prepare({
   context: contexts,
@@ -128,7 +125,7 @@ if (!result.complete) {
 
 // 4. Download, fully decrypt, and compare before saving the restored file.
 const downloaded = await synapse.storage.download({ pieceCid: result.pieceCid })
-const restored = await through(downloaded, fee.decrypt(Keysmith.keyResolver(keyspaceKey, descriptor)))
+const restored = await through(downloaded, fee.decrypt(Keysmith.keyResolver(groupKey)))
 deepStrictEqual(restored, original)
 await writeFile('restored.txt', restored)
 console.log(`Verified: ${restored.byteLength} bytes match the original file`)
@@ -178,13 +175,13 @@ node --env-file=.env encrypt-file.ts
 
 Success prints a PieceCID, the replica data set IDs, and a verification message. `restored.txt` matches `sample.txt` byte for byte. Keep the PieceCID and data set IDs to retrieve this upload later.
 
-Each run creates a new keyspace and new data sets. In an application, read and reuse existing data set metadata when adding files to that keyspace. Generate a fresh salt and piece key for every encryption attempt.
+Each run creates a new group key and new data sets. In an application, read and reuse existing data set metadata when adding files to that group key. Generate a fresh salt and piece key for every encryption attempt.
 
 ## If the example fails
 
 - **Funding or approval fails:** check the test account's FIL and USDFC balances and replenish them using the [Calibration faucets](../../developing-contracts/get-test-tokens.md#calibration-testnet).
 - **Only some copies succeed:** those copies are already stored and billed. Inspect `result.copies` and `result.failedAttempts` before retrying.
-- **Decryption fails:** check that the key and envelope belong to the same keyspace. Modified or truncated encrypted data also fails authentication; do not use partial output.
+- **Decryption fails:** check that the key and envelope belong to the same group key. Keysmith 0.2 and later can't open data encrypted with keysmith 0.1.0. Modified or truncated encrypted data also fails authentication; do not use partial output.
 
 For recovery, sharing, and storage permissions, see [Keys and sharing](keys-and-sharing.md).
 

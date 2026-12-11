@@ -1,19 +1,19 @@
 ---
 description: >-
-  How AI agents can use Filecoin Cloud (FC) for storage that is
+  How AI agents can use Filecoin Cloud for storage that is
   persistent, portable, open, and verifiable, with a session key
   you approve once.
 ---
 
 # Filecoin for Agents
 
-**AI agents can use Filecoin Cloud (FC) to give their context, artifacts, and records a home that survives the session, the tool, and the vendor: storage that stays portable across agents and frameworks, open with no single point of lock-in, and verifiable end to end.**
+**AI agents can use Filecoin Cloud to give their context, artifacts, and records a home that survives the session, the tool, and the vendor: storage that stays portable across agents and frameworks, open with no single point of lock-in, and verifiable end to end.**
 
-This page is a starting point for building agents that use FC. It links out to the CLIs, SDKs, and console you'll actually use, rather than repeating their full documentation here.
+This page is a starting point for building agents that use Filecoin Cloud. It links out to the CLIs, SDKs, and console you'll actually use, rather than repeating their full documentation here.
 
 ## Overview
 
-Agents forget. When a session ends, a tool gets swapped, or a vendor shuts down, whatever an agent learned or produced usually disappears with it. Every skill built on Filecoin Cloud (FC) aims to fix that around four ideas:
+Agents forget. When a session ends, a tool gets swapped, or a vendor shuts down, whatever an agent learned or produced usually disappears with it. Every skill built on Filecoin Cloud aims to fix that around four ideas:
 
 * **Persistent.** Your agent's context, artifacts, and records survive the session, the tool, and the vendor. Nothing it learns or makes disappears when the window closes.
 * **Portable.** Move useful state across agents, models, frameworks, and teammates, including across org boundaries.
@@ -22,7 +22,7 @@ Agents forget. When a session ends, a tool gets swapped, or a vendor shuts down,
 
 ## Filecoin for agentic use cases
 
-A few patterns come up often when agents use FC:
+A few patterns come up often when agents use Filecoin Cloud:
 
 * **Durable agent memory and outputs.** Agents that need to persist state, logs, or generated artifacts (files, datasets, reports) across restarts or across a fleet can pin them to Filecoin and keep a verifiable, addressable record of what they produced and when.
 * **Verifiable identity and provenance.** Agents that register a verifiable identity (for example, under [ERC-8004](https://eips.ethereum.org/EIPS/eip-8004)) can back that identity with metadata stored on Filecoin, so other agents or services can verify both who an agent is and that its declared capabilities/data haven't disappeared. See [Register an agent with ERC-8004](../guides/register-an-agent-with-erc-8004.md) for a full walkthrough.
