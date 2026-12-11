@@ -17,7 +17,7 @@ Use the [Filecoin Onchain Cloud retrieval docs](https://docs.filecoin.cloud/core
 
 ### Retrieve from the Filecoin Cold Storage Service
 
-Data stored through the [Filecoin Cold Storage Service (FCSS)](../../build/filecoin-onchain-cloud/fcss.md#retrieve-a-dataset) is served by its storage providers one piece at a time, by PieceCID. A piece is free or paid: [`retrieval-client`](https://github.com/fidlabs/large-paid-retrievals) finds the providers that store it, compares prices, pays through Filecoin Pay when needed, and downloads it. Private deals are served only to the client and the wallets it authorizes.
+Data stored through the [Filecoin Cold Storage Service (FCSS)](../../build/filecoin-onchain-cloud/fcss.md#retrieve-a-dataset) is served by its storage providers one piece at a time, by PieceCID. Retrieval costs about $10 per TiB, with one free full retrieval of your dataset a year. [`retrieval-client`](https://github.com/fidlabs/large-paid-retrievals) finds the providers that store each piece, pays through Filecoin Pay when needed, and downloads it. Private deals are served only to the client and the wallets it authorizes.
 
 ### Retrieve from Fil One
 
@@ -37,8 +37,8 @@ Use [Lassie](https://github.com/filecoin-project/lassie) for CID-based retrieval
 ## Where to go next
 
 - [Filecoin Onchain Cloud retrieval](https://docs.filecoin.cloud/core-concepts/retrieval/) covers retrieval for data stored through Filecoin Onchain Cloud.
-- [FCSS retrieval](../../build/filecoin-onchain-cloud/fcss.md#retrieve-a-dataset) covers free and paid retrieval of archival storage datasets.
-- [Fil One docs](https://docs.fil.one/) cover retrieval through S3-compatible object storage APIs.
+- [FCSS retrieval](../../build/filecoin-onchain-cloud/fcss.md#retrieve-a-dataset) covers retrieval of archival storage datasets.
+- [Fil One docs](https://docs.filone.com/) cover retrieval through S3-compatible object storage APIs.
 - [Basic retrieval](../how-retrieval-works/basic-retrieval.md) covers fetching CID-addressed data with Lassie.
 - [Serving retrievals](../how-retrieval-works/serving-retrievals.md) explains provider advertisements, IPNI, and retrieval protocols.
 

@@ -28,7 +28,7 @@ Downloading directly from a warm storage provider over HTTP has no egress charge
 See [Select providers by region](../../guides/select-providers-by-region.md).
 
 **What happens to our service if a provider fails a proof?**
-In warm storage, a provider isn't paid for a period it fails to prove, and the data stays available from the second copy. In archival storage, payments follow the deal's service levels, and a repair can move the dataset to a new provider. See [Reliability and proofs](../../store-data/overview/reliability-and-proofs.md).
+In warm storage, a provider isn't paid for a period it fails to prove, and the data stays available from the second copy. In archival storage, a provider is paid only while it meets the deal's service levels, and a repair moves the dataset to a new provider. See [Reliability and proofs](../../store-data/overview/reliability-and-proofs.md).
 
 ## Start here
 

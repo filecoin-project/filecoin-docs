@@ -195,6 +195,7 @@
   * [Filecoin Pay](reference/contracts/filecoin-pay.md)
   * [PDP Verifier](reference/contracts/pdp-verifier.md)
   * [Service Provider Registry](reference/contracts/service-provider-registry.md)
+  * [PoRep Market](reference/contracts/porep-market.md)
 * [JSON-RPC](reference/json-rpc/README.md)
   * [Auth](reference/json-rpc/auth.md)
   * [Chain](reference/json-rpc/chain.md)
