@@ -58,7 +58,7 @@ For archival storage, add disk for a ready-to-download copy of client data.
 
 ## Money
 
-* **Warm storage:** about 8 FIL on Mainnet to pay for proof messages. No FIL locked up.
+* **Warm storage:** about 8 FIL on Mainnet: a one-time 5 FIL registration fee, which is burned, plus a balance for proof messages. No FIL locked up.
 * **Sealing:** FIL for the pledge on every sector, plus a buffer for gas and daily fees until rewards arrive. See [How storage providers earn](how-storage-providers-earn.md).
 * **Hardware and hosting:** your largest cost on every path.
 

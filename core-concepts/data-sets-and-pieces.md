@@ -31,7 +31,7 @@ Each data set has its own monthly fee, so fewer data sets cost less. See [Pricin
 
 ## Copies and storage providers
 
-The Filecoin SDK and [Filecoin Pin](../store-data/tools/filecoin-pin.md) store each file with two different providers by default. The Filecoin CLI stores one copy. Each copy is its own data set, with its own proofs and payment rail. If one provider fails, you can still download the other copy.
+The Filecoin SDK, the Filecoin CLI and [Filecoin Pin](../store-data/tools/filecoin-pin.md) store each file with two different providers by default. Each copy is its own data set, with its own proofs and payment rail. If one provider fails, you can still download the other copy.
 
 The SDK picks providers from the Service Provider Registry, the onchain list of storage providers that offer Filecoin Cloud storage. The contracts call them service providers; they are the same thing.
 
@@ -67,6 +67,6 @@ No. Storage and the proving fee are charged only while the data set holds files.
 * [Upload data](../store-data/warm-storage/upload-data.md): store your first piece.
 * [FAQ](../store-data/resources/faq.md): short answers to common questions.
 
-*Applies to: Warm Storage contracts 1.4.0 and Filecoin SDK 2.x.*
+*Applies to: Warm Storage contracts 1.7.0 and Filecoin SDK 2.x.*
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/core-concepts/data-sets-and-pieces)

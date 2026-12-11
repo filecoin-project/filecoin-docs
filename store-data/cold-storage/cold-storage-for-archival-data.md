@@ -1,12 +1,12 @@
 ---
 description: >-
-  The Filecoin Cold Storage Service (FCSS) keeps large datasets, from 1 TiB,
-  for the long term.
+  The Filecoin Cold Storage Service (FCSS), the archival storage service of
+  Filecoin Cloud, keeps large datasets, from 1 TiB, for the long term.
 ---
 
 # Archival storage
 
-**The Filecoin Cold Storage Service (FCSS) keeps large datasets, from 1 TiB, for the long term.** Each dataset is stored as sealed copies with separate storage providers, under a deal whose terms you set: how long, what price, and how quickly data must be retrievable. Providers are paid in USDFC only while they meet those terms.
+**The Filecoin Cold Storage Service (FCSS), the archival storage service of Filecoin Cloud, keeps large datasets, from 1 TiB, for the long term.** Each dataset is stored as two sealed copies, with two separate storage providers, for $4 per TiB per month in total. Each copy is stored under a deal whose terms you set: how long, and how quickly data must be retrievable. Providers are paid in USDFC only while they meet those terms.
 
 ## When to use it
 
@@ -22,10 +22,11 @@ For data your app reads often, use [warm storage](../warm-storage/upload-data.md
 
 1. **Prepare the dataset.** Pack your files into CAR files, called pieces, with a manifest that lists them. The `fcss-client` agent skill does this for you, and the client app links to the same guide. If the data is sensitive, encrypt the files before you pack them: the pieces sit in a public bucket before any private deal exists.
 2. **Publish the pieces.** Upload the pieces and the manifest to storage you control, such as an S3, Cloudflare R2 or Google Cloud Storage bucket, so providers can download them.
-3. **Propose a deal.** Propose a deal on the [PoRep Market](https://github.com/fidlabs/porep-market) with your terms. The market matches it to providers that meet them.
-4. **Fund the deal.** Deposit USDFC in Filecoin Pay, and allocate DataCap for the data.
-5. **Providers store and prove.** Each provider downloads the pieces, seals them, and proves every day that it still stores them. Payments start.
-6. **Providers are paid on service levels.** The better a provider meets your terms, the more of its payment it receives.
+3. **Propose two deals.** Propose one deal per copy on the [PoRep Market](https://github.com/fidlabs/porep-market) with your terms. The market matches each copy to a provider that meets them, and never puts both copies with the same provider.
+4. **Fund the deals.** Deposit USDFC in Filecoin Pay.
+5. **Send the pieces to the providers.** Each piece is submitted to the provider's Curio as a deal, so the provider knows what to download.
+6. **Providers store and prove.** Each provider downloads the pieces, seals them, and proves every day that it still stores them. Payments start once every piece is proven.
+7. **Providers are paid only while they meet those terms.**
 
 ## Store a dataset
 
@@ -45,7 +46,7 @@ Add the `fcss-client` skill to your agent, then ask it to archive your dataset o
 npx skills add fidlabs/agent-skills --skill fcss-client
 ```
 
-The agent prepares and uploads the dataset, shows you the cost, and proposes deals only after you agree. It never asks for your private key: you set up the wallet yourself. The skill needs Docker, Docker Compose, git, Python 3.10 or newer, curl and jq.
+The skill does everything needed to onboard two copies of your dataset. The skill needs Docker, Docker Compose, git, Python 3.10 or newer, curl and jq.
 {% endtab %}
 
 {% tab title="CLI" %}
@@ -58,16 +59,19 @@ python3 -m pip install -r requirements.txt
 cp .env.mainnet .env
 ```
 
-Set your wallet in `.env`, then propose a deal, set up its payment, and allocate DataCap:
+Set your wallet in `.env`. Then, for each of the two copies, propose a deal, set up its payment, send its pieces to the provider, and fund it:
 
 ```sh
 python3 ./porep_tooling_cli.py client propose-deal <manifest-url> \
-  --price-per-tib-per-month <usdfc> --duration-months <months> \
+  --price-per-tib-per-month 2 --duration-months <months> \
   --retrievability-pct <pct> --bandwidth-mbps <mbps> --latency-ms <ms> \
   --indexing-pct <pct> --deal-type <public|private>
 python3 ./porep_tooling_cli.py client init-deal <deal-id>
-python3 ./porep_tooling_cli.py client make-allocations <deal-id>
+python3 ./porep_tooling_cli.py client submit-ddo <deal-id>
+python3 ./porep_tooling_cli.py client deposit-for-deals <deal-id>
 ```
+
+Run the four commands once per copy. Each copy costs $2 per TiB per month, $4 in total. The market puts the second copy with a different provider from the first.
 
 The CLI asks you to confirm each transaction. `client get-deals` shows your deals; only `ACTIVE` means the data is stored.
 {% endtab %}
@@ -82,10 +86,7 @@ The CLI asks you to confirm each transaction. `client get-deals` shows your deal
 
 ## Retrieve a dataset
 
-Providers serve your data over HTTP, one piece at a time. A piece is free or paid:
-
-* A free piece downloads directly.
-* A paid piece shows a price in USDFC. You pay once per piece through Filecoin Pay, then download it.
+Providers serve your data over HTTP, one piece at a time. Retrieval costs about $10 per TiB, and one full retrieval of your dataset a year is free.
 
 [`retrieval-client`](https://github.com/fidlabs/large-paid-retrievals#for-dataset-consumers) finds the providers, compares prices, pays when needed, and downloads:
 
@@ -93,16 +94,16 @@ Providers serve your data over HTTP, one piece at a time. A piece is free or pai
 retrieval-client fetch --filpay-private-key-file ./client.key --cid <pieceCid> --out-dir ./downloads
 ```
 
-Add `--dry-run` to see prices without paying.
+Add `--dry-run` to see the cost without paying.
 
 ## Monitor and repair
 
 * **Deals:** check status and proofs in the client app, the [dataset dashboards](https://status.fcss.fidl.tech), or with `client get-deals`.
-* **Repairs:** if a provider stops delivering, start a repair from the client app or the CLI. It moves your dataset to a new provider automatically.
+* **Repairs:** if a provider stops delivering, start a repair from the client app or the CLI. A repair moves your dataset to a new provider.
 
 ## Pricing
 
-See [Pricing](../overview/pricing.md) and the [FCSS client app](https://clients.fcss.fidl.tech/#pricing).
+Archival storage costs $4 per TiB per month in total for the two copies, for a term of at least 6 months. Retrieval costs about $10 per TiB, with one free full retrieval of your dataset a year. See [Pricing](../overview/pricing.md).
 
 ## Manual storage deals
 

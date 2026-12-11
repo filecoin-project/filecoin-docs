@@ -5,7 +5,7 @@ description: >-
 
 # Archive large datasets
 
-**Archive a large dataset that you rarely read with the Filecoin Cold Storage Service (FCSS).** You set the deal terms, providers store sealed copies, and they're paid only while they meet those terms.
+**Archive a large dataset that you rarely read with the Filecoin Cold Storage Service (FCSS).** Your dataset is stored as two sealed copies with two different providers, for $4 per TiB per month in total, and providers are paid only while they meet your terms.
 
 **Using an AI agent?** Copy this prompt into it:
 
@@ -46,12 +46,11 @@ FCSS deals are paid in USDFC through Filecoin Pay. How you deposit depends on th
 | Term | What you choose |
 | --- | --- |
 | Duration | 6 months or more |
-| Price | Per TiB per month |
 | Retrievability, bandwidth, latency | The service levels providers must meet |
 | IPNI indexing | Whether the data is findable by CID |
 | Access | Public, or private to you and wallets you approve |
 
-See [Pricing](../store-data/overview/pricing.md) for archival storage prices.
+Storage costs $4 per TiB per month in total for the two copies. See [Pricing](../store-data/overview/pricing.md).
 
 ## Step 2: Store the dataset
 
@@ -60,8 +59,8 @@ Pick one way, then follow its steps in [Archival storage](../store-data/cold-sto
 | Way | Best for |
 | --- | --- |
 | [FCSS client app](https://clients.fcss.fidl.tech) | A guided web flow |
-| `fcss-client` agent skill | Letting an AI agent prepare, upload, and propose the deals |
-| PoRep Market CLI | Scripting and full control of deal terms |
+| `fcss-client` agent skill | Letting an AI agent do everything needed to onboard two copies of your dataset |
+| PoRep Market CLI | Scripting each step yourself |
 
 Only the `ACTIVE` deal state means the data is stored.
 
@@ -69,7 +68,7 @@ Only the `ACTIVE` deal state means the data is stored.
 
 Check deal status and proofs in the client app, on the [dataset dashboards](https://status.fcss.fidl.tech), or with `client get-deals` in the CLI.
 
-If a provider stops delivering, start a repair from the client app or the CLI. It moves the dataset to a new provider automatically.
+If a provider stops delivering, start a repair from the client app or the CLI. A repair moves the dataset to a new provider.
 
 ## Step 4: Retrieve
 
@@ -77,7 +76,7 @@ If a provider stops delivering, start a repair from the client app or the CLI. I
 retrieval-client fetch --filpay-private-key-file ./client.key --cid <pieceCid> --out-dir ./downloads
 ```
 
-Pieces are free or paid. Add `--dry-run` to see prices first. With the client app, one full-dataset retrieval a year is free.
+Retrieval costs about $10 per TiB, with one free full retrieval of your dataset a year. Add `--dry-run` to see the cost first.
 
 ## Troubleshooting
 

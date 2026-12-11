@@ -14,7 +14,7 @@ description: >-
 | --- | --- |
 | Keep records that can be audited | [Keep immutable, auditable records](../../guides/keep-immutable-auditable-records.md) |
 | Preserve large datasets you rarely read | [Archive large datasets](../../guides/archive-large-datasets.md) |
-| Keep using S3 tools | [Fil One docs](https://docs.fil.one/) |
+| Keep using S3 tools | [Fil One docs](https://docs.filone.com/) |
 
 ## Common questions
 
@@ -25,7 +25,7 @@ Yes. Storage providers' proofs are recorded onchain, so you, or an auditor, can 
 With independent storage providers. See [Security, privacy and data location](../../store-data/overview/security-privacy-and-data-location.md) for how providers are chosen and where they operate.
 
 **What will it cost?**
-Warm storage has a fixed price per TiB per month. Archival storage has a price per TiB per month for a term of 6 months or more. See [Pricing](../../store-data/overview/pricing.md).
+Warm storage has a fixed price per TiB per month. Archival storage costs $4 per TiB per month for two copies, for a term of 6 months or more. See [Pricing](../../store-data/overview/pricing.md).
 
 **Is there lock-in?**
 Your data is addressed by its content and stored with independent providers, and you can retrieve it at any time. Warm storage is paid as you go, with 30 days of payment held as a guarantee. Archival storage deals run for the term you set.

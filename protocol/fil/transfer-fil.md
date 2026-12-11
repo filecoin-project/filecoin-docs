@@ -23,7 +23,7 @@ An `0x` address is the Ethereum form of an `f410` address. See [Addresses](../co
 
 Both addresses are `f410` addresses written as `0x`. Use your Ethereum wallet, such as MetaMask, as you would to send on Ethereum.
 
-To convert between the two forms, use the [Beryx address converter](https://beryx.zondax.ch/address_converter), or search an `0x` address on [Filfox](https://filfox.info/en), which shows both forms.
+To convert between the two forms, use the [Beryx address converter](https://beryx.io/address_converter), or search an `0x` address on [Filfox](https://filfox.info/en), which shows both forms.
 
 ## `0x` to `f`
 

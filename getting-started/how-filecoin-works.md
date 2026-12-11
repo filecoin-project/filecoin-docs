@@ -22,7 +22,7 @@ Filecoin offers two kinds of storage:
 
 In warm storage, each file you upload becomes a piece, identified by its PieceCID. A provider keeps your pieces in a data set. By default, the Filecoin SDK stores your data with two independent providers, each in its own data set, so it stays available if one provider goes offline. You can choose to add more storage providers. See [Data sets and pieces](../core-concepts/data-sets-and-pieces.md).
 
-Archival storage works with datasets of 1 TiB or more, under deals where you set the duration, price, and service levels. See [Filecoin Cold Storage Service](../store-data/cold-storage/cold-storage-for-archival-data.md).
+Archival storage works with datasets of 1 TiB or more, stored as two copies with two providers, under deals where you set the duration and service levels. See [Filecoin Cold Storage Service](../store-data/cold-storage/cold-storage-for-archival-data.md).
 
 ## Prove
 
@@ -31,7 +31,7 @@ Providers prove they still hold your data on a schedule, and the proofs are reco
 * **Warm storage uses Proof of Data Possession (PDP).** Each proving period, the chain issues a random challenge, and the provider answers it with a small proof built from the challenged part of your data. Nobody has to download the data to check it. See [Proof of Data Possession](../core-concepts/proof-of-data-possession.md).
 * **Archival storage uses Proof of Replication (PoRep) and Proof of Spacetime.** The provider proves it sealed a unique copy of your data, then proves every day that it still stores it.
 
-In warm storage, a provider that misses a proof isn't paid for that period, and repeated faults end its service for the data set. In archival storage, a provider is paid according to how well it meets the service levels in the deal.
+In warm storage, a provider that misses a proof isn't paid for that period, and repeated faults end its service for the data set. In archival storage, a provider is paid only while it meets the service levels in the deal.
 
 ## Pay
 
@@ -50,7 +50,7 @@ Storage payments cover keeping and proving your data. Retrieval isn't included; 
 Retrieval is separate from the storage payment.
 
 * **Warm storage.** Download your pieces directly from the provider over HTTP, using your PieceCID. This is the default and has no egress charge.
-* **Archival storage.** Providers serve data from an unsealed copy. Each piece is either free or paid per download.
+* **Archival storage.** Providers serve data from an unsealed copy. Retrieval costs about $10 per TiB, with one free full retrieval of your dataset a year.
 
 See [Retrieval and CDN](../core-concepts/retrieval-and-cdn.md).
 

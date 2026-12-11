@@ -66,7 +66,7 @@ With a lite node, leave `/rpc/v1` off Chain.Love's WebSocket address.
 
 None of these explorers is created or maintained by Protocol Labs or the Filecoin Foundation.
 
-* [Beryx](https://beryx.zondax.ch/)
+* [Beryx](https://beryx.io)
 * [Filfox](https://filfox.info/en/)
 * [Filscan](https://filscan.io)
 * [Blockscout](https://filecoin.blockscout.com/): an open-source explorer for the EVM runtime

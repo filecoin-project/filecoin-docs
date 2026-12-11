@@ -12,7 +12,7 @@ Your application encrypts each file before upload. Filecoin stores the encrypted
 
 Keysmith manages key derivation, recovery, and sharing. It derives file keys from a signature made by the owner's wallet. Public recovery metadata travels with each encrypted file, allowing the owner to regenerate its key using a compatible wallet rather than maintain a separate secret-key backup for every file. Your application can share access to individual files or groups of files without sharing the owner's wallet credentials.
 
-This guide uses Keysmith to derive keys, Filecoin Encryption Envelope to encrypt and decrypt files, and the Synapse SDK to upload and retrieve the encrypted data.
+This guide uses Keysmith to derive keys, Filecoin Encryption Envelope to encrypt and decrypt files, and the Filecoin SDK (`@filoz/synapse-sdk`) to upload and retrieve the encrypted data.
 
 File contents are encrypted; public envelope metadata remains visible. Recovery requires a compatible owner wallet and access to the encrypted files.
 

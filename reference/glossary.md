@@ -90,7 +90,7 @@ Filecoin's storage service: warm storage ([FWSS](#filecoin-warm-storage-service-
 
 ## Filecoin Cold Storage Service (FCSS)
 
-The archival storage service of [Filecoin Cloud](../store-data/README.md). Storage providers seal client datasets with [Proof-of-Replication](#proof-of-replication-porep) under deals matched by the [PoRep Market](#porep-market), with service-level terms the client sets. See [Cold storage for archival data](../store-data/cold-storage/cold-storage-for-archival-data.md).
+The archival storage service of [Filecoin Cloud](../store-data/README.md). Storage providers seal client datasets with [Proof-of-Replication](#proof-of-replication-porep) under deals matched by the [PoRep Market](#porep-market), with service-level terms the client sets. Each dataset is stored as two copies, with two different providers. See [Cold storage for archival data](../store-data/cold-storage/cold-storage-for-archival-data.md).
 
 ## Filecoin Pay
 
@@ -158,7 +158,7 @@ Storage capacity that a provider has promised to reserve for the Filecoin networ
 
 ## PoRep Market
 
-Onchain contracts that match [FCSS](#filecoin-cold-storage-service-fcss) deals to storage provider offers, track provider capacity, and pay providers through Filecoin Pay according to how well they meet each deal's service levels. See the [PoRep Market contracts](https://github.com/fidlabs/porep-market).
+Onchain contracts that match [FCSS](#filecoin-cold-storage-service-fcss) deals to storage provider offers, track provider capacity, and pay providers through Filecoin Pay only while they meet each deal's service levels. See [PoRep Market contracts](contracts/porep-market.md).
 
 ## Proof of Data Possession (PDP)
 
@@ -195,6 +195,10 @@ _Sealing_ is one of the fundamental building blocks of the Filecoin protocol. It
 ## Sector
 
 Storage providers store data on behalf of the Filecoin network in fixed-size blocks of data called _sectors_.
+
+## Service orchestrator
+
+A service that brings paying storage demand to Filecoin and is registered with the Service Rewards Actor. Since the Solstice upgrade ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), part of each block reward, the service stream, is paid to registered service orchestrators in proportion to the payments they settle through [Filecoin Pay](#filecoin-pay). See [Block rewards](../protocol/economics/block-rewards.md).
 
 ## Session key
 

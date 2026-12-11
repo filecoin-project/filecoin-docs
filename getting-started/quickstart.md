@@ -18,7 +18,7 @@ You'll need an email or Google account, or a wallet you already use, plus a paym
    * **Buy USDC with card:** buy USDC on Base, then swap and deposit it into Filecoin Pay.
    * **Swap to USDFC:** pay USDC from another chain and deposit the resulting USDFC.
    * **Deposit token:** deposit USDFC you already hold on Filecoin.
-4. **Add the storage service.** Select **Deposit and Add Service**, choose **Filecoin Warm Storage**, enter a deposit amount, and confirm in your wallet. Funds stay in your account, and the service bills them as you use it. If you already deposited in step 3, leave the amount empty.
+4. **Add the storage service.** Select **Deposit and Add Service**, choose **Filecoin Warm Storage**, enter a deposit amount, and confirm in your wallet. Funds stay in your account, and the service bills them as you use it. If you already deposited with **Add funds**, leave the amount empty.
 
 > Your wallet also needs a little FIL for transaction fees. Buying with a card or swapping to USDFC adds 0.05 FIL by default. If you deposit USDFC you already hold, the console shows how much FIL to add and lets you add it.
 
@@ -37,8 +37,11 @@ You can revoke a key on the same page at any time.
 
 Pick the tool that fits how you work, then use your session key to connect it.
 
-* **[CLI](https://github.com/filecoin-project/filecoin-pin):** store files from your terminal with Filecoin Pin.
-* **[SDK](https://docs.filecoin.cloud/getting-started/):** build storage into your app with the Synapse SDK.
+* **[Filecoin CLI](../store-data/tools/filecoin-cli.md):** store files and folders from your terminal with `filecoin`.
+* **[Filecoin Pin CLI](../store-data/tools/filecoin-pin.md):** store IPFS content from your terminal with `filecoin-pin`, under the same CIDs.
+* **[Filecoin SDK](../store-data/tools/filecoin-sdk.md):** build storage into your app.
 * **[Agent skill](../core-concepts/filecoin-for-agents.md):** let your AI agent store files for you.
+
+The console works on Mainnet, so use your tool on Mainnet too. Filecoin Pin uses Mainnet by default. The Filecoin CLI and the Filecoin SDK use the Calibration testnet unless you choose Mainnet: pass `--network mainnet` to the CLI, or set `chain: mainnet` in the SDK.
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/quickstart)

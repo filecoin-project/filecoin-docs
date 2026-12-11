@@ -20,6 +20,8 @@ An empty data set costs nothing per month.
 
 The monthly cost of one data set is: (TiB stored × $2.50) + $0.12.
 
+Each data set keeps the price it was created with for its whole life. If the rates change, the new rates apply only to data sets created afterwards.
+
 ## Copies and data sets
 
 * A **copy** is one full copy of your data, kept by one provider.
@@ -60,7 +62,7 @@ Your deposit isn't spent all at once. It must always cover 30 days of storage at
 
 ## Archival storage pricing
 
-Archival storage has one price per TiB per month, for a term of at least 6 months. Retrieval is charged per TiB, with one free full retrieval of your dataset a year. Proofs are always free. See the [FCSS client app](https://clients.fcss.fidl.tech/#pricing) for current prices.
+Archival storage costs $4 per TiB per month in total for the two copies of your dataset, for a term of at least 6 months. Retrieval costs about $10 per TiB, with one free full retrieval of your dataset a year. Proofs are always free.
 
 ## Learn more
 

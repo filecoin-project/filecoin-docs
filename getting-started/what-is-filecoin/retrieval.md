@@ -21,7 +21,7 @@ Data stored through the [Filecoin Cold Storage Service (FCSS)](../../build/filec
 
 ### Retrieve from Fil One
 
-[Fil One](https://docs.fil.one/) is an S3-compatible object storage service backed by Filecoin. If your data is stored in Fil One, retrieve it with the same S3-compatible tools, SDKs, or application paths you use for object storage.
+[Fil One](https://docs.filone.com/) is an S3-compatible object storage service backed by Filecoin. If your data is stored in Fil One, retrieve it with the same S3-compatible tools, SDKs, or application paths you use for object storage.
 
 ### Retrieve directly from Filecoin storage providers
 
@@ -38,7 +38,7 @@ Use [Lassie](https://github.com/filecoin-project/lassie) for CID-based retrieval
 
 - [Filecoin Onchain Cloud retrieval](https://docs.filecoin.cloud/core-concepts/retrieval/) covers retrieval for data stored through Filecoin Onchain Cloud.
 - [FCSS retrieval](../../build/filecoin-onchain-cloud/fcss.md#retrieve-a-dataset) covers free and paid retrieval of archival storage datasets.
-- [Fil One docs](https://docs.fil.one/) cover retrieval through S3-compatible object storage APIs.
+- [Fil One docs](https://docs.filone.com/) cover retrieval through S3-compatible object storage APIs.
 - [Basic retrieval](../how-retrieval-works/basic-retrieval.md) covers fetching CID-addressed data with Lassie.
 - [Serving retrievals](../how-retrieval-works/serving-retrievals.md) explains provider advertisements, IPNI, and retrieval protocols.
 

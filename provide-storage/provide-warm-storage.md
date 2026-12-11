@@ -15,7 +15,7 @@ Want an AI agent to set this up and run it for you? See [Provide warm storage wi
 * A Linux server with 16 threads, 64 GB RAM, 1 TiB NVMe or SSD, and 10 TiB or more of hard disk. No GPU.
 * A public IPv4 address. Open only TCP ports 80 and 443 to the internet.
 * A domain, such as `pdp.example.com`, with an A record that points to your server.
-* FIL for your PDP wallet: 5 test FIL on Calibration Testnet (free from a faucet), or about 8 FIL on Mainnet.
+* FIL for your PDP wallet: about 8 test FIL on Calibration Testnet (free from a faucet), or about 8 FIL on Mainnet. Registering costs a one-time fee of 5 FIL (5 test FIL on Calibration), which is burned; the rest pays for proof messages.
 
 Start on Calibration Testnet. Move to Mainnet once your node has proved for a few days.
 
