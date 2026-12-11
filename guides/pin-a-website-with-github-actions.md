@@ -101,7 +101,7 @@ jobs:
           github-token: ${{ github.token }}
           repository: ${{ github.event.workflow_run.repository.full_name }}
           run-id: ${{ github.event.workflow_run.id }}
-      - uses: filecoin-project/filecoin-pin/upload-action@v2.3.0
+      - uses: filecoin-project/filecoin-pin/upload-action@v3.0.0
         with:
           path: dist
           walletPrivateKey: ${{ secrets.FILECOIN_WALLET_KEY }}

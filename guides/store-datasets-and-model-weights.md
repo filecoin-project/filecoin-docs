@@ -110,7 +110,7 @@ filecoin-pin login --scopes createDataSet,addPieces,encrypt
 filecoin-pin add ./my-dataset --encrypt
 ```
 
-An encrypted upload holds up to about 1 GiB, so this suits small datasets. You can also encrypt files yourself before you run `filecoin put`. See [Security, privacy and data location](../store-data/overview/security-privacy-and-data-location.md).
+An encrypted upload holds up to about 63.5 GiB, the same limit as any upload. You can also encrypt files yourself before you run `filecoin put`. See [Security, privacy and data location](../store-data/overview/security-privacy-and-data-location.md).
 
 ## Good to know
 

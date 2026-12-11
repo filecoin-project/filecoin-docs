@@ -61,7 +61,7 @@ If an upload costs more than your balance, it stops and shows a link to add fund
 
 ## Step 1: Keep memory in one folder
 
-For example `./memory`, with files such as `notes.md` and `decisions.md`. An encrypted upload holds up to about 1 GiB.
+For example `./memory`, with files such as `notes.md` and `decisions.md`. An encrypted upload holds up to about 63.5 GiB.
 
 ## Step 2: Save at the end of a session
 

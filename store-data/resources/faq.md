@@ -38,7 +38,7 @@ New uploads fail, and providers can end your storage and remove your data. Watch
 
 ### Can I pay without crypto?
 
-Yes, through a storage onramp such as Fil One. See [Storage onramps](../tools/storage-onramps.md).
+Yes. In the [Filecoin Pay Console](https://pay.filecoin.cloud/console), you can buy USDC with a payment card, and the console swaps it to USDFC and deposits it for you. See the [Quickstart](../../getting-started/quickstart.md). A storage onramp such as Fil One also lets you pay without handling tokens. See [Storage onramps](../tools/storage-onramps.md).
 
 ## Storage
 
