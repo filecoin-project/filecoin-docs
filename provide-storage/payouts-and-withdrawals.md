@@ -19,6 +19,8 @@ description: >-
 
 Clients' payments build up in Filecoin Pay. Curio **settles** them for you: it moves what you've earned to your payee address. It does this about once per payment period, before the client's locked funds run out. A 0.5% network fee comes off when payments settle.
 
+**Changing your payee or worker address.** Your payee can rotate your worker address with `changeServiceProvider` in the Service Provider Registry. A payee change goes through the registry owner, as a vetted recovery path. After it, call `retargetDataSetPayee` on FWSS for each live data set, so its payments go to the new payee. See [Service Provider Registry contract](../reference/contracts/service-provider-registry.md).
+
 To move USDFC from Filecoin Pay to your wallet, withdraw it with your payee address's key. With the Filecoin SDK, use [`withdrawSync`](https://docs.filecoin.cloud/reference/filoz/synapse-core/pay/functions/withdrawsync/):
 
 ```ts

@@ -19,7 +19,7 @@ Clients buy Filecoin warm storage and archival storage. As a provider, you serve
 | **Storage service that pays you** | Filecoin Warm Storage Service (FWSS) | Filecoin archival storage |
 | **You earn** | USDFC from clients | USDFC from clients, plus FIL block rewards for your sealed storage |
 | **Hardware** | One server, no GPU | A sealing cluster with GPUs |
-| **FIL you lock up** | None. A small balance pays for proofs | FIL for each sector |
+| **FIL you lock up** | None. A one-time 5 FIL registration fee, then a small balance for proofs | FIL for each sector |
 | **Time to first proof** | Hours | Days to weeks |
 
 Both run on [Curio](https://docs.curiostorage.org/), the storage provider software, so what you learn carries over.

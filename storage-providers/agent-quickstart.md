@@ -100,13 +100,13 @@ You'll run **Curio-PDP**, the Docker-based, PDP-only build of Curio. Release ima
 | GPU | Not required |
 | Network | Public IPv4 address and stable upstream bandwidth |
 | DNS | A domain name (for example `pdp.example.com`) with an **A record pointing to your server's public IP** |
-| Firewall | Inbound **TCP 80 and 443 only**. Keep everything else closed. |
+| Firewall | Inbound **TCP 80 and 443** for the PDP API, plus Forest's peer-to-peer ports (pin them with `--p2p-listen-address`; see Curio's Curio-PDP docs). Keep everything else closed. |
 
 Curio-PDP gets a TLS certificate from Let's Encrypt automatically. For that to work, your domain must already resolve to the server and port 443 must be reachable from the internet.
 
 #### Start at any size
 
-The table above is the floor for one node. How much storage you put behind it is up to you: you declare it as Storage Capacity (TiB) when you register (A9) and can change it later.
+The table above is the floor for one node. How much storage you put behind it is up to you: you declare it as Storage Capacity (GiB) when you register (A9) and can change it later.
 
 | Size | What it looks like |
 | --- | --- |
@@ -223,10 +223,10 @@ Curio-PDP signs its on-chain PDP messages with an Ethereum-style (0x) key stored
    * **Create** generates a new key on the node. **The private key is shown only once.** Copy it into your password manager or secrets store before you close the dialog.
    * **Import** lets you paste the hex private key of a 0x address you already control.
 3. Copy the **0x address** that the GUI displays and fund it:
-   * **Calibration:** at least **5 tFIL** from a faucet.
+   * **Calibration:** about **8 tFIL** from a faucet.
    * **Mainnet:** about **8 FIL**. Any wallet or exchange that can send to a 0x (f410) address works.
 
-This balance pays gas for registration and for your ongoing proof messages. Keep it topped up. Curio allows only one PDP key per cluster.
+Registration costs a one-time fee of exactly 5 FIL (5 tFIL on Calibration), which the registry burns. The rest pays gas for your ongoing proof messages. Keep it topped up. Curio allows only one PDP key per cluster.
 
 {% hint style="warning" %}
 The key lives in YugabyteDB. Back up the `YUGABYTE_DATA` directory, or use YugabyteDB's backup tooling, before you redeploy or move servers. If you lose the database without a backup, you lose the key.
@@ -268,19 +268,20 @@ Registration publishes your node to the on-chain FWSS service provider registry.
 
 In the GUI, open **PDP** and find the registration section (labelled **Register**, or **Filecoin Service Registry**):
 
-1. **Register Provider.** Fill in these fields, then submit:
+**Register Provider.** Fill in these fields, then submit (the **PDP Guide** has the same form, as **Register with FOC**):
 
-   | Field | Value |
-   | --- | --- |
-   | Name | Up to 128 characters |
-   | Description | Up to 256 characters |
-   | Location | For example `C=US;ST=California;L=San Francisco`. Only `C=` is required. |
-   | Storage Capacity (TiB) | Your available capacity, as a whole number of TiB |
+| Field | Value |
+| --- | --- |
+| Name | Up to 128 characters |
+| Description | Up to 256 characters |
+| Location | For example `C=US;ST=California;L=San Francisco`, up to 128 characters |
+| Storage Capacity (GiB) | Your available capacity, as a whole number of GiB (at least 100) |
+| Contact info (email) | Optional. Published onchain as the capability `contactEmail` |
+| Use an external payee wallet | Optional. Payments go to the PDP wallet unless you name another 0x address, such as a hardware wallet |
 
-   The **Register Provider** button stays disabled until your PDP wallet from A7 is set up and funded. Registration also publishes a default PDP offering: pieces from 1 MiB to 64 GiB, IPNI on, and the default proving period.
-2. **Update PDP Offering.** Set **Service URL** to `https://pdp.example.com` and check the location and capacity. Then use **Add Capability** to add the key `serviceStatus` with the value `prod`, and submit.
+The button stays disabled until your PDP wallet from A7 is set up and funded, your storage is attached and your domain is reachable. Registration publishes your PDP offering for you: your Service URL, pieces from 1 MiB to 64 GiB, IPNI on, the contract price, a 12-hour minimum proving period, your location and your capacity. You don't need to add any capabilities by hand.
 
-Each submission is an on-chain transaction paid from your PDP wallet. You can come back and change the offering at any time.
+Each submission is an onchain transaction paid from your PDP wallet. You can come back to **Update PDP Offering** at any time.
 
 **You don't set a price.** The FWSS contract fixes the price for every provider: **2.5 USDFC per TiB per month**, plus **0.12 USDFC per data set per month**, plus a **0.5% network fee** taken at settlement. There's no price field to fill in, and the offering can't change these rates.
 
@@ -667,7 +668,7 @@ PDP runs in the same Curio processes and database that submit your WindowPoSt. T
 * Complete Path B steps **B1–B11**: economics, hardware, Lotus, wallets, YugabyteDB, Curio, miner, service, storage, and proving. B12 (PoRep deals) is optional. If you've done it, you already have the domain and HTTPS setup that C4 needs.
 * Have a **domain** with an A record pointing to the Curio node that will serve PDP, with **inbound TCP 80 and 443** open to that node.
 * Have **bulk disk** set aside for PDP pieces on a node running Curio.
-* Have **8 FIL** for mainnet, or **5 tFIL** for Calibration, to fund a new PDP wallet.
+* Have about **8 FIL** for mainnet, or about **8 tFIL** for Calibration, to fund a new PDP wallet. Registration burns a one-time 5 FIL (5 tFIL) fee.
 
 The steps below are everything Path C adds on top of Path B.
 
@@ -729,7 +730,7 @@ lotus wallet new delegated          # prints a t410…/f410… address
 lotus wallet export <delegated-address> | xxd -r -p | jq -r '.PrivateKey' | base64 -d | xxd -p -c 32
 ```
 
-The second command prints the key as 64 hex characters. In the Curio GUI, open **PDP** → **Owner Address** → **Import Key**, paste the key into **Private Key (Hex)**, and confirm. The matching 0x address appears on the page. Fund it with **8 FIL** on mainnet or **5 tFIL** on Calibration, and keep it topped up for proof messages.
+The second command prints the key as 64 hex characters. In the Curio GUI, open **PDP** → **Owner Address** → **Import Key**, paste the key into **Private Key (Hex)**, and confirm. The matching 0x address appears on the page. Fund it with about **8 FIL** on mainnet or about **8 tFIL** on Calibration (registration burns a one-time 5 FIL fee), and keep it topped up for proof messages.
 
 {% hint style="warning" %}
 The hex key you just printed controls the PDP wallet. Don't leave it in your shell history or in plain-text files. The imported key is stored in YugabyteDB, so keep backing up the database as B13 describes.
@@ -743,7 +744,7 @@ From outside your network, check that the endpoint answers:
 curl https://pdp.example.com
 ```
 
-Then register with FWSS in the GUI's **PDP** page. The fields and suggested values are the same as in [A9](#a9-register-with-the-filecoin-warm-storage-service): Register Provider with your location and Storage Capacity (TiB), then Update PDP Offering with your service URL (pricing is set by the contract) and the `serviceStatus` capability. Confirm reachability with `pdptool ping --service-url https://pdp.example.com --service-name public`. The A9 section shows how to build `pdptool`.
+Then register with FWSS in the GUI's **PDP** page. The fields and suggested values are the same as in [A9](#a9-register-with-the-filecoin-warm-storage-service): Register Provider with your location and Storage Capacity (GiB). Registration publishes your service URL and offering for you, and pricing is set by the contract. Confirm reachability with `pdptool ping --service-url https://pdp.example.com --service-name public`. The A9 section shows how to build `pdptool`.
 
 **You're now running both.** Your cluster seals and proves sectors for block rewards and also stores and proves PDP data for FWSS clients. To operate it, follow B13 and add these checks:
 
@@ -864,9 +865,9 @@ If you're automating any path, these are the minimum steps and the checks that m
 4. `docker compose [-f docker-compose.yaml -f docker-compose.calibnet.yaml] up -d`. Check: `docker compose ps` shows all three services healthy.
 5. Wait for Forest to sync. Check: `docker compose logs forest` shows the chain at head.
 6. GUI (`127.0.0.1:4701` via SSH tunnel) → Storage → attach `/data/...`.
-7. GUI → PDP → Create or Import a key → fund the 0x address (5 tFIL or 8 FIL).
+7. GUI → PDP → Create or Import a key → fund the 0x address (about 8 tFIL or 8 FIL; registration burns 5).
 8. GUI → Configurations → `base`: `HTTP.Enable = true`, `HTTP.DomainName` set. Then `docker compose restart skiff`. Check: external `curl https://<domain>` succeeds.
-9. GUI → PDP → Register Provider: name, description, location, Storage Capacity (TiB). Then Update PDP Offering: Service URL, `serviceStatus=prod`. Check: `pdptool ping --service-url https://<domain> --service-name public` succeeds.
+9. GUI → PDP Guide → Register with FOC: name, description, location, Storage Capacity (GiB, at least 100), optional contact email and payee. Check: `pdptool ping --service-url https://<domain> --service-name public` succeeds.
 
 **Consensus Mining (Lotus + YugabyteDB + Curio)**
 
@@ -887,7 +888,7 @@ If you're automating any path, these are the minimum steps and the checks that m
 2. Lotus `config.toml`: `EnableEthRPC = true`, `EnableIndexer = true`. Restart Lotus.
 3. `curio cli storage attach --init --store --allow-types piece /mnt/pdp`. Add `"DenyTypes": ["piece"]` to the sealed store paths' `sectorstore.json` and restart Curio.
 4. `pdp` layer: `EnableParkPiece`, `EnablePDP`, `EnableCommP`, `EnableMoveStorage`. `base`: `[HTTP] Enable = true`, `DomainName`, `ListenAddress = "0.0.0.0:443"`. Add `pdp` to `CURIO_LAYERS` and restart Curio. Check: external `curl https://<domain>` succeeds.
-5. `lotus wallet new delegated` → export as hex → GUI → PDP → Import Key → fund the 0x address (5 tFIL or 8 FIL).
+5. `lotus wallet new delegated` → export as hex → GUI → PDP → Import Key → fund the 0x address (about 8 tFIL or 8 FIL; registration burns 5).
 6. GUI → PDP → register with FWSS as in path A step 9. Check: `pdptool ping` succeeds.
 
 **Cold Storage Service (Path B cluster + FCSS, mainnet)**
@@ -950,8 +951,8 @@ This page copies facts from other documentation instead of linking to it, so it 
 | Curio-PDP reads only the `base` layer; `EnablePDP`, `EnableWebGui`, `GuiAddress`, `HTTP.Enable` settings (A8) | Curio `curio-pdp.md`, `skiff-binary.md` | 2026-09-23 |
 | `DelegateTLS = false` for Let's Encrypt on 443 and `docker compose restart skiff` (A8) | Inferred from the port labels and service name in Curio `docker/skiff/docker-compose.yaml`. **Not tested end to end.** | 2026-09-23 |
 | PDP wallet Create/Import, one key per cluster, key stored in YugabyteDB (A7) | Curio `curio-pdp.md` | 2026-09-23 |
-| PDP wallet funding: 5 tFIL (Calibration), 8 FIL (mainnet) (A7) | `storage-providers/pdp/install-and-run-pdp.md`; Curio `experimental-features/Enable-PDP.md` | 2026-09-23 |
-| FWSS registration fields: name ≤ 128 chars, description ≤ 256 chars, location format, Storage Capacity (TiB) as a whole number, default offering (1 MiB–64 GiB pieces, IPNI on), Service URL and capability `serviceStatus=prod` (A9) | Curio `web/static/pages/pdp/register.mjs` and `web/api/webrpc/pdp.go` at v1.29.0-rc1; `documentation/en/experimental-features/Enable-PDP.md` | 2026-10-01 |
+| PDP wallet funding: about 8 FIL or 8 tFIL, including the 5 FIL registration fee, which is burned (A7) | `FilOzone/filecoin-services` `ServiceProviderRegistry.sol` (`REGISTRATION_FEE = 5e18`, same on Mainnet and Calibration) | 2026-12-11 |
+| FWSS registration fields: name ≤ 128 chars, description ≤ 256 chars, location ≤ 128 chars, Storage Capacity (GiB, at least 100), optional contact email and external payee; offering published automatically (Service URL, 1 MiB–64 GiB pieces, IPNI on, contract price, 12-hour minimum proving period) (A9) | Curio `web/static/pages/pdp/register.mjs`, `web/static/pages/pdp-guide/guide.mjs` and `web/api/webrpc/pdp.go` on `main` | 2026-12-11 |
 | FWSS pricing fixed by contract, not set by the SP: 2.5 USDFC per TiB per month, plus 0.12 USDFC per data set per month, plus a 0.5% network fee at settlement (A9) | Review, 2026-09-28 | 2026-09-28 |
 | Registration doesn't route client data right away; the network tests the SP and the working group approves it first (A9) | Review, 2026-09-28 | 2026-09-28 |
 | Registration section labelled **Register** / **Filecoin Service Registry** (A9) | Curio `curio-pdp.md` ("Register tab"); `storage-providers/pdp/install-and-run-pdp.md` ("Filecoin Service Registry"). Current UI label not confirmed. | 2026-09-23 |
@@ -970,7 +971,7 @@ This page copies facts from other documentation instead of linking to it, so it 
 | `--allow-types piece` / `--deny-types piece` attach commands; PDP needs store paths, not seal-only; market parking shares the `piece` type (C3) | Curio `storage-configuration.md` | 2026-09-26 |
 | `pdp` layer subsystems `EnableParkPiece`, `EnablePDP`, `EnableCommP`, `EnableMoveStorage`; `HTTP` `Enable`, `DomainName`, `ListenAddress 0.0.0.0:443`; `setcap` fix for port 443 (C4) | Curio `experimental-features/Enable-PDP.md` | 2026-09-26 |
 | One domain can serve both market and PDP routes (C4) | Curio `experimental-features/Enable-PDP.md` ("Pattern A: single domain, one Curio HTTP server") | 2026-09-26 |
-| Delegated wallet creation, hex key export pipeline, GUI **Import Key** flow, 8 FIL / 5 tFIL funding (C5) | Curio `experimental-features/Enable-PDP.md`; `storage-providers/pdp/install-and-run-pdp.md` | 2026-09-26 |
+| Delegated wallet creation, hex key export pipeline, GUI **Import Key** flow, about 8 FIL / 8 tFIL funding, including the 5 FIL registration fee (C5) | Curio `experimental-features/Enable-PDP.md`; `storage-providers/pdp/install-and-run-pdp.md` | 2026-09-26 |
 | Slack channels `#fil-curio-help`, `#fil-sp-help`, `#fil-lotus-help` (Before you start, Getting help) | Filecoin Slack (`#fil-pdp` renamed `#fil-sp-help` on 2026-09-30) | 2026-09-30 |
 | FCSS provider registration, KYC, and directory at `peertopool.fidl.tech`; first SP must be registered there before `sp register-sp` (D1, D4) | `fidlabs/filecoin-porep-market-tooling` `cli/commands/sp/register_sp.py`; `peertopool.fidl.tech` | 2026-10-14 |
 | Controller wallet as a miner control address, `SP_ORGANIZATION`, `SP_LOTUS_WALLET`, `SP_LOTUS_TOKEN`, `aria2`, `sp get-deals`, `sp onboard-data`, `sp get-allocations`, `sp claim-allocations {curio\|boost}`, Python 3.10+ (D2–D5) | `fidlabs/filecoin-porep-market-tooling` `README.md` and `.env.mainnet` | 2026-10-14 |
