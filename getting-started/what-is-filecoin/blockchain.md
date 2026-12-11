@@ -28,8 +28,8 @@ Several built-in system actors power the Filecoin network as a decentralized sto
 - **Storage market actor**: Manages storage deals.
 - **Multisig actor**: Handles Filecoin multi-signature wallet operations.
 - **Payment channel actor**: Sets up and settles payment channel funds.
-- **Datacap actor**: Manages datacap tokens.
-- **Verified registry actor**: Manages verified clients.
+- **Datacap actor**: Managed DataCap tokens. Deprecated since the Solstice upgrade (October 2026).
+- **Verified registry actor**: Managed verified clients. Deprecated since the Solstice upgrade (October 2026).
 - **Ethereum Address Manager (EAM) actor**: Assigns Ethereum-compatible addresses on Filecoin, including EVM smart contract addresses.
 - **Ethereum Virtual Machine (EVM) account actor**: Represents an external Ethereum identity backed by a secp256k1 key.
 - **System actor**: General system actor.

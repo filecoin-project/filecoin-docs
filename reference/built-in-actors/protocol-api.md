@@ -58,6 +58,10 @@ Results:
 
 ## Datacap
 
+{% hint style="warning" %}
+Since the Solstice upgrade on 19 October 2026 ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), DataCap and the verified registry are deprecated, and their state-changing methods are disabled. Read methods such as `GetClaims` still work. Don't build new contracts on them. See [Manual storage deals](../../protocol/manual-storage-deals.md#datacap-and-verified-deals).
+{% endhint %}
+
 DataCap Actor is responsible for DataCap token management. The ActorCode for DataCap actor is `hex"0007"` which will be used to call DataCap actor APIs. You also need to specify the method number of which method you want to invoke. Refer to each method for its method number.
 
 ### Name
@@ -1180,6 +1184,10 @@ Results:
 * `uint64`MinerConsensusCountReturn - the count of the miners that meet the consensus minimum that the caller address has.
 
 ## Verified registry actor
+
+{% hint style="warning" %}
+Since the Solstice upgrade on 19 October 2026 ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), DataCap and the verified registry are deprecated, and their state-changing methods are disabled. Read methods such as `GetClaims` still work. Don't build new contracts on them. See [Manual storage deals](../../protocol/manual-storage-deals.md#datacap-and-verified-deals).
+{% endhint %}
 
 Verified registry actor is responsible for managing verified clients. The ActorCode for the verified registry built-in actor is `hex"0006"` which will be used to call the exported methods in the verified registry built-in actor. You need to specify the method number for the method you want to invoke. Please refer to each method for its method number.
 

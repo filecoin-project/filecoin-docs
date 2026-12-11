@@ -28,12 +28,12 @@ For more information and context see the following video:
 
 It takes more variables than the cost vs. the income. In summary, the factors that influence your ROI are:
 
-*   **Verified Deals:**
+*   **Client deals:**
 
-    How much of your total sealed capacity will be done with Verified Deals (Filecoin Plus)? Those deals give a far higher return because of the 10x multiplier that is added to your storage power and block rewards.
+    How much of your total sealed capacity will hold paying client data, such as archival storage (FCSS) deals? Since the Solstice upgrade (October 2026), every new sector gets the same 10x storage power with or without client data, so client deals add storage fees on top of block rewards rather than extra power. See [Verified deals](verified-deals.md).
 *   **Committed Capacity:**
 
-    How much of your total sealed capacity will be just committed capacity (CC) sectors (sometimes also called pledged capacity)? These deals give a lower return compared to verified deals but are an easy way to get started in the network. Relying solely on this to generate income is challenging though, especially when the price of FIL is low.
+    How much of your total sealed capacity will be just committed capacity (CC) sectors (sometimes also called pledged capacity)? They earn block rewards but no storage fees. Relying solely on them to generate income is challenging, especially when the price of FIL is low, and part of each block reward now goes to services that bring paying clients.
 *   **Sealing Capacity:**
 
     How fast can you seal sectors? Faster sealing means you can start earning block rewards earlier and add more data faster. The downside is that it requires a lot of [hardware](../infrastructure/reference-architectures.md).
@@ -42,7 +42,7 @@ It takes more variables than the cost vs. the income. In summary, the factors th
     How long do you plan to run your storage provider? Are you taking short-term deals only, or are you in it for the long run? Taking long-term deals comes with an associated risk: if you can’t keep your storage provider online for the duration of the deals, you will get penalized. Short-term deals that require extension have the downside of higher operational costs to extend (which requires that the data be re-sealed.).
 *   **FIL Collateral pledged:**
 
-    A substantial amount of FIL is needed to start accepting deals in the Filecoin network. Verified deals require more pledged collateral than CC-deals. Although the collateral is not lost if you run your storage provider business well, it does mean an upfront investment (or lending).
+    A substantial amount of FIL is needed to seal sectors in the Filecoin network. Since the Solstice upgrade, every new sector pledges collateral for 10x storage power, with or without client data. Although the collateral is not lost if you run your storage provider business well, it does mean an upfront investment (or lending).
 *   **Hardware Investment:**
 
     Sealing, storing, and proving the data does require a significant hardware investment as a storage provider. Although relying on services like [sealing-as-a-service](../architecture/sealing-as-a-service.md) can lower these requirements for you, it is still an investment in high-end hardware. Take the time to understand your requirements and your future plans so that you can invest in hardware that will support your business.
