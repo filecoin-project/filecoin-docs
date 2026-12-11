@@ -12,12 +12,9 @@ description: >-
 
 Source: [FilOzone/filecoin-services](https://github.com/FilOzone/filecoin-services). Addresses: [Contract addresses](addresses.md).
 
-FWSS is two contracts:
+Call FWSS at its proxy address for both transactions and reads. Since FWSS 1.5.0, the proxy also serves the read functions that used to live in the separate FilecoinWarmStorageServiceStateView contract. The old StateView contracts are still deployed, but new integrations should read from the FWSS proxy.
 
-| Contract | Use it to |
-| --- | --- |
-| FilecoinWarmStorageService (main) | Send transactions, such as ending storage. Other contracts and the owner call it too. |
-| FilecoinWarmStorageServiceStateView | Read data: data sets, providers, prices and proof status. |
+**Storage terms.** Since FWSS 1.6.0, the owner registers storage terms, each a fixed currency and price. Each new data set picks its terms when it's created and keeps them for its whole life, so a later price change only affects new data sets. Data sets created before 1.6.0 keep the original (legacy) terms. Read a data set's terms with `getDataSetV2(dataSetId)` and list a wallet's data sets with `getClientDataSetsV2(client, offset, limit)`.
 
 ## Main contract
 
@@ -29,6 +26,12 @@ FWSS is two contracts:
 | `topUpCDNPaymentRails(dataSetId, cdnAmountToAdd, cacheMissAmountToAdd)` | Adds funds for FilBeam downloads |
 | `terminateCDNService(dataSetId)` | Stops FilBeam downloads for a data set |
 
+### Functions a provider calls
+
+| Function | What it does |
+| --- | --- |
+| `retargetDataSetPayee(dataSetId)` | After the registry owner changes a provider's payee, moves a live data set's payment rails to the new payee. The provider's current worker calls it |
+
 ### Functions other contracts call
 
 You don't call these. The **PDP Verifier** calls `dataSetCreated`, `piecesAdded`, `piecesScheduledRemove`, `possessionProven`, `nextProvingPeriod` and `dataSetDeleted`. **Filecoin Pay** calls `validatePayment` and `railTerminated`.
@@ -37,9 +40,9 @@ You don't call these. The **PDP Verifier** calls `dataSetCreated`, `piecesAdded`
 
 `addApprovedProvider`, `removeApprovedProvider`, `configureProvingPeriod`, `announceMigration` and `migrate`. These manage the approved list, proving settings and upgrades.
 
-## StateView contract
+## Read functions
 
-Read-only. Use it for all reads.
+Read-only. Call them on the FWSS proxy.
 
 | Function | Returns |
 | --- | --- |

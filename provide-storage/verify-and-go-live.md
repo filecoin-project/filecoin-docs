@@ -14,7 +14,7 @@ description: >-
 * [ ] Forest has caught up with the chain.
 * [ ] Every step in the dashboard's PDP Guide is green.
 * [ ] From outside your network, `curl https://<your-domain>` returns a "Hello" from Curio.
-* [ ] Your offering has your Service URL and `serviceStatus` set to `prod`.
+* [ ] The PDP page shows you as registered, with your Service URL.
 * [ ] Your PDP wallet has FIL for proof messages.
 * [ ] The **PDP Overview** page shows proofs passing.
 
@@ -46,7 +46,7 @@ If your provider shows up, clients can find you.
 
 ## Move to Mainnet
 
-* **Warm storage:** use the `filecoin/curio-pdp:latest` image, a Mainnet domain and new data folders. Fund the PDP wallet with about 8 FIL.
+* **Warm storage:** use the `filecoin/curio-pdp:latest` image, a Mainnet domain and new data folders. Fund the PDP wallet with about 8 FIL: 5 FIL for the registration fee, and the rest for proof messages.
 * **Sealing:** build Lotus and Curio for Mainnet, create new wallets, and fund them with real FIL for your pledge.
 * **Archival storage:** FCSS runs on Mainnet only. Register with FCSS once your Mainnet cluster passes the sealing checks. See [Provide archival storage](provide-archival-storage.md).
 
