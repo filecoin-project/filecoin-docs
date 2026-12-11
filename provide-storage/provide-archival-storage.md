@@ -28,6 +28,7 @@ description: >-
 ## Before you start
 
 * A running sealing cluster with Curio's storage market on, reachable at `https://<your-domain>` from outside. See [Build a sealing cluster](build-a-sealing-cluster.md), Steps 1 to 10.
+* Curio's Market 2.0 set up to take DDO deals. In the Curio GUI's [Market 2.0](https://docs.curiostorage.org/market-2.0) settings, enable the `ddo_v1` and `retrieval_v1` products and the `offline` data source. Also enable the `http` data source if you want Curio to download pieces itself when a client gives a source URL. Clients' tooling checks these before it sends you any piece, and stops if they're off.
 * Disk for a ready-to-download copy of client data.
 * Bandwidth to download large datasets, often many TiB, and to serve downloads.
 * Python 3.10 or newer and `aria2` (`sudo apt install aria2`) on the machine that downloads deal data.

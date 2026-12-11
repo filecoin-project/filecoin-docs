@@ -393,10 +393,10 @@ echo 'net.core.rmem_max=2097152'     | sudo tee -a /etc/sysctl.conf
 echo 'net.core.rmem_default=2097152' | sudo tee -a /etc/sysctl.conf
 ```
 
-If you'll build from source, which you must for Calibration, also install Go and Rust. Use the Go version that Curio's `go.mod` requires (1.26.8 at the time of writing):
+If you'll build from source, which you must for Calibration, also install Go and Rust. Use a Go version at least as new as both Lotus's and Curio's `go.mod` require (Lotus needs 1.26.10 and Curio 1.26.8 at the time of writing):
 
 ```sh
-wget -c https://go.dev/dl/go1.26.8.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
+wget -c https://go.dev/dl/go1.26.10.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
 echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc && source ~/.bashrc
 
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh   # choose the default install
@@ -767,6 +767,7 @@ This path is for operators who run a consensus-mining Curio cluster (Path B) and
 **Before you start Path D:**
 
 * Complete Path B steps **B1–B12**, including Curio's storage market in B12, with a domain that serves `https://<domain>` from outside your network.
+* Set up Curio's **Market 2.0** for DDO deals. In the Curio GUI's [Market 2.0](https://docs.curiostorage.org/market-2.0) settings, enable the `ddo_v1` and `retrieval_v1` products and the `offline` data source. Also enable the `http` data source if you want Curio to download pieces itself when a client gives a source URL. Clients' tooling checks these before it sends you any piece, and stops if they're off.
 * Have **disk for unsealed copies** of client data. Deals set retrievability, bandwidth, and latency terms, and you serve pieces from those copies.
 * Have **bandwidth** to download client datasets, which are often many TiB, and to serve retrievals.
 * Install **Python 3.10 or newer** and **`aria2`** (`sudo apt install aria2`) on the host that will download deal data.
@@ -918,7 +919,7 @@ This page copies facts from other documentation instead of linking to it, so it 
 
 | Fact on this page | Source | Last verified |
 | --- | --- | --- |
-| Go version pin `1.26.8` (B3) | Curio `installation.md` and `experimental-features/Enable-PDP.md` (both defer to Curio's `go.mod`) | 2026-09-23 |
+| Go version pin `1.26.10` (B3) | Lotus `go.mod` at v1.39.2 (`go 1.26.10`); Curio `go.mod` on `main` (`go 1.26.8`) | 2026-12-11 |
 | CUDA Toolkit 12.x+ required; Linux build uses CUDA by default (B3, B7) | Curio `installation.md` | 2026-09-23 |
 | Curio build flags, `make clean calibnet` / `make clean build`, Debian apt repository and `curio-cuda` / `curio-opencl` packages (B7) | Curio `installation.md` | 2026-09-23 |
 | System packages and UDP buffer `sysctl` values (B3) | Curio `installation.md`; `storage-providers/pdp/install-and-run-pdp.md` | 2026-09-23 |

@@ -30,7 +30,7 @@ echo 'net.core.rmem_max=2097152'     | sudo tee -a /etc/sysctl.conf
 echo 'net.core.rmem_default=2097152' | sudo tee -a /etc/sysctl.conf
 ```
 
-To build from source (needed for Calibration Testnet), also install Go (the version in Curio's `go.mod`) and Rust. On GPU machines, install your NVIDIA driver and CUDA Toolkit 12 or later.
+To build from source (needed for Calibration Testnet), also install Go (at least the versions in Lotus's and Curio's `go.mod`: 1.26.10 for Lotus v1.39.2) and Rust. On GPU machines, install your NVIDIA driver and CUDA Toolkit 12 or later.
 
 ## Step 2: Run the Lotus chain node
 
