@@ -78,8 +78,8 @@ echo "$(whoami) soft nofile 1048576" | sudo tee -a /etc/security/limits.conf
 echo "$(whoami) hard nofile 1048576" | sudo tee -a /etc/security/limits.conf
 ulimit -n 1048576
 
-wget https://software.yugabyte.com/releases/2.25.1.0/yugabyte-2.25.1.0-b381-linux-x86_64.tar.gz
-tar xvfz yugabyte-2.25.1.0-b381-linux-x86_64.tar.gz && cd yugabyte-2.25.1.0
+wget https://software.yugabyte.com/releases/2025.2.7.0/yugabyte-2025.2.7.0-b107-linux-x86_64.tar.gz
+tar xvfz yugabyte-2025.2.7.0-b107-linux-x86_64.tar.gz && cd yugabyte-2025.2.7.0
 ./bin/post_install.sh
 ./bin/yugabyted start --advertise_address 127.0.0.1 \
   --master_flags rpc_bind_addresses=127.0.0.1 \
@@ -164,7 +164,7 @@ sudo systemctl enable --now curio.service
 
 If you built from source, create the systemd unit first. See [Curio service](https://docs.curiostorage.org/curio-service).
 
-Open the dashboard through an SSH tunnel to port 4701. It has no login, so never open that port to the internet. To add machines, install Curio on each one, copy `/etc/curio.env` with the right layers, and start the service.
+Open the dashboard through an SSH tunnel to port 4701, at `https://127.0.0.1:4701` (expect a self-signed certificate warning). On first visit, create an admin username and password. Never open that port to the internet. To add machines, install Curio on each one, copy `/etc/curio.env` with the right layers, and start the service.
 
 ## Step 8: Attach storage
 

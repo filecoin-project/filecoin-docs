@@ -13,7 +13,7 @@ Want an AI agent to set this up and run it for you? See [Provide warm storage wi
 ## Before you start
 
 * A Linux server with 16 threads, 64 GB RAM, 1 TiB NVMe or SSD, and 10 TiB or more of hard disk. No GPU.
-* A public IPv4 address. Open only TCP ports 80 and 443 to the internet.
+* A public IPv4 address. Open TCP ports 80 and 443 to the internet for the PDP API, and Forest's peer-to-peer ports so other Filecoin nodes can reach your chain node. Forest picks random ports unless you pin them; see [Curio-PDP](https://docs.curiostorage.org/getting-started/curio-pdp) for how. Keep every other port closed.
 * A domain, such as `pdp.example.com`, with an A record that points to your server.
 * FIL for your PDP wallet: about 8 test FIL on Calibration Testnet (free from a faucet), or about 8 FIL on Mainnet. Registering costs a one-time fee of 5 FIL (5 test FIL on Calibration), which is burned; the rest pays for proof messages.
 
@@ -84,24 +84,24 @@ On first start, Forest downloads a copy of the chain. On Calibration Testnet thi
 
 ## Step 4: Open the dashboard
 
-The dashboard runs on port 4701 and **has no login**, so never open that port to the internet. From your laptop, use an SSH tunnel:
+The dashboard runs on port 4701 and is bound to localhost, so never open that port to the internet. From your laptop, use an SSH tunnel:
 
 ```sh
 ssh -fN -L 4701:127.0.0.1:4701 youruser@your-server
 ```
 
-Then open `http://127.0.0.1:4701`. You land on the **PDP Guide**, a checklist that ticks itself as each step works.
+Then open `https://127.0.0.1:4701`. The dashboard is HTTPS-only, and a self-signed certificate warning is expected on this address. On first visit, create an admin username and password; every page then requires that login. You can change the password from the sidebar.
+
+You land on the **PDP Guide**, a checklist that ticks itself as each step works.
 
 ## Step 5: Follow the PDP Guide
 
-1. **Fund a wallet.** Select **Create wallet**, or import a key you already have. If you create one, **the private key is shown only once**: save it in your password manager. Send FIL to the 0x address on screen. This balance pays for your proof messages, so keep it topped up.
-2. **Attach storage.** On the Storage page, attach a folder under `/data`. This is the hard disk you set as `SKIFF_STORAGE`.
-3. **Set your domain.** On the Configuration page, check that `HTTP.DomainName` is your domain. Curio gets an HTTPS certificate for it automatically.
-4. **Register.** When the first three steps are green, select **Register**. Fill in a name, a description, your location (only the country, such as `C=US`, is required) and your storage capacity in TiB.
+1. **Fund the PDP worker wallet.** Select **Create wallet**, or import a key you already have. If you create one, **the private key is shown only once**: save it in your password manager. Send FIL to the 0x address on screen. This wallet signs your proof messages, so keep it topped up.
+2. **Attach at least 100 GiB of storage.** On the Storage page, attach a folder under `/data`. This is the hard disk you set as `SKIFF_STORAGE`.
+3. **Set your domain.** On the Configuration page, check that `HTTP.DomainName` is your domain. Curio gets an HTTPS certificate for it automatically. If you'd rather not open inbound ports, the guide can run a Cloudflare Tunnel instead: create one in the Cloudflare Zero Trust dashboard and paste its token into the guide.
+4. **Register with FOC.** When the first three steps are green, fill in a provider name, a description, your location (for example `C=US;ST=California;L=San Francisco`), your storage capacity in GiB (at least 100) and, optionally, a contact email. Payments go to the PDP worker wallet unless you choose **Use an external payee wallet**, such as a hardware wallet. Select **Register with FOC**.
 
-Then update your offering: set **Service URL** to `https://pdp.example.com`, and add the capability `serviceStatus` with the value `prod`.
-
-You don't set a price. The contract sets the same price for every provider.
+Registration publishes your service URL, piece sizes, price and capacity for you, so there's nothing to add by hand. You don't set a price: the contract sets the same price for every provider.
 
 ## Step 6: Check it works
 
@@ -127,6 +127,17 @@ Registering puts you in the provider list, but client data doesn't arrive right 
 | Register button stays off | Fund the wallet, wait for Forest to catch up, and check the domain points to this server. |
 
 Back up the `YUGABYTE_DATA` folder before you move or rebuild the server. Your PDP wallet key is stored there.
+
+## Keep it up to date
+
+Running containers don't update themselves. From `curio/docker/skiff`, update Forest and Curio-PDP separately (add `-f docker-compose.yaml -f docker-compose.calibnet.yaml` on Calibration Testnet):
+
+```sh
+docker compose up -d --no-deps --pull always forest
+docker compose up -d --no-deps --no-build --pull always skiff
+```
+
+Back up YugabyteDB first: Curio-PDP runs database migrations when it starts, and going back to an older image doesn't undo them. Upgrading YugabyteDB itself takes more steps; see [Curio-PDP](https://docs.curiostorage.org/getting-started/curio-pdp).
 
 ## Next steps
 
