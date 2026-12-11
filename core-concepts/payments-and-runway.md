@@ -51,6 +51,6 @@ When a data set's payment rail ends and is settled, its lockup is released, and 
 * [Contracts](../reference/contracts/addresses.md): Filecoin Pay and Warm Storage contract addresses.
 * [FAQ](../store-data/resources/faq.md): short answers to common questions.
 
-*Applies to: Warm Storage contracts 1.7.0 and Filecoin SDK 2.x.*
+*Applies to: Warm Storage contracts 1.7.0 and Filecoin SDK 3.x.*
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/core-concepts/payments-and-runway)

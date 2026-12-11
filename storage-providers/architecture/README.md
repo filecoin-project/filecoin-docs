@@ -5,6 +5,10 @@ description: >-
 
 # Architecture
 
+{% hint style="info" %}
+This page describes the older `lotus-miner`, `lotus-worker` and Boost stack. [Curio](https://docs.curiostorage.org/) replaces all three, and Boost doesn't work with current Curio releases. The concepts still apply. To set up a provider today, see [Build a sealing cluster](../../provide-storage/build-a-sealing-cluster.md) or [Switch from lotus-miner to Curio](../../provide-storage/switch-from-lotus-miner-to-curio.md).
+{% endhint %}
+
 This section covers the software stack, sealing pipeline, and operational tooling that storage providers use to run their systems.
 
 ## Table of contents

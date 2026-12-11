@@ -57,6 +57,10 @@ contract AccountApiTest {
 
 ### Call the DataCap actor
 
+{% hint style="warning" %}
+Since the Solstice upgrade on 19 October 2026 ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), DataCap and the verified registry are deprecated, and their state-changing methods are disabled. Read methods such as `GetClaims` still work. Don't build new contracts on them. See [Manual storage deals](../../protocol/manual-storage-deals.md#datacap-and-verified-deals).
+{% endhint %}
+
 The following example imports the DataCap actor library and creates a callable method for each of the [available actor methods](filecoin.sol.md#call-the-datacap-actor). For the full code, see [the GitHub repository](https://github.com/filecoin-project/filecoin-solidity/blob/master/contracts/v0.8/tests/datacap.test.sol).
 
 ```solidity
@@ -394,6 +398,10 @@ contract PowerApiTest {
 ```
 
 ### Call the verified registry actor
+
+{% hint style="warning" %}
+Since the Solstice upgrade on 19 October 2026 ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), DataCap and the verified registry are deprecated, and their state-changing methods are disabled. Read methods such as `GetClaims` still work. Don't build new contracts on them. See [Manual storage deals](../../protocol/manual-storage-deals.md#datacap-and-verified-deals).
+{% endhint %}
 
 The following example imports the verified registry actor library and creates a callable method for each of the [available actor methods](filecoin.sol.md#call-the-verified-registry-actor). For the full code, see [the GitHub repository](https://github.com/filecoin-project/filecoin-solidity/blob/master/contracts/v0.8/tests/verifreg.test.sol).
 

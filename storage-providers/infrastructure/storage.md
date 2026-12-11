@@ -52,7 +52,7 @@ There are 2 types of read operations that are important in the context of Fileco
     When storage proving happens, a small portion of a sector is read for proving.
 *   sequential read I/O:
 
-    When retrievals happens, entire sectors are read from disk and streamed towards the customer via Boost.
+    When retrievals happens, entire sectors are read from disk and streamed towards the customer by the market software, such as Curio.
 
 
 

@@ -25,11 +25,11 @@ Xinan Xu's presentation on Singularity
 
 ## Deal Market
 
-In order for storage providers to accept deals and set their deal terms, they need to install some market software, such as [Boost](https://boost.filecoin.io/). This component interacts with data owners, accepts deals if they meet the configured requirements, gets a copy of the prepared data (CAR files), and puts it through the [sealing pipeline](../architecture/sealing-pipeline.md), after which it is in the state required to be proven to the network.
+In order for storage providers to accept deals and set their deal terms, they need to run market software, such as [Curio's storage market](https://docs.curiostorage.org/curio-market/storage-market). Boost, the older deal software for `lotus-miner`, doesn't work with current Curio releases. This component interacts with data owners, accepts deals if they meet the configured requirements, gets a copy of the prepared data (CAR files), and puts it through the [sealing pipeline](../architecture/sealing-pipeline.md), after which it is in the state required to be proven to the network.
 
-The storage provider can (and should) keep unsealed data copies available for retrieval requests from the client. It is the same software component, Boost, that is responsible for HTTP retrievals from the client and for setting the price for retrievals.
+The storage provider can (and should) keep unsealed data copies available for retrieval requests from the client. It is the same software component, Curio's storage market, that serves HTTP retrievals to the client.
 
-Many tools and platforms act as a deal making engine in front of Boost. This is the case for [Spade](https://github.com/ribasushi/spade) for instance.
+Many tools and platforms act as a deal making engine in front of the market software. Today, the [Filecoin Cold Storage Service](../../provide-storage/provide-archival-storage.md) matches client datasets to providers through the PoRep Market.
 
 
 

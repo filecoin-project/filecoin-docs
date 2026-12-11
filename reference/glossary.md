@@ -182,7 +182,7 @@ _Proof-of-Spacetime_ is a procedure by which a [storage-provider](#storage-provi
 
 ## Quality-adjusted storage power
 
-The storage power a [storage provider](#storage-provider) earns from a storage deal offered by a [verified client](#verified-client) will be augmented by a multiplier. Power totals that take into account this multiplier are termed _quality adjusted_.
+Storage power weighted by a multiplier. Power totals that take into account this multiplier are termed _quality adjusted_. Since the Solstice upgrade in October 2026 ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), every new sector gets 10x quality-adjusted power, whatever it holds. Before Solstice, only sectors holding deals from [verified clients](#verified-client) got the 10x multiplier.
 
 ## Retrieval provider
 

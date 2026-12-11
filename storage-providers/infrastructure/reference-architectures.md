@@ -6,6 +6,10 @@ description: >-
 
 # Reference architectures
 
+{% hint style="info" %}
+This page describes the older `lotus-miner`, `lotus-worker` and Boost stack. [Curio](https://docs.curiostorage.org/) replaces all three, and Boost doesn't work with current Curio releases. The concepts still apply. To set up a provider today, see [Build a sealing cluster](../../provide-storage/build-a-sealing-cluster.md) or [Switch from lotus-miner to Curio](../../provide-storage/switch-from-lotus-miner-to-curio.md).
+{% endhint %}
+
 ## 1 PiB raw architecture
 
 <figure><img src="../../.gitbook/assets/storage-provider-infrastructure-reference-architectures-1PIB.png" alt=""><figcaption><p>1 PiB raw reference architecture.</p></figcaption></figure>

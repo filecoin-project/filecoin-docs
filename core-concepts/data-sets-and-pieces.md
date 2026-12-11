@@ -67,6 +67,6 @@ No. Storage and the proving fee are charged only while the data set holds files.
 * [Upload data](../store-data/warm-storage/upload-data.md): store your first piece.
 * [FAQ](../store-data/resources/faq.md): short answers to common questions.
 
-*Applies to: Warm Storage contracts 1.7.0 and Filecoin SDK 2.x.*
+*Applies to: Warm Storage contracts 1.7.0 and Filecoin SDK 3.x.*
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/core-concepts/data-sets-and-pieces)

@@ -58,7 +58,7 @@ You can find the list of supported built-in actors and methods in the [Filecoin.
 * `MinerAPI.sol`: manages storage provider operation.
 * `MarketAPI.sol`: manages storage deals on Filecoin.
 * `PowerAPI.sol`: manages storage power for each storage provider and the whole network.
-* `DataCapAPI.sol` and `VerifRegAPI.sol`: manages DataCap and verified clients for Filecoin Plus.
+* `DataCapAPI.sol` and `VerifRegAPI.sol`: wrap the DataCap and verified registry actors. Since the Solstice upgrade (October 2026), these actors are deprecated and their state-changing methods are disabled, so don't build new contracts on them.
 
 Unlike OpenZeppelin contracts, you do not need to inherit contracts to use their features. With Filecoin.sol you just need to call the methods from those solidity contracts:
 
