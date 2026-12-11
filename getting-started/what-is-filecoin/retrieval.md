@@ -21,7 +21,7 @@ Data stored through the [Filecoin Cold Storage Service (FCSS)](../../build/filec
 
 ### Retrieve from Fil One
 
-[Fil One](https://docs.fil.one/) is an S3-compatible object storage service backed by Filecoin. If your data is stored in Fil One, retrieve it with the same S3-compatible tools, SDKs, or application paths you use for object storage.
+[Fil One](https://docs.filone.com/) is an S3-compatible object storage service backed by Filecoin. If your data is stored in Fil One, retrieve it with the same S3-compatible tools, SDKs, or application paths you use for object storage.
 
 ### Retrieve directly from Filecoin storage providers
 

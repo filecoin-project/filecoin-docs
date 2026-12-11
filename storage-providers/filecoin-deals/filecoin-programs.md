@@ -78,7 +78,6 @@ Here are great existing and working Filecoin dashboards that cover similar topic
 
 * [Starboard](https://dashboard.starboard.ventures/dashboard)
 * [Filecoin Dune Daily Metrics](https://dune.com/kalen/filecoin-daily-metrics)
-* [Filecoin Pulse (PoC)](https://filecoinpulse.pages.dev/)
 
 ### Slingshot
 
