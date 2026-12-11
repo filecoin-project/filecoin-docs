@@ -21,7 +21,7 @@ description: >-
 | Contract | Address |
 | --- | --- |
 | Filecoin Warm Storage Service | `0x8408502033C418E1bbC97cE9ac48E5528F371A9f` |
-| Filecoin Warm Storage Service StateView | `0xcf184Ab1FD8D1a563054d30Aa1fFb08136998172` |
+| Filecoin Warm Storage Service StateView (legacy: read from the FWSS proxy instead) | `0xcf184Ab1FD8D1a563054d30Aa1fFb08136998172` |
 | PDP Verifier | `0xBADd0B92C1c71d02E7d520f64c0876538fa2557F` |
 | Filecoin Pay | `0x23b1e018F08BB982348b15a86ee926eEBf7F4DAa` |
 | USDFC token | `0x80B98d3aa09ffff255c3ba4A241111Ff1262F045` |
@@ -35,7 +35,7 @@ description: >-
 | Contract | Address |
 | --- | --- |
 | Filecoin Warm Storage Service | `0x02925630df557F957f70E112bA06e50965417CA0` |
-| Filecoin Warm Storage Service StateView | `0x1B68d64f01bAa42014B9774605867BF4eDC0320f` |
+| Filecoin Warm Storage Service StateView (legacy: read from the FWSS proxy instead) | `0x1B68d64f01bAa42014B9774605867BF4eDC0320f` |
 | PDP Verifier | `0x85e366Cf9DD2c0aE37E963d9556F5f4718d6417C` |
 | Filecoin Pay | `0x09a0fDc2723fAd1A7b8e3e00eE5DF73841df55a0` |
 | USDFC token | `0xb3042734b608a1B16e9e86B374A3f3e389B4cDf0` |

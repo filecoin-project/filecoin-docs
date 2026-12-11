@@ -9,18 +9,23 @@ description: >-
 
 Being registered isn't the same as being approved. FWSS keeps the **approved** list, and the Endorsements contract keeps the **endorsed** list. The Filecoin SDK puts the first copy with an endorsed provider and other copies with approved providers.
 
+Registering costs a one-time fee of exactly 5 FIL, sent with `registerProvider`. The fee is burned.
+
+This registry is for warm storage. Archival storage (FCSS) providers register in the PoRep Market's own SP registry instead. See [PoRep Market contracts](porep-market.md).
+
 Source: [FilOzone/filecoin-services](https://github.com/FilOzone/filecoin-services). Addresses: [Contract addresses](addresses.md).
 
 ## Functions a provider calls
 
 | Function | What it does |
 | --- | --- |
-| `registerProvider(payee, name, description, productType, capabilityKeys, capabilityValues)` | Registers a provider with its first product |
+| `registerProvider(payee, name, description, productType, capabilityKeys, capabilityValues)` | Registers a provider with its first product. Send exactly 5 FIL with the call; it's burned |
 | `updateProviderInfo(name, description)` | Changes the name or description |
 | `addProduct(productType, capabilityKeys, capabilityValues)` | Adds a product |
 | `updateProduct(productType, capabilityKeys, capabilityValues)` | Changes a product's capabilities |
 | `removeProduct(productType)` | Removes a product |
-| `removeProvider()` | Removes the provider from the registry |
+| `removeProvider()`, `removeProvider(providerId, signature)` | Removes the provider from the registry. Only the payee can do this, directly or with an EIP-712 signature |
+| `changeServiceProvider(providerId, newServiceProvider)` | Rotates the provider's worker address. The payee or the registry owner calls it; the worker can't rotate itself. Data sets created under a former worker keep working |
 
 ## Read functions
 
@@ -35,6 +40,12 @@ Source: [FilOzone/filecoin-services](https://github.com/FilOzone/filecoin-servic
 | `getAllProductCapabilities(providerId, productType)` | All capabilities of a product |
 | `isProviderActive(providerId)`, `isRegisteredProvider(provider)` | Whether a provider is active or registered |
 | `activeProviderCount()` | How many providers are active |
+| `getProviderIdByWorkerAddress(worker)` | A provider's ID from its current or a former worker address |
+| `isAuthorizedWorker(registrationAddress, attemptedAddress)` | Whether an address is the current worker for a provider |
+
+## Owner-only functions
+
+`changePayee(providerId, newPayee)` changes a provider's payee, as a vetted recovery path. Afterwards the provider calls `retargetDataSetPayee` on FWSS for each live data set, so its payments go to the new payee.
 
 ## Endorsements contract
 

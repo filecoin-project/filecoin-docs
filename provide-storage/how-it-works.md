@@ -47,9 +47,9 @@ Every setup has the same three parts: Curio, a chain node and a database. What c
 
 Warm storage has no sealing, so it fits on one server. Archival storage needs a sealing cluster.
 
-![Two setups. Warm storage on one server: Curio-PDP stores and proves data with PDP, Forest is the chain node bundled in the Docker stack, and YugabyteDB holds settings, tasks and the wallet key. Only Curio faces the internet, on ports 80 and 443. Archival storage on a sealing cluster: Lotus is the chain node and holds wallets, YugabyteDB runs on three or more nodes, and Curio runs one job per machine: proving, sealing, storage and the market.](assets/warm-and-archival-setups.png)
+![Two setups. Warm storage on one server: Curio-PDP stores and proves data with PDP, Forest is the chain node bundled in the Docker stack, and YugabyteDB holds settings, tasks and the wallet key. Curio serves the public PDP API on ports 80 and 443, and Forest also needs its peer-to-peer ports reachable. Archival storage on a sealing cluster: Lotus is the chain node and holds wallets, YugabyteDB runs on three or more nodes, and Curio runs one job per machine: proving, sealing, storage and the market.](assets/warm-and-archival-setups.png)
 
-**Warm storage:** one Docker stack runs Forest, YugabyteDB and Curio-PDP on one server. Only Curio faces the internet, on ports 80 and 443.
+**Warm storage:** one Docker stack runs Forest, YugabyteDB and Curio-PDP on one server. Curio serves the public PDP API on ports 80 and 443, and Forest also needs its peer-to-peer ports reachable.
 
 **Sealing cluster:** a Lotus node, a YugabyteDB cluster, and Curio on several machines, each with its own job:
 

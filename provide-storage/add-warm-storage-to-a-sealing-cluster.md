@@ -19,7 +19,7 @@ PDP data isn't sealed and isn't stored in your sectors. It adds no storage power
 * A running sealing cluster. See [Build a sealing cluster](build-a-sealing-cluster.md).
 * A domain with an A record that points to the Curio machine that will serve PDP. Open TCP ports 80 and 443 to it.
 * Hard disk set aside for PDP data.
-* FIL for a new PDP wallet: about 8 FIL on Mainnet, or 5 test FIL on Calibration Testnet.
+* FIL for a new PDP wallet: about 8 FIL on Mainnet, or about 8 test FIL on Calibration Testnet. Registering costs a one-time fee of 5 FIL (5 test FIL on Calibration), which is burned; the rest pays for proof messages.
 
 ## Step 1: Turn on Lotus's Ethereum RPC
 

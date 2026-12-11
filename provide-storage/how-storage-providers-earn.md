@@ -18,7 +18,7 @@ The price is set by the contract and is the same for every provider:
 * 0.12 USDFC per data set per month
 * A 0.5% network fee, taken when payments settle
 
-You don't lock up any FIL. You only keep a small FIL balance to pay for proof messages: about 8 FIL on Mainnet.
+You don't lock up any FIL. Registering in the Service Provider Registry costs a one-time fee of 5 FIL, which is burned. After that, you keep a small FIL balance to pay for proof messages. Plan for about 8 FIL on Mainnet in total.
 
 ## Archival storage (FCSS)
 

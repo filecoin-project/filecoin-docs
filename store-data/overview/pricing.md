@@ -20,6 +20,8 @@ An empty data set costs nothing per month.
 
 The monthly cost of one data set is: (TiB stored × $2.50) + $0.12.
 
+Each data set keeps the price it was created with for its whole life. If the rates change, the new rates apply only to data sets created afterwards.
+
 ## Copies and data sets
 
 * A **copy** is one full copy of your data, kept by one provider.
