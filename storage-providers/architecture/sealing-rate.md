@@ -7,6 +7,10 @@ description: >-
 
 # Sealing rate
 
+{% hint style="info" %}
+This page describes the older `lotus-miner`, `lotus-worker` and Boost stack. [Curio](https://docs.curiostorage.org/) replaces all three, and Boost doesn't work with current Curio releases. The concepts still apply. To set up a provider today, see [Build a sealing cluster](../../provide-storage/build-a-sealing-cluster.md) or [Switch from lotus-miner to Curio](../../provide-storage/switch-from-lotus-miner-to-curio.md).
+{% endhint %}
+
 ## Cost
 
 When setting up their business, storage providers must determine how fast they should seal and, thus, how much sealing hardware they should buy. In other words, the cost is an important factor in determining a storage provider’s sealing rate. For example, suppose you have an initial storage capacity of 100 TiB, which would account for 1 PiB [QAP](../../reference/glossary.md#quality-adjusted-storage-power) if all the sectors contain Filecoin Plus verified deals. If your sealing capacity is 2.5 TiB per day, you will seal your full 100 TiB in 40 days. Is it worth investing in double the sealing capacity to fill your storage in just 20 days? It might be if you are planning to grow way beyond 100 TiB. This is an example of the sort of cost considerations storage providers must factor in when tuning the sealing rate.

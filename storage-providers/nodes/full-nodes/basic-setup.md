@@ -8,33 +8,23 @@ description: >-
 
 To install Lotus on your computer, follow these steps:
 
-1. First, you need to download the appropriate binary file for your operating system. Go to the [official Lotus GitHub repository](https://github.com/filecoin-project/lotus) and select the latest release that is compatible with your system. You can choose from Windows, macOS, and Linux distributions.
-2. Once you have downloaded the binary file, extract the contents to a directory of your choice. For example, if you are using Linux, you can extract the contents to the `/usr/local/bin directory` by running the command:
+1. Download the latest release from the [Lotus releases page](https://github.com/filecoin-project/lotus/releases/latest). Release binaries are built for Mainnet, for Linux (`linux_amd64`) and macOS on Apple silicon (`darwin_arm64`). For the Calibration Testnet or other platforms, [build Lotus from source](https://lotus.filecoin.io/lotus/install/linux/).
+2. Extract the archive and install the `lotus` binary. For example, for v1.39.2 on Linux:
 
 ```sh
-sudo tar -C /usr/local/bin -xzf lotus-1.34.1-linux-amd64.tar.gz
+tar -xzf lotus_v1.39.2_linux_amd64_v1.tar.gz
+sudo install lotus_v1.39.2_linux_amd64_v1/lotus /usr/local/bin/lotus
+lotus --version
 ```
 
-3. After extracting the contents, navigate to the `lotus` directory in your terminal. For example, if you extracted the contents to `/usr/local/bin`, you can navigate to the lotus directory by running the command:
+3. Start the Lotus daemon:
 
 ```sh
-cd /usr/local/bin/lotus-1.34.1
+lotus daemon
 ```
 
-4. Run the `lotus` binary file to start the Lotus daemon. You can do this by running the command:
-
-```sh
-./lotus daemon
-```
-
-5. This will start the Lotus daemon, which will connect to the Filecoin network and start synchronizing with other nodes on the network.
-6. Optionally, you can also run the lotus-miner binary file if you want to participate in the Filecoin mining process. You can do this by running the command:
-
-```sh
-./lotus-miner run
-```
-
-7. This will start the Lotus miner, which will use your computer’s computing power to mine new blocks on the Filecoin network.
+4. Lotus connects to the Filecoin network and starts synchronizing with other nodes. To sync faster, import a recent snapshot first; see [Build a sealing cluster](../../../provide-storage/build-a-sealing-cluster.md#step-2-run-the-lotus-chain-node).
+5. To provide storage and mine blocks, run [Curio](https://docs.curiostorage.org/) next to your Lotus node. Curio replaces the older `lotus-miner` and `lotus-worker`. See [Build a sealing cluster](../../../provide-storage/build-a-sealing-cluster.md).
 
 
 

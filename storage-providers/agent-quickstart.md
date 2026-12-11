@@ -392,10 +392,10 @@ echo 'net.core.rmem_max=2097152'     | sudo tee -a /etc/sysctl.conf
 echo 'net.core.rmem_default=2097152' | sudo tee -a /etc/sysctl.conf
 ```
 
-If you'll build from source, which you must for Calibration, also install Go and Rust. Use the Go version that Curio's `go.mod` requires (1.26.8 at the time of writing):
+If you'll build from source, which you must for Calibration, also install Go and Rust. Use a Go version at least as new as both Lotus's and Curio's `go.mod` require (Lotus needs 1.26.10 and Curio 1.26.8 at the time of writing):
 
 ```sh
-wget -c https://go.dev/dl/go1.26.8.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
+wget -c https://go.dev/dl/go1.26.10.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
 echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc && source ~/.bashrc
 
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh   # choose the default install
@@ -457,8 +457,8 @@ echo "$(whoami) soft nofile 1048576" | sudo tee -a /etc/security/limits.conf
 echo "$(whoami) hard nofile 1048576" | sudo tee -a /etc/security/limits.conf
 ulimit -n 1048576
 
-wget https://software.yugabyte.com/releases/2.25.1.0/yugabyte-2.25.1.0-b381-linux-x86_64.tar.gz
-tar xvfz yugabyte-2.25.1.0-b381-linux-x86_64.tar.gz && cd yugabyte-2.25.1.0
+wget https://software.yugabyte.com/releases/2025.2.7.0/yugabyte-2025.2.7.0-b107-linux-x86_64.tar.gz
+tar xvfz yugabyte-2025.2.7.0-b107-linux-x86_64.tar.gz && cd yugabyte-2025.2.7.0
 ./bin/post_install.sh
 ./bin/yugabyted start --advertise_address 127.0.0.1 \
   --master_flags rpc_bind_addresses=127.0.0.1 \
@@ -915,12 +915,12 @@ This page copies facts from other documentation instead of linking to it, so it 
 
 | Fact on this page | Source | Last verified |
 | --- | --- | --- |
-| Go version pin `1.26.8` (B3) | Curio `installation.md` and `experimental-features/Enable-PDP.md` (both defer to Curio's `go.mod`) | 2026-09-23 |
+| Go version pin `1.26.10` (B3) | Lotus `go.mod` at v1.39.2 (`go 1.26.10`); Curio `go.mod` on `main` (`go 1.26.8`) | 2026-12-11 |
 | CUDA Toolkit 12.x+ required; Linux build uses CUDA by default (B3, B7) | Curio `installation.md` | 2026-09-23 |
 | Curio build flags, `make clean calibnet` / `make clean build`, Debian apt repository and `curio-cuda` / `curio-opencl` packages (B7) | Curio `installation.md` | 2026-09-23 |
 | System packages and UDP buffer `sysctl` values (B3) | Curio `installation.md`; `storage-providers/pdp/install-and-run-pdp.md` | 2026-09-23 |
 | Lotus build commands and Forest snapshot URLs (B4) | `storage-providers/pdp/install-and-run-pdp.md` | 2026-09-23 |
-| YugabyteDB `2.25.1.0` tarball, `ulimit` values, start flags, default connection values (B6) | Curio `setup.md`; `storage-providers/pdp/install-and-run-pdp.md` | 2026-09-23 |
+| YugabyteDB `2025.2.7.0` tarball, `ulimit` values, start flags, default connection values (B6) | Curio `setup.md` | 2026-12-11 |
 | YugabyteDB: 3+ nodes for production, no ZFS for database disks (B2, B6) | Curio `getting-started.md`, `setup.md`, `best-practices.md` | 2026-09-23 |
 | Wallet roles (owner, worker, sender), 2 BLS wallets, about 5 FIL each, `curio guided-setup` flow, `curio config new-cluster` recovery (B5, B8) | Curio `setup.md` | 2026-09-23 |
 | `/etc/curio.env` variables and `curio.service` unit (B9) | Curio `curio-service.md` | 2026-09-23 |
