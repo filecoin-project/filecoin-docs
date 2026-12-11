@@ -29,7 +29,7 @@ Warm storage is proven with Proof of Data Possession (PDP), which this page desc
 
 ## Proofs for archival storage
 
-Archival storage uses different proofs. Providers seal a unique copy of your data with Proof of Replication (PoRep), then prove every day that they still store it with Proof of Spacetime. They are paid according to how well they meet the service levels in your deal. If a provider stops delivering, a repair moves your dataset to a new provider. See [Archival storage](../cold-storage/cold-storage-for-archival-data.md).
+Archival storage uses different proofs. Providers seal a unique copy of your data with Proof of Replication (PoRep), then prove every day that they still store it with Proof of Spacetime. They are paid only while they meet the service levels in your deal. If a provider stops delivering, a repair moves your dataset to a new provider. See [Archival storage](../cold-storage/cold-storage-for-archival-data.md).
 
 ## What you can do
 

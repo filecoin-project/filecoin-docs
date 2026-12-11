@@ -757,7 +757,7 @@ Then register with FWSS in the GUI's **PDP** page. The fields and suggested valu
 
 This path is for operators who run a consensus-mining Curio cluster (Path B) and want sealed client datasets from the Filecoin Cold Storage Service (FCSS), the archival storage service of Filecoin Onchain Cloud.
 
-**How FCSS deals work.** A client prepares a dataset, publishes its pieces and a manifest, and proposes a deal on the PoRep Market with its terms: duration, price, retrievability, bandwidth, latency, and IPNI indexing. The market matches the deal to a provider offer that meets those terms. You download the pieces, seal them, and claim the deal's DataCap allocations. While the deal is active, an oracle records your service-level indicators on chain, and Filecoin Pay pays you in USDFC according to how well you meet the deal's terms. See [Filecoin Cold Storage Service](../build/filecoin-onchain-cloud/fcss.md) for the client side.
+**How FCSS deals work.** A client prepares a dataset, publishes its pieces and a manifest, and proposes a deal on the PoRep Market with its terms: duration, retrievability, bandwidth, latency, and IPNI indexing. Each dataset is stored as two copies, with two different providers. The market matches each copy to a provider offer that meets those terms, and the client submits every piece to that provider's Curio as a DDO deal. You download the pieces and seal each one with the placement notification the market checks. While the deal is active, an oracle records your service-level indicators on chain, and Filecoin Pay pays you in USDFC only while you meet the deal's terms. A 0.5% network fee comes off when payments settle. See [Filecoin Cold Storage Service](../build/filecoin-onchain-cloud/fcss.md) for the client side.
 
 {% hint style="warning" %}
 **FCSS runs on mainnet only.** Prove your cluster on Calibration with Path B first, then join FCSS with your mainnet miner.
@@ -766,6 +766,7 @@ This path is for operators who run a consensus-mining Curio cluster (Path B) and
 **Before you start Path D:**
 
 * Complete Path B steps **B1–B12**, including Curio's storage market in B12, with a domain that serves `https://<domain>` from outside your network.
+* Set up Curio's **Market 2.0** for DDO deals. In the Curio GUI's [Market 2.0](https://docs.curiostorage.org/market-2.0) settings, enable the `ddo_v1` and `retrieval_v1` products and the `offline` data source. Also enable the `http` data source if you want Curio to download pieces itself when a client gives a source URL. Clients' tooling checks these before it sends you any piece, and stops if they're off.
 * Have **disk for unsealed copies** of client data. Deals set retrievability, bandwidth, and latency terms, and you serve pieces from those copies.
 * Have **bandwidth** to download client datasets, which are often many TiB, and to serve retrievals.
 * Install **Python 3.10 or newer** and **`aria2`** (`sudo apt install aria2`) on the host that will download deal data.
@@ -824,10 +825,12 @@ List the deals matched to your miners, then download and seal one:
 
 ```bash
 python3 ./porep_tooling_cli.py sp get-deals ACCEPTED
-python3 ./porep_tooling_cli.py sp onboard-data <deal-id> --output-dir /mnt/fcss-downloads --port 443 --claim-allocations curio
+python3 ./porep_tooling_cli.py sp onboard-data <deal-id> --output-dir /mnt/fcss-downloads --port 443
 ```
 
-`onboard-data` reads the deal's manifest, downloads every piece with `aria2`, and with `--claim-allocations curio` hands each piece to Curio as a DDO deal (`curio market ddo`) to seal it and claim the deal's DataCap allocation. To claim later instead, run `sp claim-allocations curio <deal-id>`. `sp get-allocations <deal-id>` and `sp get-claims` show progress.
+Your Curio already knows every piece: the client submitted each one to it as a DDO deal. `onboard-data` reads the deal's manifest and downloads every piece with `aria2`, named by piece CID v2, the name Curio requests a DDO deal's offline data by. Curio seals each piece with the placement notification the market needs to activate the deal. If the client submitted the deal with a source URL, Curio downloads the pieces itself and you don't run `onboard-data`. `sp get-piece-notifications <deal-id> --not-accepted` shows the pieces still waiting.
+
+There's no `--claim-allocations` option any more: DataCap allocations ended at the Solstice upgrade (FIP-0118). `onboard-data` passes options it doesn't know to `aria2c`, so old instructions that add it fail with a downloader error.
 
 ### D6. Serve retrievals
 
@@ -897,7 +900,7 @@ If you're automating any path, these are the minimum steps and the checks that m
 3. `lotus wallet new delegated`, fund it, and add it as a control address of each miner.
 4. Clone `fidlabs/filecoin-porep-market-tooling`, `pip install -r requirements.txt`, `cp .env.mainnet .env`. Set `SP_ORGANIZATION`, `SP_LOTUS_WALLET`, `SP_LOTUS_TOKEN`.
 5. `sp register-sp <f0-id> --available-capacity … --payee-address …`, then `sp register-offer …`. Check: `sp get-offers` lists the offer.
-6. `sp get-deals AVAILABLE` → `sp onboard-data <deal-id> --output-dir <dir> --claim-allocations curio`. Check: `sp get-claims` lists the deal's claims.
+6. `sp get-deals ACCEPTED` → `sp onboard-data <deal-id> --output-dir <dir> --port 443`. Check: `sp get-piece-notifications <deal-id> --not-accepted` lists no pieces, and `sp get-deals ACTIVE` lists the deal.
 
 ***
 
@@ -973,11 +976,11 @@ This page copies facts from other documentation instead of linking to it, so it 
 | Delegated wallet creation, hex key export pipeline, GUI **Import Key** flow, 8 FIL / 5 tFIL funding (C5) | Curio `experimental-features/Enable-PDP.md`; `storage-providers/pdp/install-and-run-pdp.md` | 2026-09-26 |
 | Slack channels `#fil-curio-help`, `#fil-sp-help`, `#fil-lotus-help` (Before you start, Getting help) | Filecoin Slack (`#fil-pdp` renamed `#fil-sp-help` on 2026-09-30) | 2026-09-30 |
 | FCSS provider registration, KYC, and directory at `peertopool.fidl.tech`; first SP must be registered there before `sp register-sp` (D1, D4) | `fidlabs/filecoin-porep-market-tooling` `cli/commands/sp/register_sp.py`; `peertopool.fidl.tech` | 2026-10-14 |
-| Controller wallet as a miner control address, `SP_ORGANIZATION`, `SP_LOTUS_WALLET`, `SP_LOTUS_TOKEN`, `aria2`, `sp get-deals`, `sp onboard-data`, `sp get-allocations`, `sp claim-allocations {curio\|boost}`, Python 3.10+ (D2–D5) | `fidlabs/filecoin-porep-market-tooling` `README.md` and `.env.mainnet` | 2026-10-14 |
+| Controller wallet as a miner control address, `SP_ORGANIZATION`, `SP_LOTUS_WALLET`, `SP_LOTUS_TOKEN`, `aria2`, `sp get-deals`, `sp onboard-data`, `sp get-piece-notifications`, Python 3.10+ (D2–D5) | `fidlabs/filecoin-porep-market-tooling` `README.md`, `.env.mainnet` and `cli/commands/sp/` at `b2d81e1` | 2026-12-11 |
 | `sp register-sp` and `sp register-offer` options; 6-month minimum duration; price per TiB per month (D4) | `fidlabs/filecoin-porep-market-tooling` `cli/commands/sp/register_sp.py`, `register_offer.py` | 2026-10-14 |
 | 32 GiB sectors only (D4) | `fidlabs/filecoin-porep-market-tooling` `README.md` | 2026-10-14 |
-| `--claim-allocations curio` runs `curio market ddo --actor <id> <adapter> <allocation>` (D5) | `fidlabs/filecoin-porep-market-tooling` `cli/commands/sp/claim_allocations.py` | 2026-10-14 |
-| Deal matching to offers, DataCap evidence, per-deal Filecoin Pay validator, SLI oracle and scorer (Path D intro) | `fidlabs/porep-market` `README.md` | 2026-10-14 |
+| No `--claim-allocations`: pieces arrive as DDO deals from the client's `submit-ddo`, and the market's evidence adapter on Mainnet is `SECTOR_PLACEMENT` (D5) | `fidlabs/filecoin-porep-market-tooling` at `b2d81e1`; on-chain read of `PoRepMarket.getGlobalEvidenceAdapter()` | 2026-12-11 |
+| Deal matching to offers, two copies with two organizations, sector placement evidence, per-deal Filecoin Pay validator, SLI oracle and scorer (Path D intro) | `fidlabs/porep-market` `README.md`; `fidlabs/agent-skills` `fcss-client` 0.4.0 | 2026-12-11 |
 | `sp-proxy` paid retrievals, settle-before-serve through Filecoin Pay, private deals limited to the client (D6) | `fidlabs/large-paid-retrievals` `README.md` | 2026-10-14 |
 | FCSS runs on mainnet only (Path D) | Confirmed by FIDL; `fidlabs/agent-skills` `fcss-client/SKILL.md` | 2026-10-14 |
 
