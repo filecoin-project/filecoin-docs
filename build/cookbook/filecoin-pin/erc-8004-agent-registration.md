@@ -76,7 +76,7 @@ You'll need testnet tokens on **two networks**:
 #### Filecoin Calibration Testnet
 
 * **tFIL** (testnet Filecoin) - For gas fees
-  * Request tFIL from [Filecoin Calibration Faucet](https://faucet.calibnet.chainsafe-fil.io/funds.html)
+  * Request tFIL from [Filecoin Calibration Faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet)
   * Amount requested: 100 tFIL
 * **USDFC** (Filecoin stablecoin) - For storage payments
   * Request test USDFC from [Filecoin Calibnet USDFC Faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc)

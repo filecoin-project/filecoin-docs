@@ -51,7 +51,7 @@ Let’s take an ERC20 contract as an example to write and deploy it on the Calib
 * Remix.
 * MetaMask.
 * [MetaMask connected to the Calibration testnet](../../networks-and-tools/networks/calibration/).
-* Test tokens (tFIL) [from the faucet](https://faucet.calibnet.chainsafe-fil.io/funds.html).
+* Test tokens (tFIL) [from the faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet).
 
 **Procedure**
 
