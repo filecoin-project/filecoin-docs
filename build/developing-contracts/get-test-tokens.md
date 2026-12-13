@@ -16,7 +16,7 @@ On Calibration, tFIL pays for gas and test USDFC pays for storage in application
 ### Get tFIL
 
 1. In your browser, open MetaMask and copy your address to your clipboard.
-2. Go to [faucet.calibnet.chainsafe-fil.io](https://faucet.calibnet.chainsafe-fil.io/funds.html) and click **Send Funds**.
+2. Go to [forest-explorer.chainsafe.dev/faucet/calibnet](https://forest-explorer.chainsafe.dev/faucet/calibnet) and click **Send Funds**.
 3.  Paste your address into the address field and click **Send funds**:
 
     ![The Calibration faucet website.](../../.gitbook/assets/smart-contracts-developing-contracts-get-test-tokens-send-funds.png)
