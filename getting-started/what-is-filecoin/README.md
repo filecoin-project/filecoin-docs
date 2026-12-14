@@ -1,12 +1,12 @@
 ---
 description: >-
-  Filecoin is a decentralized storage network. Independent storage providers
+  Filecoin is an open storage network. Independent storage providers
   store data for clients and prove onchain that they still hold it.
 ---
 
 # What is Filecoin
 
-**Filecoin is a decentralized storage network where independent storage providers store data for clients and regularly prove onchain that they still hold it.** Providers are paid for the storage they can prove, so you can check that your data is kept instead of taking a provider's word for it.
+**Filecoin is an open storage network where independent storage providers store data for clients and regularly prove that they still hold it.** Providers are paid for the storage they can prove, so you can check that your data is kept instead of taking a provider's word for it.
 
 ## Why use Filecoin
 
@@ -19,8 +19,8 @@ description: >-
 
 | If you want to | Start here |
 | --- | --- |
-| Store app data, AI datasets, or agent memory that you read often | [Quickstart](../quickstart.md) for Filecoin Cloud warm storage |
-| Preserve a large archive or dataset for years | [Filecoin Cold Storage Service](../../store-data/cold-storage/cold-storage-for-archival-data.md) |
+| Store app data, AI datasets, or agent memory that you read often | [Quickstart](../quickstart.md) for Filecoin warm storage |
+| Preserve a large archive or dataset for years | [Filecoin archival storage](../../store-data/cold-storage/cold-storage-for-archival-data.md) |
 | Give an AI agent storage that outlasts the session | [Filecoin for Agents](../../core-concepts/filecoin-for-agents.md) |
 | Keep your IPFS content and CIDs, stored on Filecoin | [Filecoin Pin](../../store-data/tools/filecoin-pin.md) |
 | Earn by providing storage | [Provide Storage](../../provide-storage/overview.md) |

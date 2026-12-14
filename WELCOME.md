@@ -1,6 +1,6 @@
 ---
 description: >-
-  Filecoin is a decentralized storage network where independent storage
+  Filecoin is an open storage network where independent storage
   providers store data and prove that they still hold it.
 cover: .gitbook/assets/FilecoinDocs.png
 coverY: 0
@@ -32,7 +32,7 @@ layout:
 
 # Welcome to Filecoin Docs
 
-**Filecoin is a decentralized storage network where independent storage providers store data and prove that they still hold it.** These docs cover storing data, connecting AI agents, providing storage, and building on the Filecoin protocol.
+**Filecoin is an open storage network where independent storage providers store data and prove that they still hold it.** These docs cover storing data, connecting AI agents, providing storage, and building on the Filecoin protocol.
 
 New to Filecoin? Read [What is Filecoin](getting-started/what-is-filecoin/README.md), or go straight to the [Quickstart](getting-started/quickstart.md).
 
