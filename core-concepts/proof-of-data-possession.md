@@ -7,13 +7,13 @@ description: >-
 
 # Proof of Data Possession
 
-**Proof of Data Possession (PDP) is how the Filecoin chain checks, on a fixed schedule, that a storage provider still holds your data, without anyone downloading it.**
+**With Proof of Data Possession (PDP), you don't have to take a provider's word that your data is kept.** On a fixed schedule, once a day on Mainnet, the Filecoin chain checks that each provider still holds your data, without anyone downloading it, and a provider isn't paid for any period it fails. Anyone can see the results in [PDP Explorer](https://pdp.filecoin.cloud).
 
 This is a concept page. To check the proofs for your own data, see [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md). If you run a provider, see [Monitor proofs and faults](../provide-storage/monitor-proofs-and-faults.md).
 
 ## What PDP guarantees
 
-* **The data is intact.** A proof can only be built from the exact bytes you stored.
+* **The data is intact.** Each proof needs the exact bytes of the challenged parts, and the parts are picked at random every period, so a provider that loses or changes data can't keep proving.
 * **The data is still there.** The provider has to answer a new, unpredictable challenge every proving period.
 * **Payment follows proof.** A provider is paid for a period only if it proved that period.
 
@@ -35,7 +35,7 @@ Each data set is checked once per proving period:
 | Mainnet | 2,880 epochs (1 day) | The last 20 epochs (10 minutes) of each period |
 | Calibration | 240 epochs (2 hours) | The last 20 epochs (10 minutes) of each period |
 
-An [epoch](../reference/glossary.md#epoch) is 30 seconds. If the provider doesn't submit a valid proof in time, the period is a fault. The fault is recorded onchain, and the provider is paid nothing for that period. What a fault means for your data is covered in [Reliability and proofs](../store-data/overview/reliability-and-proofs.md).
+An [epoch](../reference/glossary.md#epoch) is 30 seconds. If the provider doesn't submit a valid proof in time, the period is a fault. The fault is recorded onchain, and the provider is paid nothing for that period. A fault doesn't end the service by itself. What a fault means for your data is covered in [Reliability and proofs](../store-data/overview/reliability-and-proofs.md).
 
 ## PDP and PoRep
 

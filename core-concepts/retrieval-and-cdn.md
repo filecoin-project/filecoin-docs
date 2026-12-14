@@ -1,13 +1,13 @@
 ---
 description: >-
-  How data stored in Filecoin Cloud is retrieved: over HTTP from any provider
+  How data stored in Filecoin warm storage is retrieved: over HTTP from any provider
   that holds a copy, by its PieceCID or Root CID, with no egress charge, or
   through the Filecoin Beam CDN.
 ---
 
 # Retrieval and CDN
 
-**Anything you store in Filecoin Cloud can be downloaded over HTTP from any storage provider that holds a copy, with no egress charge.** You ask for it by its PieceCID, or by its Root CID if you stored it with Filecoin Pin.
+**Anything you store in Filecoin warm storage can be downloaded over HTTP from any storage provider that holds a copy, with no egress charge.** You ask for it by its PieceCID, or by its [Root CID](filecoin-and-ipfs.md#two-kinds-of-cid) if you stored it with the [`filecoin` CLI](../store-data/tools/filecoin-cli.md) (without `--raw`) or [Filecoin Pin](../store-data/tools/filecoin-pin.md).
 
 This is a concept page. To download your data, see [Retrieve data](../store-data/warm-storage/retrieve-data.md).
 
@@ -16,8 +16,10 @@ This is a concept page. To download your data, see [Retrieve data](../store-data
 | Path | Served from | Address | Speed | Use it for |
 | --- | --- | --- | --- | --- |
 | Direct from a provider | The provider's HTTP endpoint | PieceCID | Seconds | Most workloads. This is the default |
-| IPFS gateways | The provider's IPFS gateway, directly or through any IPFS gateway | Root CID | Varies with the gateway. Public gateways are rate-limited and best-effort | IPFS apps and tools, and content stored with Filecoin Pin. See [Filecoin and IPFS](filecoin-and-ipfs.md) |
+| IPFS gateways | The provider's IPFS gateway, directly or through any IPFS gateway | Root CID | Varies with the gateway. Public gateways are rate-limited and best-effort | IPFS apps and tools, and content that has a Root CID. See [Filecoin and IPFS](filecoin-and-ipfs.md) |
 | Filecoin Beam | A cache in front of the providers | PieceCID | Milliseconds once cached | Data read often or by many users |
+
+Links from `filecoin put` go through `api.filecoin.io/get/{cid}`, which sends you to a provider that has the content.
 
 ## Why any copy works
 
@@ -42,7 +44,7 @@ The download works as long as any one provider holding the piece is reachable.
 Filecoin Beam isn't fully supported yet. Check the [Filecoin Beam docs](https://docs.filbeam.com/) before you rely on it.
 {% endhint %}
 
-Filecoin Beam is a content delivery network (CDN) for Filecoin Cloud. It caches your pieces close to where they are requested:
+Filecoin Beam is a content delivery network (CDN) for Filecoin warm storage. It caches your pieces close to where they are requested:
 
 * **Cache hit:** the piece is already cached and is served right away.
 * **Cache miss:** Filecoin Beam fetches the piece from a provider, serves it, and caches it for the next request.
