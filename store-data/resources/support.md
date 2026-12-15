@@ -44,7 +44,7 @@ Ask questions and get help from other builders and the team in the Filecoin Slac
 
 | Channel | For |
 | --- | --- |
-| `#fil-foc` | Filecoin Cloud, the Filecoin SDK, the Filecoin CLI and Filecoin Pin |
+| `#fil-foc` | Filecoin warm storage, the Filecoin SDK, the Filecoin CLI and Filecoin Pin |
 | `#fil-sp-help` | Running a warm or archival storage provider (PDP, FWSS and FCSS) |
 | `#fil-curio-help` | Curio |
 | `#fil-lotus-help` | Lotus |
