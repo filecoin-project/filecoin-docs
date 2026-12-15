@@ -46,7 +46,7 @@
 * [llms.txt and markdown docs](agents/llms-txt.md)
 ## Store Data
 
-* [Filecoin Cloud](store-data/README.md)
+* [Filecoin warm and archival storage](store-data/README.md)
 * [How it works](store-data/overview/how-it-works.md)
 * [Pricing](store-data/overview/pricing.md)
 * [Security, privacy and data location](store-data/overview/security-privacy-and-data-location.md)
@@ -85,7 +85,7 @@
 * [Getting started](build/getting-started.md)
 * [Filecoin Onchain Cloud](build/filecoin-onchain-cloud/README.md)
   * [Synapse SDK quickstart](build/filecoin-onchain-cloud/synapse-quickstart.md)
-  * [Filecoin Cold Storage Service](build/filecoin-onchain-cloud/fcss.md)
+  * [Filecoin archival storage](build/filecoin-onchain-cloud/fcss.md)
 * [Development Frameworks](build/development-frameworks/README.md)
   * [Remix](build/development-frameworks/remix.md)
   * [Hardhat](build/development-frameworks/hardhat.md)

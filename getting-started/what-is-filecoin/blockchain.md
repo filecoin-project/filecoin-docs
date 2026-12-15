@@ -17,7 +17,7 @@ Actors are ‘objects’ within the Filecoin network, each with a state and a se
 
 ### Built-in actors
 
-Several built-in system actors power the Filecoin network as a decentralized storage network:
+Several built-in system actors power the Filecoin network as an open storage network:
 
 - **Init actor**: Initializes new actors and records the network name.
 - **Cron actor**: Scheduler that runs critical functions at every epoch.

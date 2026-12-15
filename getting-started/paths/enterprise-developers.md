@@ -14,7 +14,7 @@ description: >-
 | --- | --- |
 | Keep records that can be audited | [Keep immutable, auditable records](../../guides/keep-immutable-auditable-records.md) |
 | Preserve large datasets you rarely read | [Archive large datasets](../../guides/archive-large-datasets.md) |
-| Keep using S3 tools | [Fil One docs](https://docs.fil.one/) |
+| Keep using S3 tools | [Fil One docs](https://docs.filone.com) |
 
 ## Common questions
 
@@ -34,12 +34,12 @@ Your data is addressed by its content and stored with independent providers, and
 Filecoin doesn't encrypt your data for you, so encrypt sensitive data before you upload it. Archival storage deals can also be private, so only you and the wallets you authorize can retrieve the data. See [Security, privacy and data location](../../store-data/overview/security-privacy-and-data-location.md).
 
 **Does it work with the tools we use?**
-Fil One works with any S3 SDK or tool. Filecoin Cloud has a TypeScript SDK and command-line tools.
+Fil One works with any S3 SDK or tool. Filecoin warm storage has a TypeScript SDK and command-line tools.
 
 ## Start here
 
 * [Choose a storage option](../choose-a-storage-option.md): compare warm storage, archival storage, and Fil One.
-* [Filecoin Cold Storage Service](../../store-data/cold-storage/cold-storage-for-archival-data.md): preserve datasets of 1 TiB or more.
+* [Filecoin archival storage](../../store-data/cold-storage/cold-storage-for-archival-data.md): preserve datasets of 1 TiB or more.
 
 ## Talk to sales
 
