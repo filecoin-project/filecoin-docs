@@ -1,12 +1,12 @@
 ---
 description: >-
-  Seal and store clients' large datasets through the Filecoin Cold Storage
-  Service (FCSS), and get paid in USDFC.
+  Seal and store clients' large datasets as Filecoin archival storage, and get
+  paid in USDFC.
 ---
 
-# Provide archival storage (FCSS)
+# Provide archival storage
 
-**Archival storage is sealed storage of client datasets, usually 1 TiB and up.** It runs through the **Filecoin Cold Storage Service (FCSS)**, part of Filecoin Cloud. You don't need to find clients: the PoRep Market matches them to you. The data is sealed into your sectors, so it also counts toward your storage power and block rewards.
+**Archival storage is sealed storage of client datasets, usually 1 TiB and up.** It is the [Filecoin archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md) that clients buy. You don't need to find clients: the PoRep Market matches them to you. The data is sealed into your sectors, so it also counts toward your storage power and block rewards.
 
 ## How it works
 
@@ -22,7 +22,7 @@ description: >-
 | Curio storage market | Takes the deal data, seals it and serves downloads |
 | [PoRep Market](https://github.com/fidlabs/porep-market) | Matches client deals to provider offers |
 | [PoRep Market CLI](https://github.com/fidlabs/filecoin-porep-market-tooling) | Registers your miner, publishes offers, downloads deal data and withdraws payments |
-| [FCSS provider directory](https://peertopool.fidl.tech/directory) | Lists approved providers |
+| [Archival storage provider directory](https://peertopool.fidl.tech/directory) | Lists approved providers |
 | [`sp-proxy`](https://github.com/fidlabs/large-paid-retrievals#for-storage-providers) | Optional. Charges clients for downloads |
 
 ## Before you start
@@ -32,7 +32,7 @@ description: >-
 * Bandwidth to download large datasets, often many TiB, and to serve downloads.
 * Python 3.10 or newer and `aria2` (`sudo apt install aria2`) on the machine that downloads deal data.
 
-FCSS runs on **Mainnet only**. Test your cluster on Calibration Testnet first, then join FCSS with your Mainnet miner.
+Archival storage runs on **Mainnet only**. Test your cluster on Calibration Testnet first, then join with your Mainnet miner.
 
 ## Step 1: Register and pass KYC
 
@@ -68,7 +68,7 @@ In `.env`, set `SP_PRIVATE_KEY` to that key (with the `0x` prefix, not the walle
 
 ## Step 4: Register your miner and publish an offer
 
-Register each miner with the space you'll give FCSS and the address that receives payments:
+Register each miner with the space you'll give archival storage and the address that receives payments:
 
 ```sh
 python3 ./porep_tooling_cli.py sp register-sp <f0-miner-id> --available-capacity <capacity> --payee-address <payee-address>
@@ -91,7 +91,7 @@ python3 ./porep_tooling_cli.py sp onboard-data <deal-id> --output-dir /mnt/fcss-
 
 ## Step 6: Serve downloads
 
-Keep a ready-to-download copy of every FCSS piece. Curio serves it at `https://<your-domain>/piece/<pieceCid>`. FCSS measures your download reliability, speed and delay against each deal's terms, and your pay depends on them.
+Keep a ready-to-download copy of every archival storage piece. Curio serves it at `https://<your-domain>/piece/<pieceCid>`. FCSS measures your download reliability, speed and delay against each deal's terms, and your pay depends on them.
 
 To charge for downloads, put `sp-proxy` in front of Curio. It quotes a price per piece and takes payment through Filecoin Pay before it serves the data. Private deals are served only to the client and the wallets it allows.
 

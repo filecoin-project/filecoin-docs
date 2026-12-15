@@ -217,7 +217,7 @@ Curio has a built-in storage market. You don't need Boost.
 4. Restart Curio. If it can't use port 443, run `sudo setcap 'cap_net_bind_service=+ep' /usr/local/bin/curio` and restart.
 5. From outside your network, run `curl https://market.example.com`. You should get a "Hello".
 
-Next, register with FCSS to have client datasets matched to you. See [Provide archival storage](provide-archival-storage.md).
+Next, register for archival storage to have client datasets matched to you. See [Provide archival storage](provide-archival-storage.md).
 
 ## Day-two checklist
 

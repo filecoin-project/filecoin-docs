@@ -10,11 +10,13 @@ description: >-
 
 ## Two ways to provide storage
 
+Clients buy Filecoin warm storage and archival storage. As a provider, you serve those clients through two onchain services: the Filecoin Warm Storage Service (FWSS) for warm storage, and Filecoin archival storage.
+
 |  | Warm storage | Archival storage |
 | --- | --- | --- |
 | **What you store** | Client files, ready to download | Large client datasets, sealed |
 | **How you prove it** | PDP: you answer random checks that show you still hold the data | PoRep: you seal the data into a unique copy, then prove it every day |
-| **Service that sends you clients** | Filecoin Warm Storage Service (FWSS) | Filecoin Cold Storage Service (FCSS) |
+| **Storage service that pays you** | Filecoin Warm Storage Service (FWSS) | Filecoin archival storage |
 | **You earn** | USDFC from clients | USDFC from clients, plus FIL block rewards for your sealed storage |
 | **Hardware** | One server, no GPU | A sealing cluster with GPUs |
 | **FIL you lock up** | None. A small balance pays for proofs | FIL for each sector |
@@ -47,7 +49,7 @@ For archival storage, your size depends on your sealing cluster and the datasets
 
 ## Get help
 
-Ask in the Filecoin Slack: `#fil-curio-help` for Curio, `#fil-sp-help` for PDP, FWSS and FCSS, and `#fil-lotus-help` for Lotus. Not on the Filecoin Slack yet? [Join here](https://filecoin.io/slack).
+Ask in the Filecoin Slack: `#fil-curio-help` for Curio, `#fil-sp-help` for PDP, FWSS and archival storage, and `#fil-lotus-help` for Lotus. Not on the Filecoin Slack yet? [Join here](https://filecoin.io/slack).
 
 Planning a large deployment? [Talk to sales](https://filecoin.io).
 
