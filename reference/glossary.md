@@ -1,12 +1,12 @@
 ---
 description: >-
-  Definitions of Filecoin terms, from Filecoin Cloud storage and payments to
+  Definitions of Filecoin terms, from Filecoin warm and archival storage and payments to
   sectors, proofs and the blockchain.
 ---
 
 # Glossary
 
-**Definitions of Filecoin terms**, from Filecoin Cloud storage and payments to sectors, proofs and network roles.
+**Definitions of Filecoin terms**, from Filecoin warm and archival storage and payments to sectors, proofs and network roles.
 
 ## Address
 
@@ -14,7 +14,7 @@ In the Filecoin network, an _address_ is a unique cryptographic value that serve
 
 ## Archival storage
 
-Sealed storage for large datasets, proven with [PoRep](#proof-of-replication-porep), offered through [FCSS](#filecoin-cold-storage-service-fcss).
+Sealed storage for large datasets, proven with [PoRep](#proof-of-replication-porep). Also called Filecoin archival storage. See [Filecoin archival storage](#filecoin-archival-storage-fcss).
 
 ## Block
 
@@ -42,7 +42,7 @@ Another name for [PieceCID](#piececid): the ID of a piece, made from its content
 
 ## Content IDentifier (CID)
 
-A self-describing format for referencing data in distributed information systems by it’s _contents_, rather than its _location_ using cryptographic hashing and self-describing formats. It is a core component of IPFS and IPLD, which are in turn components of Filecoin.
+A content identifier, an ID made from the data itself. The same data always has the same CID, so you can check it hasn't changed, fetch it from any provider that holds it, and move it between providers without changing your links. It is a core component of IPFS and IPLD, which are in turn components of Filecoin.
 
 ## Collateral
 
@@ -70,7 +70,7 @@ Time in the Filecoin blockchain is discretized into _epochs_ that are currently 
 
 ## FIL
 
-_FIL_ is the name of the Filecoin unit of currency; it is alternatively denoted by the Unicode symbol for an integral with a double stroke (⨎).
+Filecoin's native token, also written ⨎. You need a little FIL to pay transaction fees (gas). Storage providers also use it for collateral. Storage itself is paid in [USDFC](#usdfc).
 
 ## Faucet
 
@@ -84,13 +84,9 @@ When a [storage provider](#storage-provider) fails to complete [Window Proof-of-
 
 The term _Filecoin_ is used generically to refer to the Filecoin project, protocol, and network.
 
-## Filecoin Cloud
+## Filecoin archival storage (FCSS)
 
-Filecoin's storage service: warm storage ([FWSS](#filecoin-warm-storage-service-fwss)), archival storage ([FCSS](#filecoin-cold-storage-service-fcss)) and payments ([Filecoin Pay](#filecoin-pay)), all onchain.
-
-## Filecoin Cold Storage Service (FCSS)
-
-The archival storage service of [Filecoin Cloud](../store-data/README.md). Storage providers seal client datasets with [Proof-of-Replication](#proof-of-replication-porep) under deals matched by the [PoRep Market](#porep-market), with service-level terms the client sets. See [Cold storage for archival data](../store-data/cold-storage/cold-storage-for-archival-data.md).
+The archival storage that clients buy for large datasets. Storage providers seal client datasets with [Proof-of-Replication](#proof-of-replication-porep) under deals matched by the [PoRep Market](#porep-market), with service-level terms the client sets. FCSS is the name of the service in client tools. See [Cold storage for archival data](../store-data/cold-storage/cold-storage-for-archival-data.md).
 
 ## Filecoin Pay
 
@@ -98,11 +94,11 @@ The contract that holds payers' funds and pays providers through [payment rails]
 
 ## Filecoin Pin
 
-A tool that stores IPFS content on Filecoin Cloud.
+A tool that stores IPFS content on Filecoin warm storage.
 
 ## Filecoin Warm Storage Service (FWSS)
 
-The warm storage service of [Filecoin Cloud](../store-data/README.md). Storage providers keep client data unsealed for fast retrieval, and prove they hold it with [Proof of Data Possession (PDP)](#proof-of-data-possession-pdp).
+The service behind [Filecoin warm storage](../store-data/README.md). Storage providers keep client data unsealed for fast retrieval, and prove they hold it with [Proof of Data Possession (PDP)](#proof-of-data-possession-pdp).
 
 ## Finality
 
@@ -158,11 +154,11 @@ Storage capacity that a provider has promised to reserve for the Filecoin networ
 
 ## PoRep Market
 
-Onchain contracts that match [FCSS](#filecoin-cold-storage-service-fcss) deals to storage provider offers, track provider capacity, and pay providers through Filecoin Pay according to how well they meet each deal's service levels. See the [PoRep Market contracts](https://github.com/fidlabs/porep-market).
+Onchain contracts that match [FCSS](#filecoin-archival-storage-fcss) deals to storage provider offers, track provider capacity, and pay providers through Filecoin Pay only while they meet each deal's service levels. See the [PoRep Market contracts](https://github.com/fidlabs/porep-market).
 
 ## Proof of Data Possession (PDP)
 
-A check where a provider answers random challenges to show it still holds the data.
+A check where a provider answers random challenges to show it still holds your data. The results are recorded onchain, so anyone can verify the data is still stored without downloading it, and providers are paid only while they keep proving.
 
 ## Proof-of-Storage
 
@@ -214,11 +210,11 @@ A [storage provider’s](#storage-provider) _storage power_ is a value roughly p
 
 ## USDFC
 
-A US dollar stablecoin on Filecoin, used to pay for storage.
+A US dollar stablecoin on Filecoin. Warm and archival storage are priced and paid in USDFC, through Filecoin Pay. See [Pricing](../store-data/overview/pricing.md).
 
 ## Warm storage
 
-Storage you can download from right away, proven with [PDP](#proof-of-data-possession-pdp).
+Storage for data you read often, such as datasets, AI training data and video libraries. Providers keep it ready to download and prove they hold it with [PDP](#proof-of-data-possession-pdp).
 
 ## Zero-knowledge succinct non-interactive argument of knowledge (zk-SNARK)
 

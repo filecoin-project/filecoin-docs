@@ -5,7 +5,7 @@ description: >-
 
 # Filecoin Warm Storage Service contract
 
-**FWSS runs warm storage on Filecoin Cloud.** It keeps the list of approved providers, sets prices, and connects storage proofs to payments:
+**FWSS runs Filecoin warm storage.** It keeps the list of approved providers, sets prices, and connects storage proofs to payments:
 
 * In **Filecoin Pay**, it is the operator that creates and manages payment rails for each data set.
 * In the **PDP Verifier**, it is the listener. The PDP Verifier calls FWSS when data sets and pieces change and when proofs pass.

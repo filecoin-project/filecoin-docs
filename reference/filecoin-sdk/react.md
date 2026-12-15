@@ -1,6 +1,6 @@
 ---
 description: >-
-  React hooks for Filecoin Cloud payments and storage, built on Wagmi and TanStack Query.
+  React hooks for Filecoin warm storage payments and storage, built on Wagmi and TanStack Query.
 ---
 
 # Filecoin SDK React
