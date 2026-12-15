@@ -29,7 +29,7 @@ In order for storage providers to accept deals and set their deal terms, they ne
 
 The storage provider can (and should) keep unsealed data copies available for retrieval requests from the client. It is the same software component, Curio's storage market, that serves HTTP retrievals to the client.
 
-Many tools and platforms act as a deal making engine in front of the market software. Today, the [Filecoin Cold Storage Service](../../provide-storage/provide-archival-storage.md) matches client datasets to providers through the PoRep Market.
+Many tools and platforms act as a deal making engine in front of the market software. Today, the [Filecoin archival storage](../../provide-storage/provide-archival-storage.md) matches client datasets to providers through the PoRep Market.
 
 
 
