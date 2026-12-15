@@ -1,17 +1,17 @@
 ---
 description: >-
-  How Filecoin Cloud storage is paid for: a USDFC deposit in Filecoin Pay, one
+  How Filecoin warm storage is paid for: a USDFC deposit in Filecoin Pay, one
   payment rail per data set, a 30-day lockup that guarantees providers are
   paid, and runway, how long the rest of your deposit lasts.
 ---
 
 # Payments and runway
 
-**You pay for storage from a USDFC deposit in Filecoin Pay. Part of it is locked as a 30-day guarantee to storage providers, and your runway is how long the rest lasts.** Each provider is paid over time, only for the periods it proves it holds your data.
+**You pay for storage from one deposit, and providers are paid over time only for the periods they prove they hold your data.** The deposit is in [USDFC](https://docs.secured.finance/usdfc-stablecoin), a stablecoin pegged to the US dollar, so storage prices don't move with the FIL price. Part of it is held as a 30-day guarantee to providers, and your runway is how long the rest lasts.
 
 This is a concept page. To deposit funds, see [Fund storage](../store-data/warm-storage/fund-storage.md). For prices, see [Pricing](../store-data/overview/pricing.md).
 
-[USDFC](https://docs.secured.finance/usdfc-stablecoin) is a stablecoin pegged to the US dollar, so storage prices don't move with the FIL price. You also need a little FIL to pay the transaction fees for your own actions, such as depositing.
+You also need a little FIL to pay the transaction fees for your own actions, such as depositing.
 
 ## How money moves
 
@@ -35,7 +35,7 @@ The refundable reserve is held separately for each active data set. It pays one-
 
 ## Runway
 
-Runway is how long your deposit lasts at your current rates. If your balance runs out, new uploads fail, and providers can end your payment rails. A provider whose rail ends is paid from the lockup for up to 30 more days, and then may remove your data.
+Runway is how long your deposit lasts at your current rates. **If your deposit runs out, you can lose your data.** New uploads fail, and providers can end your payment rails. A provider whose rail ends is paid from the lockup for up to 30 more days, and then may remove your data. Top up before that happens.
 
 If an upload costs more than your balance, top up first. See [Fund storage](../store-data/warm-storage/fund-storage.md). To check your runway, see [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).
 
