@@ -5,7 +5,7 @@ description: >-
 
 # Contract addresses
 
-**Filecoin warm storage contract addresses, chain IDs and RPC endpoints for Mainnet and the Calibration Testnet.** The Filecoin SDK has these built in, so you only need them to call a contract directly. Archival storage (FCSS) contracts are listed under [Archival storage (PoRep Market)](#archival-storage-porep-market).
+**Filecoin warm storage contract addresses, chain IDs and RPC endpoints for Mainnet and the Calibration Testnet.** The Filecoin SDK has these built in, so you only need them to call a contract directly. Archival storage (archival storage) contracts are listed under [Archival storage (PoRep Market)](#archival-storage-porep-market).
 
 ## Networks
 
@@ -46,7 +46,7 @@ description: >-
 
 ## Archival storage (PoRep Market)
 
-FCSS runs on Mainnet only. These are the proxy addresses of the PoRep Market contracts on Mainnet:
+Archival storage runs on Mainnet only. These are the proxy addresses of the PoRep Market contracts on Mainnet:
 
 | Contract | Address |
 | --- | --- |
@@ -66,6 +66,6 @@ PoRep Market deals are paid through the same Filecoin Pay contract as warm stora
 * [Filecoin Pay contract](filecoin-pay.md): deposits, operator approvals and payment rails.
 * [PDP Verifier contract](pdp-verifier.md): the contract that checks storage proofs.
 * [Service Provider Registry contract](service-provider-registry.md): how providers register.
-* [PoRep Market contracts](porep-market.md): the contracts behind archival storage (FCSS).
+* [PoRep Market contracts](porep-market.md): the contracts behind archival storage.
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/contracts/addresses)

@@ -37,7 +37,7 @@ Archival storage runs on **Mainnet only**. Test your cluster on Calibration Test
 
 ## Step 1: Register and pass KYC
 
-Register your organization at [peertopool.fidl.tech](https://peertopool.fidl.tech/): your name, server locations, miner IDs, and the client regions you accept. Finish the identity check (KYC) it emails you. Once approved, you're listed in the FCSS provider directory. The CLI can't register your miner until this is done.
+Register your organization at [peertopool.fidl.tech](https://peertopool.fidl.tech/): your name, server locations, miner IDs, and the client regions you accept. Finish the identity check (KYC) it emails you. Once approved, you're listed in the archival storage provider directory. The CLI can't register your miner until this is done.
 
 ## Step 2: Create a controller wallet
 
@@ -92,7 +92,7 @@ Your Curio already knows every piece of the deal: the client submitted each one 
 
 ## Step 6: Serve downloads
 
-Keep a ready-to-download copy of every archival storage piece. Curio serves it at `https://<your-domain>/piece/<pieceCid>`. FCSS measures your download reliability, speed and delay against each deal's terms, and your pay depends on them.
+Keep a ready-to-download copy of every archival storage piece. Curio serves it at `https://<your-domain>/piece/<pieceCid>`. Archival storage measures your download reliability, speed and delay against each deal's terms, and your pay depends on them.
 
 To charge for downloads, put `sp-proxy` in front of Curio. It quotes a price per piece and takes payment through Filecoin Pay before it serves the data. Private deals are served only to the client and the wallets it allows.
 

@@ -1,20 +1,20 @@
 ---
 description: >-
-  The Filecoin Cold Storage Service (FCSS) preserves large datasets as sealed,
+  Filecoin archival storage preserves large datasets as sealed,
   verifiable copies with storage providers, under deals with service-level
   terms that the client sets.
-keywords: "Filecoin cold storage, FCSS, archival storage, PoRep Market, data preservation, Singularity, paid retrievals"
+keywords: "Filecoin archival storage, archival storage, PoRep Market, data preservation, Singularity, paid retrievals"
 ---
 
-# Filecoin Cold Storage Service
+# Filecoin archival storage
 
-The Filecoin Cold Storage Service (FCSS) is the archival storage service of [Filecoin Onchain Cloud](README.md), next to the Filecoin Warm Storage Service (FWSS). It gives clients verifiable, off-site preservation for datasets of 1 TiB and up.
+Filecoin archival storage is the archival storage option of [Filecoin Onchain Cloud](README.md), next to the Filecoin Warm Storage Service (FWSS). It gives clients verifiable, off-site preservation for datasets of 1 TiB and up.
 
 Each dataset is stored as two sealed copies, with two separate storage providers, for $4 per TiB per month in total. The client sets the terms of each deal: how long the data is kept, and the service levels the provider must meet for retrievability, bandwidth, latency, and IPNI indexing. Providers prove the data with Proof of Replication (PoRep) and Proof of Spacetime, and are paid in USDFC through Filecoin Pay only while they meet those terms.
 
-## When to use FCSS
+## When to use archival storage
 
-FCSS is a good fit when you need:
+Archival storage is a good fit when you need:
 
 * **Long-term preservation** of a large dataset, such as research data, media archives, or enterprise backups, that is read rarely.
 * **Enforceable service levels** written into an on-chain deal, not a vendor's promise.
@@ -36,7 +36,7 @@ Since the Solstice upgrade ([FIP-0118](https://github.com/filecoin-project/FIPs/
 
 ## Tools
 
-FCSS has the same kinds of tools as warm storage, for clients, agents, and providers:
+Archival storage has the same kinds of tools as warm storage, for clients, agents, and providers:
 
 | Tool | What it does |
 | --- | --- |
@@ -47,7 +47,7 @@ FCSS has the same kinds of tools as warm storage, for clients, agents, and provi
 | SLA dashboards | Track each provider's service levels against the deal terms. Coming soon |
 | [Paid retrievals](https://github.com/fidlabs/large-paid-retrievals) | A retrieval client for dataset consumers, and a proxy that lets providers charge for retrievals through Filecoin Pay |
 | Repairs | A repair moves your dataset to a new provider. Start it from the client app's dashboard or the PoRep Market CLI |
-| [Provider registration](https://peertopool.fidl.tech/) | Provider sign-up with KYC, and the public [directory of FCSS providers](https://peertopool.fidl.tech/directory) |
+| [Provider registration](https://peertopool.fidl.tech/) | Provider sign-up with KYC, and the public [directory of archival storage providers](https://peertopool.fidl.tech/directory) |
 
 ## Pricing
 
@@ -59,7 +59,7 @@ Storage costs $4 per TiB per month in total for the two copies, for a term of at
 ## Store a dataset
 
 {% hint style="warning" %}
-**FCSS runs on Filecoin mainnet.** Proposing deals and depositing USDFC spend real FIL and USDFC.
+**Archival storage runs on Filecoin mainnet.** Proposing deals and depositing USDFC spend real FIL and USDFC.
 {% endhint %}
 
 You need:
@@ -116,7 +116,7 @@ Every transaction asks you to confirm before it is sent. `client get-deals` show
 
 ## Retrieve a dataset
 
-Providers serve FCSS data from an unsealed copy over HTTP, one piece at a time. Retrieval costs about $10 per TiB, with one free full-dataset retrieval a year.
+Providers serve archival storage data from an unsealed copy over HTTP, one piece at a time. Retrieval costs about $10 per TiB, with one free full-dataset retrieval a year.
 
 [`retrieval-client`](https://github.com/fidlabs/large-paid-retrievals#for-dataset-consumers) finds the providers that store each piece, compares their prices, pays when needed, and downloads the CAR files. Repeat `--cid` for several pieces:
 
@@ -134,7 +134,7 @@ Add `--dry-run` to see the cost without paying. Anyone can retrieve a public dea
 
 ## Provide archival storage
 
-FCSS deals are sealed PoRep deals, so FCSS providers run a PoRep sealing cluster. See [Provide archival storage](../../provide-storage/provide-archival-storage.md) to register, publish offers, and take FCSS deals.
+Archival storage deals are sealed PoRep deals, so archival storage providers run a PoRep sealing cluster. See [Provide archival storage](../../provide-storage/provide-archival-storage.md) to register, publish offers, and take archival storage deals.
 
 ## Learn more
 
