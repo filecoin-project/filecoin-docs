@@ -18,7 +18,7 @@ To avoid this page drifting from the maintained FOC guides, use it as a routing 
 * [Payment operations](https://docs.filecoin.cloud/developer-guides/payments/payment-operations) - understand deposits, approvals, withdrawals, and payment rails.
 * [Contract addresses](https://docs.filecoin.cloud/resources/contracts) - find current mainnet and testnet contract references.
 
-For private files, follow [Encryption](../advanced/encryption/README.md) in these docs to encrypt before upload, then retrieve and decrypt the file.
+For private files, follow [Encryption](../../store-data/overview/encryption/README.md) in these docs to encrypt before upload, then retrieve and decrypt the file.
 
 For a CLI-oriented pinning workflow in these docs, use [Filecoin Pin](../cookbook/filecoin-pin/README.md).
 

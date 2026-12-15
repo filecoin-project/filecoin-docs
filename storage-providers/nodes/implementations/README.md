@@ -13,7 +13,7 @@ description: >-
 
 Lotus is the reference implementation of the Filecoin protocol, developed by Protocol Labs, the organization behind Filecoin. Lotus is a full-featured implementation of the Filecoin network, including the storage, retrieval, and mining functionalities. It is written in Go and is designed to be modular, extensible, and highly scalable.
 
-[Learn more about Lotus](lotus.md)
+[Learn more about Lotus](../../../protocol/networks/lotus.md)
 
 ## Venus
 

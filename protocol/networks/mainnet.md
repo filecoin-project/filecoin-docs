@@ -54,7 +54,7 @@ Most public endpoints guarantee only recent state: the latest 2,000 blocks, abou
 | [Lava](https://www.lavanet.xyz/) | `https://filecoin.lava.build` | | All Filecoin and Eth methods, including `MpoolPush` |
 | [NOWNodes](https://nownodes.io/) | `https://fil.nownodes.io` | | Requires an API key |
 
-Chain.Love also offers a [Lotus Lite node](../../storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md) endpoint. A lite node runs on low-end hardware and signs messages locally without a full node:
+Chain.Love also offers a [Lotus Lite node](spin-up-a-lite-node.md) endpoint. A lite node runs on low-end hardware and signs messages locally without a full node:
 
 ```shell
 FULLNODE_API_INFO=wss://filecoin.chain.love/ws lotus daemon --lite

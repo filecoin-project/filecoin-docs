@@ -49,7 +49,7 @@ To store a first file, follow the [Quickstart](../getting-started/quickstart.md)
 ## Common questions
 
 **How does an agent verify its data is still stored, instead of just trusting the upload succeeded?**
-Storage providers submit proof, on a recurring schedule, that they still hold the data (Proof of Data Possession, or PDP). An agent can query this directly at any time (for example with `filecoin-pin data-set show <DATASET_ID>`) rather than relying on a one-time confirmation.
+Storage providers submit proof, on a recurring schedule, that they still hold the data ([Proof of Data Possession](proof-of-data-possession.md), or PDP). An agent can query this directly at any time (for example with `filecoin-pin data-set show <DATASET_ID>`) rather than relying on a one-time confirmation.
 
 **Can an AI agent use Filecoin without a human approving each transaction?**
 Yes. Once you've funded your account and approved the agent's session key (a one-time step), the agent can store data and pay for it from your deposit. No per-transaction approval is required.
@@ -60,5 +60,5 @@ No. You keep FIL (for transaction fees) and USDFC (Filecoin Cloud's storage-paym
 **How does an agent authenticate for payments today?**
 With a scoped, revocable session key instead of your wallet's private key. The agent runs `filecoin login` (or `filecoin-pin login` for the [`publish` skill](../agents/filecoin-skill/skills-catalog/publish.md)) and sends you a link. You approve the key once from your wallet, and the agent holds only that limited key afterward. See [Agent wallets and funding](../agents/agent-wallets-and-funding.md).
 
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/filecoin-for-agents)
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/core-concepts/filecoin-for-agents)
 

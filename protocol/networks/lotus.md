@@ -29,7 +29,7 @@ If you are interested in contributing to the development of Lotus itself, you ca
 
 ## Hosted nodes
 
-Many hosting service provide access to Lotus nodes on the Filecoin network. Check out the [RPC section for more information](../../../protocol/networks/mainnet.md)
+Many hosting service provide access to Lotus nodes on the Filecoin network. Check out the [RPC section for more information](mainnet.md)
 
 ## More information
 
@@ -37,4 +37,4 @@ For more information about Lotus, including advanced configuration, check out th
 
 
 
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/storage-providers/nodes/implementations/lotus)
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/networks/lotus)

@@ -62,7 +62,7 @@ It generally takes around two minutes for a transaction to complete and for the 
 
 ### Manually
 
-The FilForwarder contract can be interacted with using standard Ethereum tooling like Hardhat or Remix. In this guide, we’re going to use Hardhat, but these steps can be easily replicated using the [web-based IDE Remix](../../build/development-frameworks/remix.md).
+The FilForwarder contract can be interacted with using standard Ethereum tooling like Hardhat or Remix. In this guide, we’re going to use Hardhat, but these steps can be easily replicated using the [web-based IDE Remix](../../protocol/fvm/erc-20-quickstart.md).
 
 #### **Prerequisites**
 

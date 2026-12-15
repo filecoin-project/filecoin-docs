@@ -20,7 +20,7 @@ Encrypted bytes may be publicly retrievable; reading their contents requires the
 
 ## Before you start
 
-This example uses **Node.js 24** and a dedicated owner account on **Calibration**. You'll need test FIL for transaction fees and test USDFC for storage. Follow [Get test tokens](../../developing-contracts/get-test-tokens.md) to fund the test account created below with both tokens. An upload session key cannot derive the owner's encryption keys.
+This example uses **Node.js 24** and a dedicated owner account on **Calibration**. You'll need test FIL for transaction fees and test USDFC for storage. Follow [Get test tokens](../../../protocol/networks/calibration.md#get-test-fil) to fund the test account created below with both tokens. An upload session key cannot derive the owner's encryption keys.
 
 Add `@filoz/keysmith` and `filecoin-encryption-envelope` alongside your existing SDK dependencies. The setup below includes the tested versions and a required security override.
 
@@ -59,7 +59,7 @@ console.log(privateKeyToAccount(key).address)
 JS
 ```
 
-Fund the printed address with test FIL and test USDFC using the [Calibration faucets](../../developing-contracts/get-test-tokens.md#calibration-testnet). Keep `.env` local: anyone holding its private key can use the account and derive its encryption keys. The command refuses to overwrite an existing `.env` file.
+Fund the printed address with test FIL and test USDFC using the [Calibration faucets](../../../protocol/networks/calibration.md#get-test-fil). Keep `.env` local: anyone holding its private key can use the account and derive its encryption keys. The command refuses to overwrite an existing `.env` file.
 
 Create a sample file large enough to meet the storage minimum:
 
@@ -182,7 +182,7 @@ Each run creates a new keyspace and new data sets. In an application, read and r
 
 ## If the example fails
 
-- **Funding or approval fails:** check the test account's FIL and USDFC balances and replenish them using the [Calibration faucets](../../developing-contracts/get-test-tokens.md#calibration-testnet).
+- **Funding or approval fails:** check the test account's FIL and USDFC balances and replenish them using the [Calibration faucets](../../../protocol/networks/calibration.md#get-test-fil).
 - **Only some copies succeed:** those copies are already stored and billed. Inspect `result.copies` and `result.failedAttempts` before retrying.
 - **Decryption fails:** check that the key and envelope belong to the same keyspace. Modified or truncated encrypted data also fails authentication; do not use partial output.
 
@@ -191,3 +191,5 @@ For recovery, sharing, and storage permissions, see [Keys and sharing](keys-and-
 {% hint style="success" %}
 **Ready to store encrypted data on mainnet?** Open the [Filecoin Cloud console](https://pay.filecoin.cloud/console?utm_source=docs&utm_medium=encryption&utm_campaign=relaunch&foc_ref=docs-encryption) to fund your account and add the storage service. Encryption works the same way on mainnet: derive the key and encrypt each file before you upload it.
 {% endhint %}
+
+[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/overview/encryption)

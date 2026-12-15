@@ -14,7 +14,7 @@ description: >-
 ![Filecoin Cloud in three layers. Product layer: the Filecoin SDK, the Filecoin CLI, the agent plugin and Filecoin Pin, which call contracts. Coordination layer: Warm Storage, PDP Verifier, Filecoin Pay and the Provider Registry. Protocol layer: storage providers running Curio, and the Filecoin protocol. Providers send proofs to the coordination layer, which sends them payments.](assets/filecoin-cloud-layers.png)
 
 * **Product layer.** The tools you use: the Filecoin SDK, the Filecoin CLI, the agent plugin and Filecoin Pin. They turn "store this file" into the right contract calls.
-* **Coordination layer.** The contracts that keep everyone honest. The Warm Storage service sets the rules: who can store, what it costs, and what happens when a proof is missed. The PDP Verifier checks proofs. Filecoin Pay holds your deposit and pays providers. The Service Provider Registry lists the providers you can use.
+* **Coordination layer.** The contracts that keep everyone honest. The Warm Storage service sets the rules: who can store, what it costs, and what happens when a proof is missed. The PDP Verifier checks proofs. Filecoin Pay holds your deposit and pays providers. The [Service Provider Registry](../../reference/contracts/service-provider-registry.md) lists the providers you can use.
 * **Protocol layer.** The Filecoin network itself. Storage providers run Curio on the Filecoin protocol: they store your data, serve it over HTTPS, and send their proofs onchain, where the Filecoin chain records them along with every payment.
 
 ## What happens when you store a file
@@ -38,7 +38,7 @@ To go deeper, read [Data sets and pieces](../../core-concepts/data-sets-and-piec
 
 ## Built on open contracts
 
-The contracts run on the Filecoin Virtual Machine (FVM), so anyone can read them or build on them. A storage platform, for example, can use Filecoin Pay to charge its own customers. To build on them, start with [FVM](../../core-concepts/filecoin-virtual-machine/README.md), then find the contract addresses in [Contract addresses](../../reference/contracts/addresses.md).
+The contracts run on the Filecoin Virtual Machine (FVM), so anyone can read them or build on them. A storage platform, for example, can use Filecoin Pay to charge its own customers. To build on them, start with [FVM](../../protocol/fvm/README.md), then find the contract addresses in [Contract addresses](../../reference/contracts/addresses.md).
 
 ## Next steps
 

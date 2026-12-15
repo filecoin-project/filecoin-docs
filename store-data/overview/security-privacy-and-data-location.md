@@ -20,7 +20,7 @@ If your data is sensitive, encrypt it first.
 
 Encrypt files on your own machine, then upload the encrypted files. You keep the keys, and Filecoin Cloud never sees them. To read the data later, download it and decrypt it with your key.
 
-See [Encryption](../../build/advanced/encryption/README.md) and [Privacy and access control](../../build/advanced/privacy-and-access-control.md) for more on encrypting data and controlling who can access it.
+See [Encryption](encryption/README.md) and [Privacy and access control](privacy-and-access-control.md) for more on encrypting data and controlling who can access it.
 
 ## Control who can store and delete
 
@@ -28,7 +28,7 @@ Only your wallet can pay for storage. To let an app or agent store data for you,
 
 ## Where your data is stored
 
-Providers are independent operators, listed onchain in the Service Provider Registry. By default the SDK picks providers for you. You can choose specific providers instead, for example to keep copies in one region. See [Select providers by region](../../guides/select-providers-by-region.md).
+Providers are independent operators, listed onchain in the [Service Provider Registry](../../reference/contracts/service-provider-registry.md). By default the SDK picks providers for you. You can choose specific providers instead, for example to keep copies in one region. See [Select providers by region](../../guides/select-providers-by-region.md).
 
 ## Proof that your data is intact
 

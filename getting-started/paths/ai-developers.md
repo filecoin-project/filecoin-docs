@@ -15,7 +15,7 @@ description: >-
 | Give an agent memory that persists between sessions | [Give an agent persistent memory](../../guides/give-an-agent-persistent-memory.md) |
 | Store training datasets and model weights | [Store datasets and model weights](../../guides/store-datasets-and-model-weights.md) |
 | Keep a verifiable record of what an agent did | [Keep verifiable agent records](../../guides/keep-verifiable-agent-records.md) |
-| Back an agent's onchain identity with stored metadata | [Register an agent with ERC-8004](../../build/cookbook/filecoin-pin/erc-8004-agent-registration.md) |
+| Back an agent's onchain identity with stored metadata | [Register an agent with ERC-8004](../../guides/register-an-agent-with-erc-8004.md) |
 
 ## Common questions
 

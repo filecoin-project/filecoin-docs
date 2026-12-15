@@ -18,8 +18,8 @@ This section covers tools and integrations for applications and smart contracts 
 * [Contract automation](contract-automation.md) — trigger smart contract actions based on off-chain events
 * [Relay](relay.md) — meta-transactions that let users interact without paying gas
 * [Decentralized databases](decentralized-databases.md) — store application data using Tableland on Filecoin
-* [Encryption](encryption/README.md) — encrypt files before upload and manage key recovery and sharing
-* [Privacy and access control](privacy-and-access-control.md) — tools for managing data access and privacy
+* [Encryption](../../store-data/overview/encryption/README.md) — encrypt files before upload and manage key recovery and sharing
+* [Privacy and access control](../../store-data/overview/privacy-and-access-control.md) — tools for managing data access and privacy
 * [Interplanetary consensus](../../protocol/fvm/legacy/interplanetary-consensus.md) — scalable consensus for cross-chain communication
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/build/advanced)

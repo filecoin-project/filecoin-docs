@@ -153,7 +153,7 @@ redirects:
   build/examples/meme-marketplace/step-1-blockchain-and-contracts-setup: build/developing-contracts/README.md
   build/examples/network-inspector/lotus-and-go-ipfs-interactions: protocol/README.md
   build/examples/network-inspector/overview: protocol/README.md
-  build/examples/network-inspector/step-3-set-up-the-lotus-and-go-ipfs-api-clients: storage-providers/nodes/implementations/lotus.md
+  build/examples/network-inspector/step-3-set-up-the-lotus-and-go-ipfs-api-clients: protocol/networks/lotus.md
   build/examples/sample-architectures: storage-providers/infrastructure/reference-architectures.md
   build/examples/simple-pinning-service/overview: protocol/README.md
   build/examples/web-applications/overview: protocol/README.md
@@ -164,9 +164,9 @@ redirects:
   build/get-building/storage-helpers: getting-started/choose-a-storage-option.md
   build/get-started: protocol/README.md
   build/local-devnet: protocol/networks/local-testnet.md
-  build/lotus: storage-providers/nodes/implementations/lotus.md
+  build/lotus: protocol/networks/lotus.md
   build/lotus/api-token-generation: reference/built-in-actors/protocol-api.md
-  build/lotus/api-tokens: storage-providers/nodes/implementations/lotus.md
+  build/lotus/api-tokens: protocol/networks/lotus.md
   build/overview: protocol/README.md
   build/powergate: getting-started/choose-a-storage-option.md
   build/signing-libraries: reference/tools.md
@@ -184,19 +184,19 @@ redirects:
   builder-cookbook/dapps/decentralized-database: build/advanced/decentralized-databases.md
   builder-cookbook/dapps/oracles: build/advanced/oracles.md
   builder-cookbook/data-storage: build/cookbook/README.md
-  builder-cookbook/data-storage/privacy-and-access-control: build/advanced/privacy-and-access-control.md
+  builder-cookbook/data-storage/privacy-and-access-control: store-data/overview/privacy-and-access-control.md
   builder-cookbook/data-storage/retrieve-data: build/cookbook/retrieve-data.md
   builder-cookbook/data-storage/store-data: build/cookbook/store-data.md
   builder-cookbook/overview: build/cookbook/README.md
   builder-cookbook/table-of-contents: build/cookbook/README.md
   builder-cookbook/filecoin-pin/dapp-demo: build/cookbook/filecoin-pin/dapp-demo.md
   builder-cookbook/filecoin-pin/erc-8004-agent-registration: build/cookbook/filecoin-pin/erc-8004-agent-registration.md
-  builder-cookbook/filecoin-pin/filecoin-pin-cli: build/cookbook/filecoin-pin/getting-started.md
-  builder-cookbook/filecoin-pin/getting-started: build/cookbook/filecoin-pin/getting-started.md
+  builder-cookbook/filecoin-pin/filecoin-pin-cli: store-data/tools/filecoin-pin.md
+  builder-cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin.md
   builder-cookbook/filecoin-pin/github-action: build/cookbook/filecoin-pin/github-action.md
   builder-cookbook/filecoin-pin/faq: build/cookbook/filecoin-pin/faq.md
   builder-cookbook/filecoin-pin: build/cookbook/filecoin-pin/README.md
-  build/cookbook/filecoin-pin/filecoin-pin-cli: build/cookbook/filecoin-pin/getting-started.md
+  build/cookbook/filecoin-pin/filecoin-pin-cli: store-data/tools/filecoin-pin.md
   community: getting-started/what-is-filecoin/README.md
   community/chat-and-discussion-forums: getting-started/what-is-filecoin/README.md
   community/contribute/contribution-tutorial: getting-started/what-is-filecoin/README.md
@@ -211,7 +211,7 @@ redirects:
   developers/infrastructure/chain-indexers: storage-providers/architecture/network-indexer.md
   developers/infrastructure/development-wallets: protocol/fil/wallets.md
   developers/infrastructure/how-tos/run-a-local-network: protocol/networks/local-testnet.md
-  developers/infrastructure/how-tos/spin-up-a-lite-node: storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md
+  developers/infrastructure/how-tos/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
   developers/infrastructure/libraries: store-data/README.md
   developers/infrastructure/network-performance: protocol/networks/mainnet.md
   developers/infrastructure/networks: getting-started/what-is-filecoin/networks.md
@@ -260,12 +260,12 @@ redirects:
   developers/smart-contracts/concepts/gas: reference/glossary.md
   developers/smart-contracts/concepts/tipsets: protocol/concepts/blocks-and-tipsets.md
   developers/smart-contracts/filecoin-virtual-machine: protocol/README.md
-  developers/smart-contracts/hardhat: build/development-frameworks/hardhat.md
+  developers/smart-contracts/hardhat: protocol/fvm/legacy/deploy-with-hardhat.md
   developers/smart-contracts/how-tos/add-to-metamask: protocol/fil/wallets.md
   developers/smart-contracts/how-tos/calculate-gas: protocol/fvm/gas.md
   developers/smart-contracts/how-tos/call-built-in-actor: protocol/concepts/actors.md
-  developers/smart-contracts/how-tos/deploy-a-contract: build/development-frameworks/remix.md
-  developers/smart-contracts/how-tos/future-proof: build/developing-contracts/best-practices.md
+  developers/smart-contracts/how-tos/deploy-a-contract: protocol/fvm/erc-20-quickstart.md
+  developers/smart-contracts/how-tos/future-proof: protocol/fvm/best-practices.md
   developers/smart-contracts/how-tos/get-test-tokens: build/developing-contracts/get-test-tokens.md
   developers/smart-contracts/how-tos/invoke-a-contract: protocol/README.md
   developers/smart-contracts/how-tos/test-a-contract: build/verification/README.md
@@ -313,12 +313,12 @@ redirects:
   get-started/go-filecoin-tutorial/Getting-Started.html: storage-providers/getting-started.md
   get-started/go-filecoin-tutorial/Home: storage-providers/nodes/implementations/README.md
   get-started/go-filecoin-tutorial/Home.html: storage-providers/getting-started.md
-  get-started/go-filecoin-tutorial/Storing-on-Filecoin: storage-providers/nodes/implementations/lotus.md
+  get-started/go-filecoin-tutorial/Storing-on-Filecoin: protocol/networks/lotus.md
   get-started/go-filecoin-tutorial/Storing-on-Filecoin.html: storage-providers/getting-started.md
   get-started/go-filecoin-tutorial/storing-on-filecoin: getting-started/choose-a-storage-option.md
-  get-started/go-filecoin-tutorial/troubleshooting-&-faq.html: storage-providers/nodes/implementations/lotus.md
-  get-started/lotus: storage-providers/nodes/implementations/lotus.md
-  get-started/lotus/chain: storage-providers/nodes/implementations/lotus.md
+  get-started/go-filecoin-tutorial/troubleshooting-&-faq.html: protocol/networks/lotus.md
+  get-started/lotus: protocol/networks/lotus.md
+  get-started/lotus/chain: protocol/networks/lotus.md
   get-started/lotus/chain-snapshots: protocol/networks/mainnet.md
   get-started/lotus/configuration-and-advanced-usage: storage-providers/architecture/lotus-components.md
   get-started/lotus/installation: storage-providers/architecture/lotus-components.md
@@ -327,7 +327,7 @@ redirects:
   get-started/lotus/send-and-receive-fil: protocol/fil/the-fil-token.md
   get-started/lotus/switch-networks: getting-started/what-is-filecoin/networks.md
   get-started/lotus/tips-running-in-china: storage-providers/getting-started.md
-  get-started/lotus/troubleshooting: storage-providers/nodes/implementations/lotus.md
+  get-started/lotus/troubleshooting: protocol/networks/lotus.md
   get-started/overview: getting-started/what-is-filecoin/README.md
   getting-started/what-is-filecoin/retrieval-market: getting-started/what-is-filecoin/retrieval.md
   get-started/overview/get-started: protocol/README.md
@@ -376,7 +376,7 @@ redirects:
   mine/connectivity: storage-providers/getting-started.md
   mine/hardware-requirements: storage-providers/infrastructure/reference-architectures.md
   mine/how-mining-works: storage-providers/getting-started.md
-  mine/lotus: storage-providers/nodes/implementations/lotus.md
+  mine/lotus: protocol/networks/lotus.md
   mine/lotus/ao.com: storage-providers/nodes/implementations/README.md
   mine/lotus/backup-and-restore: storage-providers/infrastructure/backup-and-disaster-recovery.md
   mine/lotus/benchmarks: storage-providers/infrastructure/reference-architectures.md
@@ -438,11 +438,11 @@ redirects:
   nodes/full-nodes/pre-requisites: storage-providers/nodes/full-nodes/pre-requisites.md
   nodes/full-nodes/pre-requisities: storage-providers/infrastructure/reference-architectures.md
   nodes/implementations: storage-providers/nodes/implementations/README.md
-  nodes/implementations/lotus: storage-providers/nodes/implementations/lotus.md
+  nodes/implementations/lotus: protocol/networks/lotus.md
   nodes/implementations/overview: storage-providers/nodes/implementations/README.md
   nodes/implementations/venus: storage-providers/nodes/implementations/venus.md
   nodes/lite-nodes: storage-providers/nodes/lite-nodes/README.md
-  nodes/lite-nodes/spin-up-a-lite-node: storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md
+  nodes/lite-nodes/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
   nodes/node-providers: storage-providers/nodes/full-nodes/node-providers.md
   nodes/node-providers/ankr: storage-providers/nodes/full-nodes/node-providers.md
   nodes/node-providers/chainstack: storage-providers/nodes/full-nodes/node-providers.md
@@ -480,16 +480,16 @@ redirects:
   smart-contracts/advanced/relay: build/advanced/relay.md
   smart-contracts/advanced/wfil: build/advanced/wrapped-fil.md
   smart-contracts/advanced/wrapped-fil: build/advanced/wrapped-fil.md
-  smart-contracts/developing-contracts: build/developing-contracts/best-practices.md
-  smart-contracts/developing-contracts/best-practices: build/developing-contracts/best-practices.md
-  smart-contracts/developing-contracts/call-built-in-actors: build/developing-contracts/call-built-in-actors.md
+  smart-contracts/developing-contracts: protocol/fvm/best-practices.md
+  smart-contracts/developing-contracts/best-practices: protocol/fvm/best-practices.md
+  smart-contracts/developing-contracts/call-built-in-actors: reference/built-in-actors/call-built-in-actors.md
   smart-contracts/developing-contracts/client-contract-tutorial: store-data/README.md
   smart-contracts/developing-contracts/erc-20-quickstart: build/developing-contracts/erc-20-quickstart.md
   smart-contracts/developing-contracts/filecoin.sol: build/developing-contracts/filecoin.sol.md
-  smart-contracts/developing-contracts/foundry: build/development-frameworks/foundry.md
+  smart-contracts/developing-contracts/foundry: protocol/fvm/legacy/deploy-with-foundry.md
   smart-contracts/developing-contracts/get-test-tokens: build/developing-contracts/get-test-tokens.md
-  smart-contracts/developing-contracts/hardhat: build/development-frameworks/hardhat.md
-  smart-contracts/developing-contracts/remix: build/development-frameworks/remix.md
+  smart-contracts/developing-contracts/hardhat: protocol/fvm/legacy/deploy-with-hardhat.md
+  smart-contracts/developing-contracts/remix: protocol/fvm/erc-20-quickstart.md
   smart-contracts/developing-contracts/solidity-libraries: build/developing-contracts/solidity-libraries.md
   smart-contracts/developing-contracts/support: build/developing-contracts/support.md
   smart-contracts/developing-contracts/using-raas: store-data/README.md
@@ -503,10 +503,10 @@ redirects:
   smart-contracts/developing-contracts/verify-a-contract/web-interface/blockscout: build/verification/blockscout.md
   smart-contracts/developing-contracts/verify-a-contract/web-interface/filfox: build/verification/filfox.md
   smart-contracts/developing-contracts/verify-a-contract/web-interface/web-interface: build/verification/README.md
-  smart-contracts/development-frameworks: build/development-frameworks/README.md
-  smart-contracts/development-frameworks/foundry: build/development-frameworks/foundry.md
-  smart-contracts/development-frameworks/hardhat: build/development-frameworks/hardhat.md
-  smart-contracts/development-frameworks/remix: build/development-frameworks/remix.md
+  smart-contracts/development-frameworks: protocol/fvm/README.md
+  smart-contracts/development-frameworks/foundry: protocol/fvm/legacy/deploy-with-foundry.md
+  smart-contracts/development-frameworks/hardhat: protocol/fvm/legacy/deploy-with-hardhat.md
+  smart-contracts/development-frameworks/remix: protocol/fvm/erc-20-quickstart.md
   smart-contracts/filecoin-evm-runtime: protocol/concepts/actors.md
   smart-contracts/filecoin-evm-runtime/actor-types: protocol/concepts/actors.md
   smart-contracts/filecoin-evm-runtime/address-types: protocol/concepts/addresses.md
@@ -596,7 +596,7 @@ redirects:
   store/estuary: storage-providers/getting-started.md
   store/filecoin-plus: getting-started/choose-a-storage-option.md
   store/filecoin-plus/overview: getting-started/choose-a-storage-option.md
-  store/lotus: storage-providers/nodes/implementations/lotus.md
+  store/lotus: protocol/networks/lotus.md
   store/lotus/retrieve-data: getting-started/how-filecoin-works.md
   store/lotus/store-data: getting-started/how-filecoin-works.md
   store/lotus/very-large-files: core-concepts/filecoin-and-ipfs.md
@@ -648,7 +648,7 @@ redirects:
   provide-storage/nodes/implementations/lotus: provide-storage/how-it-works.md
   provide-storage/nodes/implementations/venus: provide-storage/how-it-works.md
   provide-storage/nodes/lite-nodes: storage-providers/nodes/lite-nodes/README.md
-  provide-storage/nodes/lite-nodes/spin-up-a-lite-node: storage-providers/nodes/lite-nodes/spin-up-a-lite-node.md
+  provide-storage/nodes/lite-nodes/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
   provide-storage/nodes/full-nodes: provide-storage/how-it-works.md
   provide-storage/nodes/full-nodes/pre-requisites: storage-providers/nodes/full-nodes/pre-requisites.md
   provide-storage/nodes/full-nodes/basic-setup: storage-providers/nodes/full-nodes/basic-setup.md
@@ -726,3 +726,11 @@ redirects:
   build-on-filecoin/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
   core-concepts/filecoin-for-agents: core-concepts/filecoin-for-agents.md
   getting-started/how-storage-works/filecoin-and-ipfs: core-concepts/filecoin-and-ipfs.md
+  build/advanced/encryption: store-data/overview/encryption/README.md
+  build/advanced/encryption/keys-and-sharing: store-data/overview/encryption/keys-and-sharing.md
+  build/advanced/privacy-and-access-control: store-data/overview/privacy-and-access-control.md
+  build/cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin.md
+  build/developing-contracts/call-built-in-actors: reference/built-in-actors/call-built-in-actors.md
+  storage-providers/nodes/lite-nodes/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
+  build/developing-contracts/best-practices: protocol/fvm/best-practices.md
+  storage-providers/nodes/implementations/lotus: protocol/networks/lotus.md
