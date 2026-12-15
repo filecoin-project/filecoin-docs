@@ -40,7 +40,7 @@ Or run it without installing: `npx -y filecoin`.
 | `filecoin operations inspect <id>` | Shows one operation |
 | `filecoin operations resume <id>` | Continues an unfinished put or delete |
 | `filecoin grants ls` | Shows the saved group key Grants for encrypted uploads |
-| `filecoin grants request` | Asks the wallet owner for a Grant in the Filecoin Pay Console |
+| `filecoin grants request` | Asks the wallet owner for a Grant in the Filecoin Console |
 | `filecoin grants import <grant>` | Checks and saves a Grant (`fgr1_…`) |
 | `filecoin skills install`, `status`, `uninstall` | Manages the bundled agent skill |
 | `filecoin schema [command]`, `filecoin schema --list` | Prints a command's input and output as JSON Schema, or lists every command |

@@ -14,7 +14,7 @@ description: >-
 {% endhint %}
 
 {% hint style="info" %}
-**Not to be confused with** the Filecoin Pin CLI (`filecoin-pin`), which stores IPFS content under its existing CIDs; the PoRep Market CLI, which makes archival storage (FCSS) deals; or the community Filecoin Cloud CLI (`foc-cli`) built by FIL Builders.
+**Not to be confused with** the Filecoin Pin CLI (`filecoin-pin`), which stores IPFS content under its existing CIDs; or the PoRep Market CLI, which makes archival storage deals.
 {% endhint %}
 
 ## Install
