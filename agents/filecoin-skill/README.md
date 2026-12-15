@@ -6,7 +6,7 @@ description: >-
 
 # Filecoin Skill
 
-**The Filecoin Skill lets an AI agent store files on Filecoin, share links to them, and later retrieve and verify them.** You keep the wallet and approve what the agent can do.
+**The Filecoin Skill lets an AI agent store files on Filecoin, share links to them, and later retrieve and verify them.** Each file is stored with two independent providers, who prove onchain that they still hold it, so the links your agent shares keep working after the session ends. You approve what the agent can do and pay only for what it stores; see [Pricing](../../store-data/overview/pricing.md).
 
 {% hint style="warning" %}
 **Beta.** The Filecoin Skill and the Filecoin CLI are prototypes. Their commands and services may change.
@@ -32,7 +32,8 @@ https://docs.filecoin.io/agents/filecoin-skill.md
 
 * An agent that can run shell commands, such as Claude Code, Codex, or Cursor
 * Node.js 24 or newer, to run the [`filecoin` package on npm](https://www.npmjs.com/package/filecoin) (`npx -y filecoin`, or install it directly with `npm install -g filecoin`)
-* A wallet with FIL for gas and USDFC for storage, to approve the agent and pay. See [Agent wallets and funding](../agent-wallets-and-funding.md)
+* A Filecoin Console account with funds. Create one with email, Google or your own wallet, and pay by card, USDC or USDFC. See the [Quickstart](../../getting-started/quickstart.md) and [Agent wallets and funding](../agent-wallets-and-funding.md)
+* The prompt below starts on Calibration, which uses free test tokens. Get them from the [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) and the [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc)
 {% endhint %}
 
 ## How the skill works
@@ -87,7 +88,7 @@ Ask the agent to store a file, for example:
 Store ./report.pdf on Filecoin and give me a link to share.
 ```
 
-The agent returns a link to share. [Retrieve data](../../store-data/warm-storage/retrieve-data.md) explains each link and what it verifies.
+The agent returns a link to share. Next, give your agent [memory that lasts between sessions](../../guides/give-an-agent-persistent-memory.md) or keep a [verifiable record of what it did](../../guides/keep-verifiable-agent-records.md). [Retrieve data](../../store-data/warm-storage/retrieve-data.md) explains each link and what it verifies.
 
 The first `filecoin login` asks you to approve the agent's key. If the account has no funds yet, it sends a funding link too. See [Agent wallets and funding](../agent-wallets-and-funding.md).
 

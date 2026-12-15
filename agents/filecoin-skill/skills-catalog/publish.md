@@ -29,7 +29,7 @@ https://docs.filecoin.io/agents/filecoin-skill/skills-catalog/publish.md
 **Requirements**
 
 * Node.js 24 or newer
-* A wallet on Filecoin mainnet, with FIL for transaction fees and USDFC for storage. About 5 USDFC is enough to start. See [Wallets](../../../protocol/fil/wallets.md)
+* A Filecoin Console account with funds. Create one with email, Google or your own wallet, and pay by card, USDC or USDFC. About 5 USDFC is enough to start. See the [Quickstart](../../../getting-started/quickstart.md)
 * An agent that can run shell commands, such as Claude Code or Codex
 {% endhint %}
 
@@ -50,10 +50,10 @@ The `publish` skill runs on mainnet only. It has no testnet mode. Everything you
    filecoin-pin login
    ```
 
-3. **Fund your account.** In the [Filecoin Pay Console](https://pay.filecoin.cloud/console), use **Add Service** to approve Warm Storage and deposit USDFC in one transaction. A session key can't move funds, so you do this step yourself. See [Agent wallets and funding](../../agent-wallets-and-funding.md).
+3. **Fund your account.** In the [Filecoin Console](https://pay.filecoin.cloud/console), use **Add Service** to approve Warm Storage and deposit USDFC in one transaction. A session key can't move funds, so you do this step yourself. See [Agent wallets and funding](../../agent-wallets-and-funding.md).
 
 4. **Ask the agent to publish something.** Say "publish this," "share this file," or "pin this." The agent hands back a link like `https://inbrowser.link/ipfs/<cid>`, first as soon as the CID is known, then confirmed once the upload is checked.
 
-To run the CLI without the skill, see [Pin your first file](../../../store-data/tools/filecoin-pin.md#pin-your-first-file).
+Next, give your agent [memory that lasts between sessions](../../../guides/give-an-agent-persistent-memory.md) or keep a [verifiable record of what it did](../../../guides/keep-verifiable-agent-records.md). To run the CLI without the skill, see [Pin your first file](../../../store-data/tools/filecoin-pin.md#pin-your-first-file).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/filecoin-skill/skills-catalog/publish)
