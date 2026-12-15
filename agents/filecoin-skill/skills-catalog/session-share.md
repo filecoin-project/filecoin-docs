@@ -46,15 +46,19 @@ https://docs.filecoin.io/agents/filecoin-skill/skills-catalog/session-share.md
    npm install -g filecoin-pin
    ```
 
-2. **Log in with permission to encrypt:**
+2. **Log in with permission to encrypt.** Run this in your own terminal.
 
    ```sh
-   filecoin-pin login --scopes createDataSet,addPieces,encrypt
+   filecoin-pin login --scopes createDataSet,addPieces,encrypt --no-wait
    ```
+
+   With `--no-wait`, the CLI prints a link and exits with code `2` while approval is pending. Follow the link to approve the session key in the Filecoin Cloud console.
 
    Approving the `encrypt` scope gives you a Grant. The Grant lets this session key read every encrypted upload under your group key, including later ones. Revoking or expiring the key does not remove that access.
 
-3. **Import the Grant.** Copy it from the console, then run this in your own terminal, not in the agent chat. On Linux, replace `pbpaste` with `wl-paste --no-newline` or `xclip -o -selection clipboard`.
+3. **Import the Grant.** Type the command below in your terminal. Before pressing Enter, copy the Grant from the console. Keep the Grant out of the agent chat.
+
+   On Linux, replace `pbpaste` with `wl-paste --no-newline` or `xclip -o -selection clipboard`.
 
    ```sh
    pbpaste | filecoin-pin login --grant -
