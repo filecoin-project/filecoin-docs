@@ -1,11 +1,11 @@
 ---
 description: >-
-  Archive a dataset of 1 TiB or more with the Filecoin Cold Storage Service: choose your terms, store, monitor, and retrieve.
+  Archive a dataset of 1 TiB or more with Filecoin archival storage: choose your terms, store, monitor, and retrieve.
 ---
 
 # Archive large datasets
 
-**Archive a large dataset that you rarely read with the Filecoin Cold Storage Service (FCSS).** You set the deal terms, providers store sealed copies, and they're paid only while they meet those terms.
+**Archive a large dataset that you rarely read with Filecoin archival storage.** You set the deal terms, providers store sealed copies, and they're paid only while they meet those terms.
 
 **Using an AI agent?** Copy this prompt into it:
 
@@ -26,20 +26,18 @@ https://docs.filecoin.io/guides/archive-large-datasets.md
 
 * A dataset of 1 TiB or more
 * A bucket you control that can serve files publicly, such as S3, Cloudflare R2, or Google Cloud Storage. Encrypt sensitive data before you pack it: the pieces sit in this public bucket before any private deal exists
-* A wallet on mainnet with FIL and USDFC. See [Networks and tokens](#networks-and-tokens)
+* A Filecoin Console account with funds. Create one with email, Google or your own wallet, and pay by card, USDC or USDFC. See [Networks and tokens](#networks-and-tokens) and the [Quickstart](../getting-started/quickstart.md)
 {% endhint %}
 
 ## Networks and tokens
 
-FCSS runs on mainnet only. Every step spends real tokens.
+Archival storage runs on mainnet only. Every step spends real tokens.
 
-| Network | FIL, for transaction fees | USDFC, for storage |
-| --- | --- | --- |
-| Mainnet | Buy on an exchange, or bridge with [Squid Router](https://app.squidrouter.com) | Swap with [Squid Router](https://app.squidrouter.com), or mint on [usdfc.net](https://app.usdfc.net) |
+**Mainnet:** set up and fund your account in the [Filecoin Console](https://pay.filecoin.cloud/console) with email, Google or your own wallet, and pay by USDC or USDFC. See the [Quickstart](../getting-started/quickstart.md). Already hold FIL and USDFC? You can deposit them directly.
 
 ## Fund your account
 
-FCSS deals are paid in USDFC through Filecoin Pay. How you deposit depends on the way you store: the client app, the agent skill, or the CLI. See [Archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md).
+Archival storage deals are paid in USDFC through Filecoin Pay. How you deposit depends on the way you store: the client app, the agent skill, or the CLI. See [Archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md).
 
 ## Step 1: Decide your terms
 
@@ -87,6 +85,8 @@ Pieces are free or paid. Add `--dry-run` to see prices first. With the client ap
 | A provider stops meeting its terms | Start a repair from the client app or the CLI |
 
 For other errors, see [Archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md).
+
+Prefer to have archival storage set up with you? [Schedule a call](https://filecoin.io) and we'll come back with a plan.
 
 ## Next steps
 

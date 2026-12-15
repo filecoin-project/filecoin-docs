@@ -32,7 +32,7 @@ https://docs.filecoin.io/guides/migrate-pinned-data-with-ipfs2foc.md
 
 * Node.js 24 or newer
 * The Filecoin Pin CLI, for payments: `npm install -g filecoin-pin`
-* A wallet only for this migration, with FIL for transaction fees and USDFC for storage. You'll export its private key, so don't use a wallet that holds other funds
+* A wallet only for this migration, with FIL for transaction fees and USDFC for storage. You'll export its private key, so don't use a wallet that holds other funds. An email or Google account in the Console won't work here
 * A list of the CIDs to migrate
 * A gateway that serves your content in a verifiable form. See [Step 3](#step-3-check-your-gateway)
 {% endhint %}
@@ -44,11 +44,12 @@ https://docs.filecoin.io/guides/migrate-pinned-data-with-ipfs2foc.md
 | Network | FIL, for transaction fees | USDFC, for storage |
 | --- | --- | --- |
 | Calibration testnet | Free from the [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) | Free from the [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc) |
-| Mainnet | Buy on an exchange, or bridge with [Squid Router](https://app.squidrouter.com) | Swap with [Squid Router](https://app.squidrouter.com), or mint on [usdfc.net](https://app.usdfc.net) |
+
+**Mainnet:** set up and fund your account in the [Filecoin Console](https://pay.filecoin.cloud/console) with email, Google or your own wallet, and pay by USDC or USDFC. See the [Quickstart](../getting-started/quickstart.md). Already hold FIL and USDFC? You can deposit them directly.
 
 ## Fund your account
 
-Storage is paid from a USDFC deposit in Filecoin Pay. About 5 USDFC is enough to start. With your key set, approve Warm Storage and deposit USDFC, then check your balance:
+Storage is paid from a USDFC deposit in Filecoin Pay. About 5 USDFC is enough to start. With your key set, approve Filecoin Warm Storage and deposit USDFC, then check your balance:
 
 ```sh
 export PRIVATE_KEY=0x...   # never commit this
@@ -167,6 +168,8 @@ curl -sL -o /dev/null -w "%{http_code}\n" "https://trustless-gateway.link/ipfs/<
 | No proofs yet | The first proof can take up to 24 hours |
 
 For other errors, see [Errors and troubleshooting](../store-data/resources/errors-and-troubleshooting.md).
+
+Moving more than 500 GB? [Schedule a call](https://filecoin.io) and we'll help you plan the migration so your CIDs and links don't break.
 
 ## Next steps
 

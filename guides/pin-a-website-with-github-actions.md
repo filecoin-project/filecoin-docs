@@ -25,7 +25,7 @@ https://docs.filecoin.io/guides/pin-a-website-with-github-actions.md
 **Requirements**
 
 * A GitHub repository that builds a static site
-* A wallet with FIL for transaction fees and USDFC for storage. See [Networks and tokens](#networks-and-tokens)
+* A wallet whose private key you can export, such as MetaMask. This guide signs transactions from a script, so an email or Google account in the Console won't work here. It needs FIL for transaction fees and USDFC for storage. See [Networks and tokens](#networks-and-tokens)
 * The wallet's private key saved as a repository secret named `FILECOIN_WALLET_KEY`. Use a wallet only for this, without other funds
 {% endhint %}
 
@@ -36,13 +36,14 @@ The action uses mainnet by default. To test, set `network: calibration`. Calibra
 | Network | FIL, for transaction fees | USDFC, for storage |
 | --- | --- | --- |
 | Calibration testnet | Free from the [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) | Free from the [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc) |
-| Mainnet | Buy on an exchange, or bridge with [Squid Router](https://app.squidrouter.com) | Swap with [Squid Router](https://app.squidrouter.com), or mint on [usdfc.net](https://app.usdfc.net) |
+
+**Mainnet:** set up and fund your account in the [Filecoin Console](https://pay.filecoin.cloud/console) with email, Google or your own wallet, and pay by USDC or USDFC. See the [Quickstart](../getting-started/quickstart.md). Already hold FIL and USDFC? You can deposit them directly.
 
 ## Fund your account
 
 Storage is paid from a USDFC deposit in Filecoin Pay. About 5 USDFC is enough to start.
 
-In the [Filecoin Pay Console](https://pay.filecoin.cloud/console), use **Add Service** to approve Warm Storage and deposit USDFC in one transaction. Or let the action top up for you: set `minRunwayDays`, and it deposits from the wallet when the balance drops below that many days. Without it, the action makes no deposits.
+In the [Filecoin Console](https://pay.filecoin.cloud/console), use **Add Service** to approve Filecoin Warm Storage and deposit USDFC in one transaction. Or let the action top up for you: set `minRunwayDays`, and it deposits from the wallet when the balance drops below that many days. Without it, the action makes no deposits.
 
 If an upload costs more than your balance, the job fails. See [Fund storage](../store-data/warm-storage/fund-storage.md).
 
@@ -146,7 +147,7 @@ Outputs: `ipfsRootCid`, `dataSetId`, `pieceCid`, `providerId`, `providerName`, `
 
 | Problem | Fix |
 | --- | --- |
-| Not enough USDFC | The job fails. Deposit in the Filecoin Pay Console, or add USDFC to the wallet, then re-run the job. See [Fund storage](../store-data/warm-storage/fund-storage.md) |
+| Not enough USDFC | The job fails. Deposit in the Filecoin Console, or add USDFC to the wallet, then re-run the job. See [Fund storage](../store-data/warm-storage/fund-storage.md) |
 | A new link returns 404 | Wait a few minutes, then try again |
 | No proofs yet | The first proof can take up to 24 hours |
 

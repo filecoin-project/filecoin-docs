@@ -28,7 +28,7 @@ https://docs.filecoin.io/guides/register-an-agent-with-erc-8004.md
 * The Filecoin Pin CLI: `npm install -g filecoin-pin`
 * [Foundry](https://getfoundry.sh), to send the registration transaction
 * [jq](https://jqlang.org) (optional), to read JSON output
-* A wallet with FIL and USDFC on Filecoin, and ETH on Base. One wallet works on both. See [Networks and tokens](#networks-and-tokens)
+* A wallet whose private key you can export, such as MetaMask, with FIL and USDFC on Filecoin and ETH on Base. One wallet works on both. This guide signs transactions from a script, so an email or Google account in the Console won't work here. See [Networks and tokens](#networks-and-tokens)
 {% endhint %}
 
 ## Networks and tokens
@@ -38,7 +38,8 @@ Filecoin Pin uses mainnet by default. To test, set `NETWORK=calibration`, as the
 | Network | FIL, for transaction fees | USDFC, for storage |
 | --- | --- | --- |
 | Calibration testnet | Free from the [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) | Free from the [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc) |
-| Mainnet | Buy on an exchange, or bridge with [Squid Router](https://app.squidrouter.com) | Swap with [Squid Router](https://app.squidrouter.com), or mint on [usdfc.net](https://app.usdfc.net) |
+
+**Mainnet:** set up and fund your account in the [Filecoin Console](https://pay.filecoin.cloud/console) with email, Google or your own wallet, and pay by USDC or USDFC. See the [Quickstart](../getting-started/quickstart.md). Already hold FIL and USDFC? You can deposit them directly.
 
 You also need ETH on Base to register. About 0.001 is enough:
 
@@ -49,7 +50,7 @@ You also need ETH on Base to register. About 0.001 is enough:
 
 ## Fund your account
 
-Storage is paid from a USDFC deposit in Filecoin Pay. About 5 USDFC is enough to start. With your key set, approve Warm Storage and deposit USDFC, then check your balance:
+Storage is paid from a USDFC deposit in Filecoin Pay. About 5 USDFC is enough to start. With your key set, approve Filecoin Warm Storage and deposit USDFC, then check your balance:
 
 ```sh
 export PRIVATE_KEY=0x...   # never commit this
