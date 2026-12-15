@@ -39,8 +39,8 @@ To build the lite-node, you’ll need some specific software. Run the following 
 2.  [Install Go](https://go.dev/doc/install) and add `/usr/local/go/bin` to your `$PATH` variable:
 
     ```shell
-    wget https://go.dev/dl/go1.21.7.linux-amd64.tar.gz
-    sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.21.7.linux-amd64.tar.gz
+    wget https://go.dev/dl/go1.26.10.linux-amd64.tar.gz
+    sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.26.10.linux-amd64.tar.gz
     echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc && source ~/.bashrc
     ```
 3.  [Install Rust](https://www.rust-lang.org/tools/install), choose the standard installation option, and source the `~/.cargo/env` config file:
@@ -73,12 +73,12 @@ Before we can build the Lotus binaries, we need to follow a few pre-build steps.
     This should output something like:
 
     ```output
-    v1.34.1
+    v1.39.2
     ```
 3.  Using the value returned from the previous command, checkout to the latest release branch:
 
     ```shell
-    git checkout v1.34.1
+    git checkout v1.39.2
     ```
 4. Done! You can move on to the [Build](#build-the-binary) section.
 {% endtab %}
@@ -99,12 +99,12 @@ Before we can build the Lotus binaries, we need to follow a few pre-build steps.
     This should output something like:
 
     ```output
-    v1.34.1
+    v1.39.2
     ```
 3.  Using the value returned from the previous command, checkout to the latest release branch:
 
     ```shell
-    git checkout v1.34.1
+    git checkout v1.39.2
     ```
 4.  Create the necessary environment variables to allow Lotus to run on M1 architecture:
 
@@ -132,12 +132,12 @@ Before we can build the Lotus binaries, we need to follow a few pre-build steps.
     This should output something like:
 
     ```output
-    v1.34.1
+    v1.39.2
     ```
 3.  Using the value returned from the previous command, checkout to the latest release branch:
 
     ```shell
-    git checkout v1.34.1
+    git checkout v1.39.2
     ```
 4.  If your processor was released later than an AMD Zen or Intel Ice Lake CPU, enable SHA extensions by adding these two environment variables. If in doubt, ignore this command and move on to [the next section](#build-the-binary).
 
@@ -175,7 +175,7 @@ The last thing we need to do to get our node setup is to build the package. The 
     This will output something like:
 
     ```plaintext
-    lotus version 1.34.1+mainnet+git.1ff3b360b
+    lotus version 1.39.2+mainnet+git.85b3bf7e7
     ```
 {% endtab %}
 
@@ -200,7 +200,7 @@ The last thing we need to do to get our node setup is to build the package. The 
     This will output something like:
 
     ```plaintext
-    lotus version 1.34.1+calibnet+git.1ff3b360b
+    lotus version 1.39.2+calibnet+git.85b3bf7e7
     ```
 {% endtab %}
 {% endtabs %}
