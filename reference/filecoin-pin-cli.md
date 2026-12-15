@@ -5,7 +5,9 @@ description: >-
 
 # Filecoin Pin CLI
 
-**`filecoin-pin` uploads files to Filecoin Cloud and gives you IPFS links.** It uses Mainnet by default. For a walkthrough, see [Filecoin Pin](../store-data/tools/filecoin-pin.md) in Store Data.
+**`filecoin-pin` uploads files to Filecoin warm storage and gives you IPFS links.** It uses Mainnet by default. For a walkthrough, see [Filecoin Pin](../store-data/tools/filecoin-pin.md) in Store Data.
+
+New to Filecoin? Create your account in the [Filecoin Console](https://pay.filecoin.cloud/console) and follow the [Quickstart](../getting-started/quickstart.md) first.
 
 ## Install
 
@@ -18,7 +20,7 @@ filecoin-pin --help
 
 | Group | Command | What it does |
 | --- | --- | --- |
-| Account | `login` | Approves a session key for this machine in the Filecoin Cloud Console |
+| Account | `login` | Approves a session key for this machine in the Filecoin Console |
 | Account | `logout` | Deletes the saved session key from this machine |
 | Account | `balance` | Shows wallet and Filecoin Pay balances, storage and runway |
 | Account | `dashboard` | Opens the Console billing page |
@@ -105,6 +107,6 @@ filecoin-pin --help
 ## Next steps
 
 * [Filecoin Pin](../store-data/tools/filecoin-pin.md): a walkthrough of uploading with Filecoin Pin.
-* [Filecoin CLI](filecoin-cli.md): the command-line tool for Filecoin Cloud storage.
+* [Filecoin CLI](filecoin-cli.md): the command-line tool for Filecoin warm storage storage.
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/filecoin-pin-cli)

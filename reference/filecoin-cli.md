@@ -5,7 +5,9 @@ description: >-
 
 # Filecoin CLI
 
-**`filecoin` stores files and folders on Filecoin Cloud and gives you links to get them back.** It uses the Calibration Testnet unless you choose Mainnet. For a walkthrough, see [Filecoin CLI](../store-data/tools/filecoin-cli.md) in Store Data.
+**`filecoin` stores files and folders on Filecoin warm storage and gives you links to get them back.** It uses the Calibration Testnet unless you choose Mainnet. For a walkthrough, see [Filecoin CLI](../store-data/tools/filecoin-cli.md) in Store Data.
+
+New to Filecoin? Create your account in the [Filecoin Console](https://pay.filecoin.cloud/console) and follow the [Quickstart](../getting-started/quickstart.md) first.
 
 ## Install
 
@@ -22,7 +24,7 @@ Or run it without installing: `npx -y filecoin`.
 
 | Command | What it does |
 | --- | --- |
-| `filecoin login` | Creates a session key and opens the Filecoin Pay Console so you can approve it |
+| `filecoin login` | Creates a session key and opens the Filecoin Console so you can approve it |
 | `filecoin logout` | Deletes the local session key. It stays approved onchain until it expires or you revoke it in the Console. |
 | `filecoin status` | Shows the session, balances, runway and storage, plus a funding link if you need one |
 | `filecoin doctor` | Shows the settings in use and checks the local database and the RPC |
@@ -84,7 +86,7 @@ Each upload is 127 bytes to 63.5 GiB. Folders skip dotfiles, and symlinks are re
 | `FILECOIN_SESSION_KEY`, `FILECOIN_ROOT_ADDRESS` | Session key and wallet address, for CI instead of `login` |
 | `FILECOIN_CONFIG_DIR` | Folder for settings and local state |
 | `FILECOIN_RPC_URL` | RPC endpoint |
-| `FILECOIN_CONSOLE_URL` | Filecoin Pay Console address. Default: `https://pay.filecoin.cloud` |
+| `FILECOIN_CONSOLE_URL` | Filecoin Console address. Default: `https://pay.filecoin.cloud` |
 | `FILECOIN_API_URL` | API used for links and data set lists. Default: `https://api.filecoin.io` |
 | `FILECOIN_OUTPUT` | `json` or `human` |
 | `FILECOIN_AGENT` | Turns agent mode on or off |

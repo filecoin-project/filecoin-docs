@@ -7,6 +7,8 @@ description: >-
 
 **The PDP Verifier keeps track of data sets and their pieces, sends random challenges, and checks the proofs providers send back.** Each data set has a **listener**: a service contract, such as FWSS, that the PDP Verifier calls when the data set changes or a proof passes.
 
+Because every proof is checked and recorded onchain, anyone can confirm that a data set is still stored, without downloading it or trusting the provider. To use this for audits, see [Keep immutable, auditable records](../../guides/keep-immutable-auditable-records.md).
+
 Source: [FilOzone/pdp](https://github.com/FilOzone/pdp). Addresses: [Contract addresses](addresses.md).
 
 ## Terms

@@ -1,11 +1,11 @@
 ---
 description: >-
-  Filecoin Cloud contract addresses, chain IDs and RPC endpoints for Mainnet and the Calibration Testnet.
+  Filecoin warm storage contract addresses, chain IDs and RPC endpoints for Mainnet and the Calibration Testnet.
 ---
 
 # Contract addresses
 
-**Filecoin Cloud contract addresses, chain IDs and RPC endpoints for Mainnet and the Calibration Testnet.** The Filecoin SDK has these built in, so you only need them to call a contract directly.
+**Filecoin warm storage contract addresses, chain IDs and RPC endpoints for Mainnet and the Calibration Testnet.** The Filecoin SDK has these built in, so you only need them to call a contract directly.
 
 ## Networks
 

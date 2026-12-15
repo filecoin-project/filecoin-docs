@@ -1,6 +1,6 @@
 ---
 description: >-
-  Low-level Filecoin SDK functions for calling Filecoin Cloud contracts and storage providers directly.
+  Low-level Filecoin SDK functions for calling Filecoin warm storage contracts and storage providers directly.
 ---
 
 # Filecoin SDK Core
