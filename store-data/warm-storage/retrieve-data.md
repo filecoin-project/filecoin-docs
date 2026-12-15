@@ -1,6 +1,6 @@
 ---
 description: >-
-  Retrieve data from Filecoin Cloud by PieceCID over HTTPS from the storage
+  Retrieve data from Filecoin warm storage by PieceCID over HTTPS from the storage
   provider; use `filecoin get` or the SDK's download to verify the bytes
   match.
 ---

@@ -1,13 +1,13 @@
 ---
 description: >-
   The Filecoin SDK is a TypeScript library for Node.js and the browser that
-  funds, uploads, retrieves and manages Filecoin Cloud storage; it ships as a
+  funds, uploads, retrieves and manages Filecoin warm storage; it ships as a
   high-level SDK, a low-level core, and React hooks.
 ---
 
 # Filecoin SDK
 
-**The Filecoin SDK is a TypeScript library for storing data on Filecoin Cloud from your app.** It runs in Node.js and in the browser, and handles funding, uploads, downloads and data sets for you.
+**The Filecoin SDK is a TypeScript library for storing data on Filecoin warm storage from your app.** It runs in Node.js and in the browser, and handles funding, uploads, downloads and data sets for you.
 
 ## Pick a package
 

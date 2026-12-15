@@ -1,13 +1,13 @@
 ---
 description: >-
   `filecoin` is a command-line tool for people and agents that stores files
-  and folders on Filecoin Cloud, returns shareable links, and writes one JSON
+  and folders on Filecoin warm storage, returns shareable links, and writes one JSON
   result per command.
 ---
 
 # Filecoin CLI
 
-**The Filecoin CLI, `filecoin`, stores files and folders on Filecoin Cloud and gives you links to share.** People run it in a terminal, and AI agents run it in a shell. It uses the Calibration testnet unless you choose mainnet.
+**The Filecoin CLI, `filecoin`, stores files and folders on Filecoin warm storage and gives you links to share.** People run it in a terminal, and AI agents run it in a shell. It uses the Calibration testnet unless you choose mainnet.
 
 {% hint style="warning" %}
 **Beta.** The Filecoin CLI is a prototype. Its commands and services may change.
@@ -25,9 +25,9 @@ Or run it without installing: `npx -y filecoin`.
 
 ## How it works
 
-* **Your wallet stays with you.** `filecoin login` makes a session key on your machine. You approve it in the [Filecoin Pay Console](https://pay.filecoin.cloud/console) from your wallet.
+* **Your wallet stays with you.** `filecoin login` makes a session key on your machine. You approve it in the [Filecoin Console](https://pay.filecoin.cloud/console) from your wallet.
 * **The key can't move funds.** It can store and delete data. You fund storage yourself, from your wallet.
-* **The key stays on your machine.** `filecoin` saves it in a config file that only you can read. `filecoin logout` deletes it from your machine, but the key stays approved until it expires or you revoke it on the Pay Console's [Session keys page](https://pay.filecoin.cloud/console/session-keys).
+* **The key stays on your machine.** `filecoin` saves it in a config file that only you can read. `filecoin logout` deletes it from your machine, but the key stays approved until it expires or you revoke it on the Filecoin Console's [Session keys page](https://pay.filecoin.cloud/console/session-keys).
 * **Two copies, two providers.** Each `put` stores two copies with two storage providers. If no second provider can take it, the `put` still succeeds with one copy.
 
 ## What you can do
@@ -60,7 +60,7 @@ See [Agents](../../core-concepts/filecoin-for-agents.md) to connect an agent.
 | `FILECOIN_SESSION_KEY`, `FILECOIN_ROOT_ADDRESS` | Use a session key and wallet address instead of `filecoin login`, for CI and cloud agents |
 | `FILECOIN_RPC_URL` | Use your own RPC endpoint |
 
-`filecoin doctor` shows which settings are in use and where each one came from. The [Filecoin CLI reference](../../reference/filecoin-cli.md) lists the rest, such as the config folder and the Pay Console and API addresses.
+`filecoin doctor` shows which settings are in use and where each one came from. The [Filecoin CLI reference](../../reference/filecoin-cli.md) lists the rest, such as the config folder and the Filecoin Console and API addresses.
 
 ## Reference
 

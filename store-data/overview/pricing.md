@@ -1,13 +1,13 @@
 ---
 description: >-
-  Filecoin Cloud warm storage costs $2.50 per TiB per month per copy plus
-  $0.12 per data set per month, paid in USDFC; small one-time fees cover each
+  Filecoin warm storage costs $5 per TiB per month with the default two copies
+  ($2.50 per copy) plus $0.12 per data set per month, paid in USDFC; small one-time fees cover each
   onchain operation.
 ---
 
 # Pricing
 
-**Warm storage on Filecoin Cloud costs $2.50 per TiB per month for each copy of your data, plus $0.12 per month for each data set.** You pay in USDFC from your deposit. On top of that, each step that writes to the blockchain, such as creating a data set or adding files, has a small one-time fee that pays back the provider's transaction cost.
+**With the default two copies, warm storage costs $5 per TiB per month, plus $0.12 a month for each data set (one per copy).** That's $2.50 per TiB per month for each copy, paid in USDFC from your deposit. Small one-time fees cover each step that writes to the blockchain, such as creating a data set or adding files, and pay back the provider's transaction cost.
 
 ## Warm storage rates
 
@@ -61,6 +61,8 @@ Your deposit isn't spent all at once. It must always cover 30 days of storage at
 ## Archival storage pricing
 
 Archival storage has one price per TiB per month, for a term of at least 6 months. Retrieval is charged per TiB, with one free full retrieval of your dataset a year. Proofs are always free. See the [FCSS client app](https://clients.fcss.fidl.tech/#pricing) for current prices.
+
+Storing a large dataset or need a contract? [Schedule a call](https://filecoin.io) with our team.
 
 ## Learn more
 

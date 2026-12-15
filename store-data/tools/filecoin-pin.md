@@ -1,6 +1,6 @@
 ---
 description: >-
-  Filecoin Pin keeps IPFS content pinned on Filecoin Cloud storage providers
+  Filecoin Pin keeps IPFS content pinned with Filecoin warm storage providers
   that prove they hold it, so your CIDs stay the same and keep working with
   IPFS tools and gateways.
 ---
@@ -13,6 +13,8 @@ description: >-
 
 * **People moving from another pinning service,** such as Storacha or Pinata, who want their IPFS content kept and reachable.
 * **Developers building on IPFS** who need storage that is proven, not just promised.
+
+**Moving an existing pinning account?** [Migrate pinned data with ipfs2foc](../../guides/migrate-pinned-data-with-ipfs2foc.md) copies your pins and keeps their CIDs. For archives over 500 GB, [schedule a call](https://filecoin.io) and we'll help you plan the migration. To compare costs with your pinning service, see [IPFS on Filecoin](https://filecoin.cloud/ipfs2filecoin).
 
 ## What you get
 
@@ -35,8 +37,10 @@ For how Filecoin and IPFS fit together, see [Filecoin and IPFS](../../core-conce
 You need:
 
 * **A wallet on Filecoin.** MetaMask is the easiest. See [Wallets](../../protocol/fil/wallets.md).
+The quickest way to fund storage is the [Filecoin Console](https://pay.filecoin.cloud/console), which takes USDC.
+
 * **FIL** in the wallet, to pay transaction fees.
-* **USDFC** in the wallet, to pay for storage. USDFC is the stablecoin Filecoin Cloud uses. The easiest way to get some is to [swap FIL for USDFC on Sushi](https://www.sushi.com/filecoin/swap?token0=NATIVE&token1=0x80b98d3aa09ffff255c3ba4a241111ff1262f045).
+* **USDFC** in the wallet, to pay for storage. USDFC is the stablecoin used for storage. The easiest way to get some is to [swap FIL for USDFC on Sushi](https://www.sushi.com/filecoin/swap?token0=NATIVE&token1=0x80b98d3aa09ffff255c3ba4a241111ff1262f045).
 * **Node.js 24 or newer.** Install it from [nodejs.org](https://nodejs.org/) or with your package manager.
 
 Filecoin Pin uses mainnet unless you choose another network, so storage costs real USDFC.
@@ -64,7 +68,7 @@ Run:
 filecoin-pin login
 ```
 
-It opens the [Filecoin Pay Console](https://pay.filecoin.cloud/console), where you approve a session key for this machine from your wallet. The key can store data but can't move funds. `filecoin-pin logout` deletes it from this machine.
+It opens the [Filecoin Console](https://pay.filecoin.cloud/console), where you approve a session key for this machine from your wallet. The key can store data but can't move funds. `filecoin-pin logout` deletes it from this machine.
 {% endtab %}
 
 {% tab title="Private key" %}
@@ -116,7 +120,7 @@ Filecoin Pin uses [Filecoin Pay](https://github.com/FilOzone/filecoin-pay) to ma
 1. Authorize the Warm Storage service contract to spend USDFC on your behalf.
 2. Deposit USDFC into Filecoin Pay so storage providers can be paid.
 
-To do both steps from the CLI, sign in with your private key and run the command below. If you signed in with a session key, which can't move funds, fund your account in the Pay Console instead. See [Fund storage](../warm-storage/fund-storage.md).
+To do both steps from the CLI, sign in with your private key and run the command below. If you signed in with a session key, which can't move funds, fund your account in the Console instead. See [Fund storage](../warm-storage/fund-storage.md).
 
 ```sh
 filecoin-pin payments setup
@@ -134,7 +138,7 @@ The CLI walks you through these stages:
 3. **Choose a deposit amount.** The CLI asks **"Would you like to deposit USDFC to enable storage?"** Answer **Yes**. It then shows example monthly costs for common storage amounts (100 GiB, 1 TiB, 10 TiB). When it asks **"How much USDFC would you like to deposit?"**, enter an amount. A first deposit of `10.0` USDFC is a reasonable start.
 
    {% hint style="info" %}
-   **Coming from Storacha?** Refer to the email we sent you for the USDFC amount we recommend for your dataset size.
+   **Not sure how much to deposit?** Run `filecoin-pin payments setup` and use the example costs it shows for your dataset size.
    {% endhint %}
 
 4. **Confirm the deposit.** The CLI submits the deposit onchain and shows the transaction hash and your new storage capacity.

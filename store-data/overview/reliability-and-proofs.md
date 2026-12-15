@@ -1,6 +1,6 @@
 ---
 description: >-
-  Every Filecoin Cloud provider proves it still holds your data each proving
+  Every Filecoin warm storage provider proves it still holds your data each proving
   period; a missed proof is recorded onchain, earns that provider nothing for
   that period, and your second copy keeps the data available.
 ---
@@ -44,6 +44,6 @@ Proofs protect you from providers losing your data. They don't protect you from 
 ## Learn more
 
 * [Proof of Data Possession](../../core-concepts/proof-of-data-possession.md): how the proofs work.
-* [How it works](how-it-works.md): where proofs fit in Filecoin Cloud.
+* [How it works](how-it-works.md): where proofs fit in Filecoin warm storage.
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/overview/reliability-and-proofs)

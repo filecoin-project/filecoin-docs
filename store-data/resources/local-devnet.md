@@ -1,12 +1,12 @@
 ---
 description: >-
-  Run Filecoin Cloud locally with foc-devnet and point the Filecoin SDK at it
+  Run Filecoin warm storage locally with foc-devnet and point the Filecoin SDK at it
   with the chain, RPC, and funded account from devnet-info.json.
 ---
 
 # Local devnet
 
-**Use a local devnet to test your app against Filecoin Cloud without spending real tokens.** Start one with foc-devnet, then point the Filecoin SDK at it.
+**Use a local devnet to test your app against Filecoin warm storage without spending real tokens.** Start one with foc-devnet, then point the Filecoin SDK at it.
 
 ## Networks
 
@@ -18,7 +18,7 @@ description: >-
 
 ## Start a local network
 
-[foc-devnet](https://github.com/FilOzone/foc-devnet) runs a complete Filecoin network on your machine, with all the Filecoin Cloud contracts deployed. Follow its README to start it. It writes the RPC URL, contract addresses, and funded test accounts to `~/.foc-devnet/state/latest/devnet-info.json`.
+[foc-devnet](https://github.com/FilOzone/foc-devnet) runs a complete Filecoin network on your machine, with all the Filecoin warm storage contracts deployed. Follow its README to start it. It writes the RPC URL, contract addresses, and funded test accounts to `~/.foc-devnet/state/latest/devnet-info.json`.
 
 ## Connect the SDK
 
