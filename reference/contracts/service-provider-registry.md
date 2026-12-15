@@ -11,7 +11,7 @@ Being registered isn't the same as being approved. FWSS keeps the **approved** l
 
 Registering costs a one-time fee of exactly 5 FIL, sent with `registerProvider`. The fee is burned.
 
-This registry is for warm storage. Archival storage (FCSS) providers register in the PoRep Market's own SP registry instead. See [PoRep Market contracts](porep-market.md).
+This registry is for warm storage. Archival storage providers register in the PoRep Market's own SP registry instead. See [PoRep Market contracts](porep-market.md).
 
 Source: [FilOzone/filecoin-services](https://github.com/FilOzone/filecoin-services). Addresses: [Contract addresses](addresses.md).
 
