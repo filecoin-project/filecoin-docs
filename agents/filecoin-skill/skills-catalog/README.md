@@ -20,7 +20,6 @@ description: >-
 | [`session-share`](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/session-share) | Skill | Saves an agent session as an encrypted handoff, shares it, and restores it in another agent. | `npx skills add filecoin-project/filecoin-skills --skill session-share` | Preview |
 | [`filecoin-pdp-agent`](https://github.com/filecoin-project/filecoin-skills/tree/main/skills/filecoin-pdp-agent) | Skill | Deploys and runs a Curio PDP storage provider, with health and earnings checks, recovery, and upgrades. | `npx skills add filecoin-project/filecoin-skills --skill filecoin-pdp-agent` | Preview |
 | [Filecoin MCP server](../../mcp-server.md) | MCP server | Looks up providers, data sets, files, and payments | `https://mcp.filecoin.io` | Prototype |
-| [FIL Builders CLI (`foc-cli`)](https://github.com/FIL-Builders/foc-cli) | Skill and MCP server | Uploads, downloads, and pays for storage. Built by FIL Builders | `npx skills add FIL-Builders/foc-cli` | Community |
 
 To install any of these skills for your user instead of the current project, add `-g` to the install command above (for example, `npx skills add filecoin-project/filecoin-skills --skill publish -g`). This is the generic skills installer's flag. The `filecoin` CLI's own installer, covered on the Filecoin Skill page, works differently: `filecoin skills install` uses `--scope global` for the same thing.
 
