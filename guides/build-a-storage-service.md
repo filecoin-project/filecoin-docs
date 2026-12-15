@@ -1,11 +1,11 @@
 ---
 description: >-
-  What a storage service needs, and how to build its storage backend on Filecoin Cloud with the Filecoin SDK. Use it to store your customers' files. To bill customers onchain, see Charge your customers with Filecoin Pay.
+  What a storage service needs, and how to build its storage backend on Filecoin warm storage with the Filecoin SDK. Use it to store your customers' files. To bill customers onchain, see Charge your customers with Filecoin Pay.
 ---
 
 # Build a storage service
 
-**A storage service is more than storage: it needs accounts, billing, a frontend, support, and monitoring around it.** This guide lists those parts, then covers one of them in depth: the storage backend, which stores your customers' files on Filecoin Cloud with the Filecoin SDK.
+**Build your storage service on Filecoin warm storage: verifiable storage across independent providers, priced per TiB and paid as you use it, without running storage hardware.** [Fil One](https://fil.one)'s S3-compatible service is one example built this way. This guide covers the storage backend, which stores your customers' files with the Filecoin SDK. The table below lists the other parts your service needs.
 
 {% hint style="info" %}
 **Which guide do I need?** To store your customers' files, stay on this page. To bill your customers onchain with your own contract, and take a commission, use [Charge your customers with Filecoin Pay](charge-your-customers-with-filecoin-pay.md). The two work together.
@@ -15,7 +15,7 @@ description: >-
 
 {% code overflow="wrap" %}
 ```text
-Help me build the storage backend for my storage service on Filecoin Cloud by following this page:
+Help me build the storage backend for my storage service on Filecoin warm storage by following this page:
 https://docs.filecoin.io/guides/build-a-storage-service.md
 
 1. Use the Calibration testnet until I tell you to use mainnet.
@@ -30,12 +30,12 @@ https://docs.filecoin.io/guides/build-a-storage-service.md
 
 * Node.js 24 or newer
 * A backend service that can run TypeScript or JavaScript
-* A wallet with FIL for transaction fees and USDFC for storage. See [Networks and tokens](#networks-and-tokens)
+* A Filecoin Console account with funds. Create one with email, Google or your own wallet, and pay by card, USDC or USDFC. See [Networks and tokens](#networks-and-tokens) and the [Quickstart](../getting-started/quickstart.md)
 {% endhint %}
 
 ## What a storage service needs
 
-Plan these parts before you build. Filecoin Cloud is the storage layer; you build or choose the rest:
+Plan these parts before you build. Filecoin warm storage is the storage layer; you build or choose the rest:
 
 | Part | What it covers | Examples |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ How the parts connect: a customer uploads a file in your frontend. The frontend 
 
 ## Choose a billing model
 
-Decide who pays Filecoin Cloud: you or each customer.
+Decide who pays for Filecoin warm storage: you or each customer.
 
 |  | You pay | Each customer pays |
 | --- | --- | --- |
@@ -66,7 +66,8 @@ The Filecoin SDK works on mainnet and the Calibration testnet. Choose one when y
 | Network | FIL, for transaction fees | USDFC, for storage |
 | --- | --- | --- |
 | Calibration testnet | Free from the [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) | Free from the [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc) |
-| Mainnet | Buy on an exchange, or bridge with [Squid Router](https://app.squidrouter.com) | Swap with [Squid Router](https://app.squidrouter.com), or mint on [usdfc.net](https://app.usdfc.net) |
+
+**Mainnet:** set up and fund your account in the [Filecoin Console](https://pay.filecoin.cloud/console) with email, Google or your own wallet, and pay by USDC or USDFC. See the [Quickstart](../getting-started/quickstart.md). Already hold FIL and USDFC? You can deposit them directly.
 
 ## Fund your account
 
@@ -111,10 +112,12 @@ Save each upload's PieceCID, data set IDs, and the customer it belongs to. You n
 
 For other errors, see [Errors and troubleshooting](../store-data/resources/errors-and-troubleshooting.md).
 
+Reselling or building on Filecoin storage? [Partner with us](https://filecoin.io).
+
 ## Next steps
 
 * [Charge your customers with Filecoin Pay](charge-your-customers-with-filecoin-pay.md)
 * [Select providers by region](select-providers-by-region.md)
-* [Fil One](https://docs.filone.com): an S3-compatible object storage service that stores data on Filecoin, as an example of a storage service built on the network
+* [Fil One](https://fil.one) ([docs](https://docs.filone.com)): an S3-compatible object storage service that stores data on Filecoin, as an example of a storage service built on the network
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/build-a-storage-service)

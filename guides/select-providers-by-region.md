@@ -5,7 +5,7 @@ description: >-
 
 # Select providers by region
 
-**By default, providers are picked for you. To keep copies in a region, list providers with their location and upload to the ones you choose.**
+**Choose where your copies are stored by picking providers in the countries or regions you need.** Each provider states its own location, so check it before you rely on it for a residency requirement. By default, providers are picked for you. To keep copies in a region, list providers with their location and upload to the ones you choose.
 
 **Using an AI agent?** Copy this prompt into it:
 
@@ -25,7 +25,7 @@ https://docs.filecoin.io/guides/select-providers-by-region.md
 **Requirements**
 
 * Node.js 24 or newer
-* A wallet with FIL for transaction fees and USDFC for storage. See [Networks and tokens](#networks-and-tokens)
+* A Filecoin Console account with funds. Create one with email, Google or your own wallet, and pay by card, USDC or USDFC. See [Networks and tokens](#networks-and-tokens) and the [Quickstart](../getting-started/quickstart.md)
 {% endhint %}
 
 ## Networks and tokens
@@ -35,7 +35,8 @@ Filecoin Pin uses mainnet by default. To test, add `--network calibration` to `f
 | Network | FIL, for transaction fees | USDFC, for storage |
 | --- | --- | --- |
 | Calibration testnet | Free from the [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) | Free from the [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc) |
-| Mainnet | Buy on an exchange, or bridge with [Squid Router](https://app.squidrouter.com) | Swap with [Squid Router](https://app.squidrouter.com), or mint on [usdfc.net](https://app.usdfc.net) |
+
+**Mainnet:** set up and fund your account in the [Filecoin Console](https://pay.filecoin.cloud/console) with email, Google or your own wallet, and pay by USDC or USDFC. See the [Quickstart](../getting-started/quickstart.md). Already hold FIL and USDFC? You can deposit them directly.
 
 ## Install and log in
 
@@ -50,7 +51,7 @@ filecoin-pin login
 
 Storage is paid from a USDFC deposit in Filecoin Pay. About 5 USDFC is enough to start.
 
-In the [Filecoin Pay Console](https://pay.filecoin.cloud/console), use **Add Service** to approve Warm Storage and deposit USDFC in one transaction. Check your balance at any time:
+In the [Filecoin Console](https://pay.filecoin.cloud/console), use **Add Service** to approve Filecoin Warm Storage and deposit USDFC in one transaction. Check your balance at any time:
 
 ```sh
 filecoin-pin payments status

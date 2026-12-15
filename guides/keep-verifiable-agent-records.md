@@ -25,7 +25,7 @@ https://docs.filecoin.io/guides/keep-verifiable-agent-records.md
 **Requirements**
 
 * Node.js 24 or newer
-* A wallet on mainnet with FIL for transaction fees and USDFC for storage. See [Networks and tokens](#networks-and-tokens)
+* A Filecoin Console account with funds. Create one with email, Google or your own wallet, and pay by card, USDC or USDFC. See [Networks and tokens](#networks-and-tokens) and the [Quickstart](../getting-started/quickstart.md)
 * An agent that can run shell commands, such as Claude Code or Codex
 {% endhint %}
 
@@ -33,9 +33,7 @@ https://docs.filecoin.io/guides/keep-verifiable-agent-records.md
 
 The `publish` skill runs on mainnet only. It has no testnet mode.
 
-| Network | FIL, for transaction fees | USDFC, for storage |
-| --- | --- | --- |
-| Mainnet | Buy on an exchange, or bridge with [Squid Router](https://app.squidrouter.com) | Swap with [Squid Router](https://app.squidrouter.com), or mint on [usdfc.net](https://app.usdfc.net) |
+**Mainnet:** set up and fund your account in the [Filecoin Console](https://pay.filecoin.cloud/console) with email, Google or your own wallet, and pay by USDC or USDFC. See the [Quickstart](../getting-started/quickstart.md). Already hold FIL and USDFC? You can deposit them directly.
 
 ## Install and log in
 
@@ -51,7 +49,7 @@ filecoin-pin login
 
 Storage is paid from a USDFC deposit in Filecoin Pay. About 5 USDFC is enough to start.
 
-In the [Filecoin Pay Console](https://pay.filecoin.cloud/console), use **Add Service** to approve Warm Storage and deposit USDFC in one transaction. Check your balance at any time:
+In the [Filecoin Console](https://pay.filecoin.cloud/console), use **Add Service** to approve Filecoin Warm Storage and deposit USDFC in one transaction. Check your balance at any time:
 
 ```sh
 filecoin-pin payments status

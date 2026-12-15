@@ -40,7 +40,8 @@ Build and test on the Calibration testnet, then deploy to mainnet. Calibration i
 | Network | FIL, for transaction fees | USDFC, for storage |
 | --- | --- | --- |
 | Calibration testnet | Free from the [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) | Free from the [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc) |
-| Mainnet | Buy on an exchange, or bridge with [Squid Router](https://app.squidrouter.com) | Swap with [Squid Router](https://app.squidrouter.com), or mint on [usdfc.net](https://app.usdfc.net) |
+
+**Mainnet:** set up and fund your account in the [Filecoin Console](https://pay.filecoin.cloud/console) with email, Google or your own wallet, and pay by USDC or USDFC. See the [Quickstart](../getting-started/quickstart.md). Already hold FIL and USDFC? You can deposit them directly.
 
 ## How the money moves
 
@@ -115,6 +116,8 @@ Look up the customer's wallet in [Filecoin Pay Explorer](https://pay.filecoin.cl
 | The customer's account runs short | The customer deposits more. Payments stop when the lockup runs out |
 
 For every function and emergency case, see the [Filecoin Pay integration guide](https://github.com/FilOzone/filecoin-pay/blob/main/docs/integration.md).
+
+Reselling or building on Filecoin storage? [Partner with us](https://filecoin.io).
 
 ## Next steps
 

@@ -6,9 +6,9 @@ description: >-
 
 # Guides
 
-**Step-by-step guides for common things you build with Filecoin Cloud.** Each guide lists what you need, the steps, and how to fix common problems.
+**Each guide takes one job from filecoin.io, such as giving an agent memory, hosting a website or moving off an IPFS pinning service, from install to stored data you can check.** Everything you store gets a CID you can verify and take to another provider, and providers prove regularly that they still hold it.
 
-New to Filecoin Cloud? Start with the [Quickstart](../getting-started/quickstart.md).
+New here? Create your account in the [Filecoin Console](https://pay.filecoin.cloud/console), then follow the [Quickstart](../getting-started/quickstart.md).
 
 ## AI and agents
 
@@ -38,7 +38,7 @@ New to Filecoin Cloud? Start with the [Quickstart](../getting-started/quickstart
 
 | Guide | What you'll do |
 | --- | --- |
-| [Build a storage service](build-a-storage-service.md) | What a storage service needs, and how to build its storage backend on Filecoin Cloud with the Filecoin SDK. |
+| [Build a storage service](build-a-storage-service.md) | What a storage service needs, and how to build its storage backend on Filecoin warm storage with the Filecoin SDK. |
 | [Charge your customers with Filecoin Pay](charge-your-customers-with-filecoin-pay.md) | Bill your customers onchain with Filecoin Pay: they deposit and approve your service, your contract opens a payment rail, and you can take a commission. |
 | [Select providers by region](select-providers-by-region.md) | Find storage providers by the location they list and store your copies only with them, using the Filecoin Pin CLI or the Filecoin SDK. |
 
@@ -47,6 +47,8 @@ New to Filecoin Cloud? Start with the [Quickstart](../getting-started/quickstart
 | Guide | What you'll do |
 | --- | --- |
 | [Keep immutable, auditable records](keep-immutable-auditable-records.md) | Store company records on Filecoin so you can later prove they haven't changed and are still stored, with an onchain trail of proofs and payments. |
-| [Archive large datasets](archive-large-datasets.md) | Archive a dataset of 1 TiB or more with the Filecoin Cold Storage Service: choose your terms, store, monitor, and retrieve. |
+| [Archive large datasets](archive-large-datasets.md) | Archive a dataset of 1 TiB or more with Filecoin archival storage: choose your terms, store, monitor, and retrieve. |
+
+Don't see your use case? [Schedule a call](https://filecoin.io).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides)
