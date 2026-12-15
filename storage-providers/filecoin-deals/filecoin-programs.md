@@ -6,7 +6,7 @@ description: >-
 
 # Filecoin programs and tools
 
-Although it is possible to find your own data storage customers with valuable datasets they want to store, there are also programs and platforms that make it easier for storage providers to receive client data. Filecoin Plus and verified deals ended with the Solstice upgrade in October 2026 (see [Verified deals](verified-deals.md)), so programs listed here that were built around verified deals may have changed or closed. Today, the Filecoin Cold Storage Service matches archival client datasets to providers: see [Provide archival storage](../../provide-storage/provide-archival-storage.md).
+Although it is possible to find your own data storage customers with valuable datasets they want to store, there are also programs and platforms that make it easier for storage providers to receive client data. Filecoin Plus and verified deals ended with the Solstice upgrade in October 2026 (see [Verified deals](verified-deals.md)), so programs listed here that were built around verified deals may have changed or closed. Today, Filecoin archival storage matches client datasets to providers: see [Provide archival storage](../../provide-storage/provide-archival-storage.md).
 
 ## [Web3.storage](https://web3.storage/)
 

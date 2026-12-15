@@ -30,7 +30,7 @@ It takes more variables than the cost vs. the income. In summary, the factors th
 
 *   **Client deals:**
 
-    How much of your total sealed capacity will hold paying client data, such as archival storage (FCSS) deals? Since the Solstice upgrade (October 2026), every new sector gets the same 10x storage power with or without client data, so client deals add storage fees on top of block rewards rather than extra power. See [Verified deals](verified-deals.md).
+    How much of your total sealed capacity will hold paying client data, such as archival storage deals? Since the Solstice upgrade (October 2026), every new sector gets the same 10x storage power with or without client data, so client deals add storage fees on top of block rewards rather than extra power. See [Verified deals](verified-deals.md).
 *   **Committed Capacity:**
 
     How much of your total sealed capacity will be just committed capacity (CC) sectors (sometimes also called pledged capacity)? They earn block rewards but no storage fees. Relying solely on them to generate income is challenging, especially when the price of FIL is low, and part of each block reward now goes to services that bring paying clients.

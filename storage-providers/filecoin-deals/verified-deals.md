@@ -21,6 +21,6 @@ Before Solstice, a client whose use case was approved by Filecoin Plus allocator
 
 ## What this means for storage providers
 
-You no longer need verified clients to earn the 10x multiplier. Client deals still matter for revenue: clients pay storage fees through the Filecoin Cold Storage Service (archival storage) and the Filecoin Warm Storage Service. See [How storage providers earn](../../provide-storage/how-storage-providers-earn.md).
+You no longer need verified clients to earn the 10x multiplier. Client deals still matter for revenue: clients pay storage fees through Filecoin archival storage and the Filecoin Warm Storage Service. See [How storage providers earn](../../provide-storage/how-storage-providers-earn.md).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/storage-providers/filecoin-deals/verified-deals)
