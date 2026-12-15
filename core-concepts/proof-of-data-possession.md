@@ -39,13 +39,11 @@ An [epoch](../reference/glossary.md#epoch) is 30 seconds. If the provider doesn'
 
 ## PDP and PoRep
 
-Filecoin has two kinds of storage proof:
-
-| Compared | PDP | [PoRep](../reference/glossary.md#proof-of-replication-porep) |
+| Compared | PDP | [PoRep](../reference/glossary.md#proof-of-replication-porep) and [WindowPoSt](../protocol/economics/storage-proving.md#windowpost) |
 | --- | --- | --- |
 | Used for | Warm storage | Archival storage and consensus mining |
 | How the data is kept | As uploaded, ready to download | Encoded into a unique copy first ([sealed](../reference/glossary.md#seal)), which takes longer to read back |
-| How often it's proven | Every proving period | Every 24 hours |
+| How often it's proven | Every proving period | PoRep once at sealing, then WindowPoSt every 24 hours |
 
 For how providers earn with each, see [How storage providers earn](../provide-storage/how-storage-providers-earn.md).
 

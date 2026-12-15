@@ -43,8 +43,7 @@ Archival storage seals client data into 32 GiB sectors and proves each one every
 
 If something goes wrong:
 
-* **Fault fee:** for each day a sector misses its proof.
-* **Sector penalty:** for a missed proof you didn't report in time.
+* **Fault fee:** after a missed WindowPoSt, you pay a daily fee if the sector is still faulty at its next deadline.
 * **Termination fee:** when a sector ends early.
 
 Before your first reward arrives, you pay all of this yourself. Keep a FIL buffer in your miner, and don't withdraw it all.

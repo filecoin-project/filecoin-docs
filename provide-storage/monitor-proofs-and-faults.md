@@ -6,10 +6,10 @@ description: >-
 
 # Monitor proofs and faults
 
-**Proofs run on a fixed schedule. A down machine, failed disk or empty wallet means missed proofs, and missed proofs cost you money.** There are two kinds of proofs:
+**Proofs run on a fixed schedule. A down machine, failed disk or empty wallet means missed proofs, and missed proofs cost you money.**
 
 * **PDP proofs** for warm storage. They show you still hold each client's data.
-* **PoRep proofs** for sealed storage (archival storage). Each sealed sector is proven once a day (WindowPoSt).
+* **WindowPoSt** for sealed storage (archival storage). You prove each sector once at sealing with PoRep, then daily with WindowPoSt.
 
 ## What to watch
 
@@ -26,7 +26,7 @@ description: >-
 
 **PDP proofs:** the dashboard's **PDP Overview** page shows proofs passing, income, wallet balance and alerts.
 
-**PoRep proofs:** the dashboard shows proof status for each of the 48 daily windows and the sealing pipeline. From the command line:
+**WindowPoSt:** the dashboard shows proof status for each of the 48 daily windows and the sealing pipeline. From the command line:
 
 ```sh
 sptool --actor <minerID> proving info        # current proving period
@@ -49,8 +49,7 @@ Send alerts to PagerDuty, Prometheus Alertmanager or a Slack webhook. See [Alert
 
 **Sealed sectors:**
 
-* **Fault fee:** charged for each day a sector misses its proof.
-* **Sector penalty:** charged if the fault wasn't reported before the proof was due.
+* **Fault fee:** after a missed WindowPoSt, you pay a daily fee if the sector is still faulty at its next deadline.
 * **Termination fee:** charged if a sector ends early.
 
 Curio checks faulty sectors at each deadline. Once a sector can be proven again, Curio reports it as recovered for you.

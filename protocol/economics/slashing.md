@@ -1,7 +1,7 @@
 ---
 description: >-
-  Filecoin slashing and fault fees: what triggers a penalty, how much it costs,
-  and the exceptions that protect honest providers.
+  What triggers slashing on Filecoin, how much a fault costs, and when fault
+  fees stop.
 ---
 
 # Slashing
@@ -12,12 +12,11 @@ For how proofs work, see [Storage proving](storage-proving.md). If you run a pro
 
 ## Storage fault penalties
 
-A sector becomes _faulty_ when its provider misses a WindowPoSt. A faulty sector loses its storage power, which lowers the provider's chance of winning block rewards. The provider also pays:
+A sector becomes _faulty_ when its provider misses a WindowPoSt. It loses its storage power immediately, which lowers the provider's chance of winning block rewards.
 
 | Penalty | When it applies |
 | --- | --- |
-| Fault fee | For each day a sector stays faulty. It equals 3.51 days of the sector's expected block rewards. |
-| Sector penalty | When a sector fails a WindowPoSt without having been declared faulty in advance. It is paid first, and fault fees follow. |
+| Fault fee | For each day a sector stays faulty. The fee is based on 3.51 days of the sector's expected block rewards. |
 | Termination fee | When a sector is terminated, whether the provider ends it or the network does. The network terminates a sector that has been faulty for 42 days in a row. |
 
 Penalty payments are burned: they go to the burn account `f099`. A fee that a provider can't pay right away becomes _fee debt_, which is paid from its block rewards as they become available.
@@ -26,13 +25,11 @@ Penalty payments are burned: they go to the burn account `f099`. A fee that a pr
 
 A provider that commits a consensus fault, meaning it acts maliciously against the network's consensus, is slashed. This is a separate penalty from the storage fault penalties above.
 
-## Exceptions for honest providers
+## Missed proofs and recovery
 
-Providers sometimes miss a WindowPoSt because of downtime or a bug. To keep the network welcoming to smaller providers, [FIP-0002](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0002.md) gives these exceptions:
+If a missed WindowPoSt causes a new fault, [FIP-0002](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0002.md) gives the provider until the sector's next daily deadline to recover before fault fees start.
 
-* A provider with a history of acting honestly pays no penalty in the current proving period for a sector that newly faults on a missed WindowPoSt.
-* There are no fees if the sector is recovered in a later proving period.
-* Fault fees apply only to sectors that were already faulty in a previous proving period or are marked for recovery. They are never charged for the current proving period.
+Once the provider declares recovery and submits a valid WindowPoSt, the sector regains its power. Fault fees stop, but earlier charges still apply.
 
 ## Next steps
 

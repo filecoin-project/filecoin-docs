@@ -28,7 +28,12 @@ await SessionKey.loginSync(rootClient, { address: sessionKey.address })
 await sessionKey.syncExpirations()
 
 // 3. Use it
-const synapse = Synapse.create({ account: rootAccount, chain: calibration, sessionKey })
+const synapse = Synapse.create({
+  account: rootAccount,
+  chain: calibration,
+  source: "my-app",
+  sessionKey,
+})
 ```
 
 ## Permissions
