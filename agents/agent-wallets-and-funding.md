@@ -12,7 +12,7 @@ description: >-
 
 | You | Your agent |
 | --- | --- |
-| Keep the wallet, FIL, and USDFC | Holds a session key |
+| Own the account and its funds | Holds a session key |
 | Approve and revoke the agent's key | Stores, lists, and deletes files. With the right permission, it can also end a data set |
 | Deposit funds | Sends you a link when it needs funds |
 
@@ -21,7 +21,7 @@ description: >-
 ## Approve the agent's key
 
 1. The agent runs `filecoin login` and sends you an approval link.
-2. Open the link, connect your wallet, and approve the key on the [Filecoin Pay Console](https://pay.filecoin.cloud/console). By default, `filecoin login` asks for the `createDataSet`, `addPieces` and `schedulePieceRemovals` permissions for 30 days. You can change the permissions and the expiry on the page before you approve.
+2. Open the link, connect your wallet, and approve the key on the [Filecoin Console](https://pay.filecoin.cloud/console). By default, `filecoin login` asks for the `createDataSet`, `addPieces` and `schedulePieceRemovals` permissions for 30 days. You can change the permissions and the expiry on the page before you approve.
 3. The agent runs `filecoin login --check` to confirm. Once approved, it reports `Logged in on <network> as <your wallet> with <permissions>`.
 4. If the account has no funds, the agent sends you a funding link. Open it to deposit USDFC and, the first time, approve the Warm Storage service. Each is its own wallet transaction.
 
@@ -33,11 +33,11 @@ You make the deposit, not the agent. See [Fund storage](../store-data/warm-stora
 
 ## Stop the agent
 
-Revoke its key on the Filecoin Pay Console's [Session keys page](https://pay.filecoin.cloud/console/session-keys). After that, the agent can't store anything. `filecoin logout` only removes the key from the agent's machine; the key stays approved until it expires or you revoke it.
+Revoke its key on the Filecoin Console's [Session keys page](https://pay.filecoin.cloud/console/session-keys). After that, the agent can't store anything. `filecoin logout` only removes the key from the agent's machine; the key stays approved until it expires or you revoke it.
 
-## Filecoin Pay Console
+## Filecoin Console
 
-The Filecoin CLI and Filecoin Pin both send you to the [Filecoin Pay Console](https://pay.filecoin.cloud/console), including the [`publish` skill](filecoin-skill/skills-catalog/publish.md), which uses Filecoin Pin. In the console, you:
+The Filecoin CLI and Filecoin Pin both send you to the [Filecoin Console](https://pay.filecoin.cloud/console), including the [`publish` skill](filecoin-skill/skills-catalog/publish.md), which uses Filecoin Pin. In the console, you:
 
 * Approve the session key that `filecoin-pin login` asks for
 * Approve Warm Storage and deposit USDFC in one transaction, with **Add Service**
@@ -45,7 +45,7 @@ The Filecoin CLI and Filecoin Pin both send you to the [Filecoin Pay Console](ht
 * Revoke session keys on its [Session keys page](https://pay.filecoin.cloud/console/session-keys)
 
 {% hint style="warning" %}
-**Beta.** The Filecoin Pay Console works directly with the payment contracts. Check each transaction in your wallet before you confirm it.
+**Beta.** The Filecoin Console works directly with the payment contracts. Check each transaction in your wallet before you confirm it.
 {% endhint %}
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/agent-wallets-and-funding)
