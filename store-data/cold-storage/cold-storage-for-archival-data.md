@@ -1,12 +1,12 @@
 ---
 description: >-
-  The Filecoin Cold Storage Service (FCSS) keeps large datasets, from 1 TiB,
-  for the long term.
+  Filecoin archival storage keeps backups, media archives and research datasets
+  of 1 TiB or more for years, at a lower cost than warm storage.
 ---
 
 # Archival storage
 
-**The Filecoin Cold Storage Service (FCSS) keeps large datasets, from 1 TiB, for the long term.** Each dataset is stored as sealed copies with separate storage providers, under a deal whose terms you set: how long, what price, and how quickly data must be retrievable. Providers are paid in USDFC only while they meet those terms.
+**Filecoin archival storage keeps backups, media archives and research datasets of 1 TiB or more for years, at a lower cost than warm storage.** You set the terms in an onchain deal: how long, at what price, and how quickly data must come back. Providers seal separate copies, prove every day that they still hold them, and are paid in USDFC only while they meet your terms.
 
 ## When to use it
 
@@ -34,7 +34,7 @@ Archival storage runs on Filecoin mainnet, so every step spends real FIL and USD
 You need:
 
 * A dataset of 1 TiB or more.
-* A bucket you control that can serve the pieces publicly (S3 or S3-compatible).
+* A bucket you control that can serve the pieces publicly (S3 or S3-compatible). Encrypt sensitive data before you pack it: the pieces sit in this public bucket before any private deal exists.
 * A wallet with FIL for gas and USDFC for storage.
 
 {% tabs %}

@@ -1,18 +1,18 @@
 ---
 description: >-
-  Fund Filecoin Cloud storage by depositing USDFC into Filecoin Pay and
+  Fund Filecoin warm storage by depositing USDFC into Filecoin Pay and
   approving the Warm Storage service once; you also need a little FIL for gas.
 ---
 
 # Fund storage
 
-**Before you store data, fund your account once: deposit USDFC into Filecoin Pay and approve the Warm Storage service to spend it.** Your uploads then draw from that deposit. You also need a little FIL to pay transaction fees.
+**Before you store data, add funds in the [Filecoin Console](https://pay.filecoin.cloud/console).** Sign in with email or Google, or connect a wallet you already use. You can pay by card or with USDC, and the Console turns it into USDFC in your Filecoin Pay account and adds a little FIL for transaction fees. If you already hold USDFC and FIL, you can deposit them directly instead. Your uploads then draw from that deposit.
 
 ## Before you start
 
 You need:
 
-* A wallet. Use one you already have, such as MetaMask, or sign in to the Filecoin console with Privy to start without one.
+* A wallet. Use one you already have, such as MetaMask, or sign in to the Filecoin Console with email or Google to start without one.
 * **FIL** for transaction fees (gas).
 * **USDFC** to pay for storage. USDFC is a stablecoin worth about one US dollar.
 
@@ -36,7 +36,7 @@ You don't have to work this out by hand. The CLI and SDK tell you how much to de
 Your agent never holds your wallet key, so you approve and pay yourself:
 
 1. Ask your agent to check your Filecoin account. It runs `filecoin status`.
-2. If the account needs funds, the agent gives you a funding link to the [Filecoin Pay Console](https://pay.filecoin.cloud/console), with the amount filled in.
+2. If the account needs funds, the agent gives you a funding link to the [Filecoin Console](https://pay.filecoin.cloud/console), with the amount filled in.
 3. Open the link, connect your wallet, then approve the deposit and the Warm Storage service.
 {% endtab %}
 
@@ -86,7 +86,7 @@ Keep your private key in an environment variable, never in your code.
 
 You can withdraw funds that aren't locked. Locked funds stay in your account while you store data.
 
-* **Pay Console:** connect your wallet and withdraw your available funds.
+* **Filecoin Console:** connect your wallet and withdraw your available funds.
 * **SDK:**
 
   ```ts

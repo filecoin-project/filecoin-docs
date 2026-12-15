@@ -1,16 +1,16 @@
 ---
 description: >-
-  Links you need while building on Filecoin Cloud: status page, where to get
+  Links you need while building on Filecoin warm storage: status page, where to get
   FIL and USDFC, explorers, network details, and community SDKs and tools.
 ---
 
 # Additional resources
 
-**Useful links for building on Filecoin Cloud: service status, where to get tokens, explorers, network details, and community tools.**
+**Useful links for building on Filecoin warm storage: service status, where to get tokens, explorers, network details, and community tools.**
 
 ## Service status
 
-Subscribe to the [Filecoin Cloud status page](https://status.filecoin.cloud) for planned maintenance, downtime and contract upgrades.
+Subscribe to the [Filecoin warm storage status page](https://status.filecoin.cloud) for planned maintenance, downtime and contract upgrades.
 
 ## Get tokens
 

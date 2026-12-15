@@ -1,13 +1,13 @@
 ---
 description: >-
-  Data on Filecoin Cloud is public by default and readable by anyone with its
+  Data in Filecoin warm storage is public by default and readable by anyone with its
   CID; encrypt before upload for privacy, choose providers by region for data
   location, and audit every proof and payment onchain.
 ---
 
 # Security, privacy and data location
 
-**Data you store in Filecoin Cloud warm storage is public: anyone with its ID can download it.** To keep data private, encrypt it before you upload. You can choose which providers keep your copies, and every proof and payment is recorded onchain, so you can audit them.
+**You choose which providers keep your data, you can audit every proof and payment onchain, and you control who can read it.** Warm storage is public by default: anyone with a file's ID can download it. To keep data private, encrypt it before you upload, so providers store bytes they can't read. For access-controlled storage, use a private archival storage deal or [Fil One](https://fil.one), which keeps buckets private by default and scopes access keys to a bucket.
 
 ## Who can read your data
 
@@ -18,7 +18,7 @@ If your data is sensitive, encrypt it first.
 
 ## Encrypt before you upload
 
-Encrypt files on your own machine, then upload the encrypted files. You keep the keys, and Filecoin Cloud never sees them. To read the data later, download it and decrypt it with your key.
+Encrypt files on your own machine, then upload the encrypted files. You keep the keys, and Filecoin never sees them. To read the data later, download it and decrypt it with your key.
 
 See [Encryption](encryption/README.md) and [Privacy and access control](privacy-and-access-control.md) for more on encrypting data and controlling who can access it.
 
@@ -45,14 +45,15 @@ You can delete one file or a whole data set. The provider records each deletion 
 
 | Question | Answer |
 | --- | --- |
-| Does Filecoin Cloud encrypt my data? | No. Encrypt it before you upload. |
+| Does Filecoin warm storage encrypt my data? | Not by default. Encrypt before you upload. See [Encryption](encryption/README.md). [Fil One](https://fil.one) encrypts objects at rest by default, but its storage operator holds the keys, so encrypt before you upload if you need to hold them yourself. |
 | Who can download my data? | Anyone with its ID, for warm storage. Only you, for a private archival storage deal. |
 | Can I keep data in one region? | Yes, by choosing providers in that region. |
 | Can I audit storage and payments? | Yes. Every proof and payment is onchain. |
-| What about certifications and contracts? | [Talk to sales](https://filecoin.io). |
+| What about certifications and contracts? | [Schedule a call](https://filecoin.io) with our team. |
 
 ## Next steps
 
+* [Keep immutable, auditable records](../../guides/keep-immutable-auditable-records.md): check your storage from the onchain record.
 * [Choose a storage option](../../getting-started/choose-a-storage-option.md).
 * [Enterprise developers](../../getting-started/paths/enterprise-developers.md): storing company data on Filecoin.
 * [AI developers](../../getting-started/paths/ai-developers.md): storing agent memory, datasets and model weights.

@@ -17,7 +17,7 @@ Pick a storage onramp if you want:
 * Simple billing, without managing tokens or deposits.
 * Filecoin-backed storage without running anything yourself.
 
-If you want to control providers, copies and payments yourself, use [Filecoin Cloud](../README.md) directly.
+If you want to control providers, copies and payments yourself, use [Filecoin warm storage](../README.md) directly.
 
 ## Fil One
 
@@ -25,17 +25,17 @@ Fil One is object storage that works like Amazon S3, backed by Filecoin. Point a
 
 Best for teams that want to switch from S3 without changing their code.
 
-See the [Fil One docs](https://docs.filone.com) for the endpoint, SDKs and API reference.
+Buckets are private by default, and objects are encrypted at rest. Access keys can be limited to one bucket. See the [Fil One docs](https://docs.filone.com) for the endpoint, SDKs and API reference.
 
 ## Akave
 
-Akave provides decentralized object storage and data lakes backed by Filecoin, with built-in encryption.
+Akave provides open network object storage and data lakes backed by Filecoin, with built-in encryption.
 
 See the [Akave docs](https://docs.akave.xyz/).
 
 ## Lighthouse
 
-[Lighthouse](https://lighthouse.storage/) offers permanent, decentralized storage powered by Filecoin.
+[Lighthouse](https://lighthouse.storage/) offers permanent, open network storage powered by Filecoin.
 
 ## CID Gravity
 

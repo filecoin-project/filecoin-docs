@@ -63,7 +63,7 @@ Payments to providers settle automatically. To see them, look up your wallet in 
 
 ## Get notified
 
-Subscribe to the [Filecoin Cloud status page](https://status.filecoin.cloud) for maintenance, downtime and contract upgrades.
+Subscribe to the [Filecoin warm storage status page](https://status.filecoin.cloud) for maintenance, downtime and contract upgrades.
 
 ## Next steps
 

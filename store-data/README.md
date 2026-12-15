@@ -1,13 +1,13 @@
 ---
 description: >-
-  Filecoin Cloud is a programmable storage, retrieval and payments stack on
-  Filecoin: warm storage proven with PDP, archival storage proven with PoRep, paid
-  in USDFC through Filecoin Pay.
+  Store files, datasets and media with independent providers who prove onchain
+  that they still hold them. Pay in dollars, only for storage they prove, and
+  move your data by its content ID.
 ---
 
-# Filecoin Cloud
+# Filecoin warm and archival storage
 
-**Filecoin Cloud is a storage service built on Filecoin.** Independent storage providers keep your data, and they must prove onchain, again and again, that they still have it. You pay in USDFC, a stablecoin, and providers are paid only for storage they prove.
+**Store files, datasets and media with independent storage providers who prove onchain, again and again, that they still hold them.** You pay only for storage they prove, and you can check every proof and payment yourself. This covers the warm and archival storage on filecoin.io, which you set up in the Filecoin Console. It's for developers, AI agent builders and teams with data to keep. With the default two copies, warm storage costs $5 per TiB per month plus a small fee per data set; see [Pricing](overview/pricing.md).
 
 ## What you get
 
@@ -41,7 +41,7 @@ Not sure which one you need? See [Choose a storage option](../getting-started/ch
 
 ## How it compares with traditional cloud storage
 
-|  | Traditional cloud | Filecoin Cloud |
+|  | Traditional cloud | Filecoin storage |
 | --- | --- | --- |
 | Who controls the data | The provider | You |
 | How you know it's stored | You trust the provider | Providers prove it onchain |
@@ -52,11 +52,12 @@ Not sure which one you need? See [Choose a storage option](../getting-started/ch
 
 ## Next steps
 
-* [Quickstart](../getting-started/quickstart.md): store your first file.
-* [How it works](overview/how-it-works.md): the parts of Filecoin Cloud and how they fit.
+* Create your account in the [Filecoin Console](https://pay.filecoin.cloud/console), then follow the [Quickstart](../getting-started/quickstart.md) to store your first file.
+* Storing a large dataset or need a contract? [Schedule a call](https://filecoin.io) with our team.
+* [How it works](overview/how-it-works.md): the parts of Filecoin warm storage and how they fit.
 * [Pricing](overview/pricing.md): what storage costs.
 * [Fund storage](warm-storage/fund-storage.md): set up payment before you upload.
 
-For planned maintenance and contract upgrades, subscribe to the [Filecoin Cloud status page](https://status.filecoin.cloud).
+For planned maintenance and contract upgrades, subscribe to the [Filecoin warm storage status page](https://status.filecoin.cloud).
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data)

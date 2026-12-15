@@ -1,20 +1,20 @@
 ---
 description: >-
-  Filecoin Pay is the onchain payment contract behind Filecoin Cloud: you
+  Filecoin Pay is the onchain payment contract behind Filecoin warm storage: you
   deposit tokens, approve a service, and payment rails stream funds to
   providers only while the service is delivered.
 ---
 
 # Filecoin Pay
 
-**Filecoin Pay is the onchain payment system behind Filecoin Cloud.** You deposit funds, approve a service such as Warm Storage, and Filecoin Pay pays providers over time, only while they deliver the service.
+**Filecoin Pay is the onchain payment system behind Filecoin warm storage.** You deposit funds, approve a service such as Warm Storage, and Filecoin Pay pays providers over time, only while they deliver the service.
 
 ## Why it matters to you
 
 * **You stay in control.** Your funds sit in your own Filecoin Pay account. You can top up or withdraw what isn't locked.
 * **You pay for service delivered.** Payments are tied to proofs, so providers are paid only while they keep proving.
 * **Every payment is public.** Deposits, payment streams and payouts are all onchain.
-* **Any token.** Filecoin Pay works with FIL and ERC-20 tokens. Filecoin Cloud storage uses USDFC.
+* **Any token.** Filecoin Pay works with FIL and ERC-20 tokens. Filecoin warm storage uses USDFC.
 
 ## The four parts
 

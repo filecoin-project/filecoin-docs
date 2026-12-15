@@ -1,21 +1,13 @@
 ---
 description: >-
-  Filecoin Cloud runs as onchain service contracts in three layers: a product
+  Filecoin warm storage runs as onchain service contracts in three layers: a product
   layer you call, a coordination layer that pairs proofs with payments, and the
   Filecoin protocol underneath.
 ---
 
 # How it works
 
-**Filecoin Cloud is made of small onchain programs, called smart contracts, that each do one job: run the storage rules, check proofs, or move payments.** They work together, so every step is recorded onchain and anyone can check it.
-
-## The three layers
-
-![Filecoin Cloud in three layers. Product layer: the Filecoin SDK, the Filecoin CLI, the agent plugin and Filecoin Pin, which call contracts. Coordination layer: Warm Storage, PDP Verifier, Filecoin Pay and the Provider Registry. Protocol layer: storage providers running Curio, and the Filecoin protocol. Providers send proofs to the coordination layer, which sends them payments.](assets/filecoin-cloud-layers.png)
-
-* **Product layer.** The tools you use: the Filecoin SDK, the Filecoin CLI, the agent plugin and Filecoin Pin. They turn "store this file" into the right contract calls.
-* **Coordination layer.** The contracts that keep everyone honest. The Warm Storage service sets the rules: who can store, what it costs, and what happens when a proof is missed. The PDP Verifier checks proofs. Filecoin Pay holds your deposit and pays providers. The [Service Provider Registry](../../reference/contracts/service-provider-registry.md) lists the providers you can use.
-* **Protocol layer.** The Filecoin network itself. Storage providers run Curio on the Filecoin protocol: they store your data, serve it over HTTPS, and send their proofs onchain, where the Filecoin chain records them along with every payment.
+**When you store a file, independent providers keep copies, prove regularly that they still hold them, and are paid from your deposit only while they do.** Smart contracts on Filecoin enforce each step, so anyone can check it.
 
 ## What happens when you store a file
 
@@ -24,6 +16,14 @@ description: >-
 3. **You upload.** Each provider stores the file and adds it to your data set onchain. By default the SDK stores two copies, with two providers.
 4. **Providers prove it.** In every proving period, the PDP Verifier asks each provider for a proof built from random parts of your data. A provider without the data can't answer.
 5. **Providers get paid.** While proofs pass, Filecoin Pay streams your deposit to each provider. Missed proofs cut what the provider is paid.
+
+## The three layers
+
+![Filecoin warm storage in three layers. Product layer: the Filecoin SDK, the Filecoin CLI, the agent plugin and Filecoin Pin, which call contracts. Coordination layer: Warm Storage, PDP Verifier, Filecoin Pay and the Provider Registry. Protocol layer: storage providers running Curio, and the Filecoin protocol. Providers send proofs to the coordination layer, which sends them payments.](assets/filecoin-cloud-layers.png)
+
+* **Product layer.** The tools you use: the Filecoin SDK, the Filecoin CLI, the agent plugin and Filecoin Pin. They turn "store this file" into the right contract calls.
+* **Coordination layer.** The contracts that keep everyone honest. The Warm Storage service sets the rules: who can store, what it costs, and what happens when a proof is missed. The PDP Verifier checks proofs. Filecoin Pay holds your deposit and pays providers. The [Service Provider Registry](../../reference/contracts/service-provider-registry.md) lists the providers you can use.
+* **Protocol layer.** The Filecoin network itself. Storage providers run Curio on the Filecoin protocol: they store your data, serve it over HTTPS, and send their proofs onchain, where the Filecoin chain records them along with every payment.
 
 ## Words you'll see
 

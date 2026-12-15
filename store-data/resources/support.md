@@ -1,17 +1,17 @@
 ---
 description: >-
-  Where to get help with Filecoin Cloud: check the status page and
+  Where to get help with Filecoin warm storage: check the status page and
   troubleshooting first, then ask the community, open a GitHub issue, or talk
   to sales.
 ---
 
 # Support
 
-**If something isn't working, check the status page and the troubleshooting guide first.** If you're still stuck, open an issue on GitHub. For business questions, talk to sales. You can also ask the community.
+**If something isn't working, check the status page and the troubleshooting guide first.** If you're still stuck, open an issue on GitHub. For business questions, schedule a call with our team. You can also ask the community.
 
 ## Check first
 
-1. [Filecoin Cloud status page](https://status.filecoin.cloud): is there an outage or maintenance?
+1. [Filecoin warm storage status page](https://status.filecoin.cloud): is there an outage or maintenance?
 2. [Errors and troubleshooting](errors-and-troubleshooting.md): causes and fixes for common errors.
 3. [FAQ](faq.md): short answers to common questions.
 
@@ -28,9 +28,11 @@ Open an issue in the repository for the tool you're using:
 
 Include what you ran, the network (mainnet or Calibration), and the full error.
 
-## Talk to sales
+## Talk to our team
 
-For enterprise storage, large datasets or storage platforms, [talk to sales](https://filecoin.io).
+Storing a large dataset or need a contract? [Schedule a call](https://filecoin.io) with our team.
+
+Building a storage service on Filecoin? [Partner with us](https://filecoin.io).
 
 ## Report a security issue
 

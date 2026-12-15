@@ -1,22 +1,22 @@
 ---
 description: >-
-  Short answers to common questions about storing data on Filecoin Cloud:
+  Short answers to common questions about storing data on Filecoin warm storage:
   cost, how long data is kept, copies, privacy, retrieval and verification.
 ---
 
 # FAQ
 
-**Short answers to common questions about storing data on Filecoin Cloud.**
+**Short answers to common questions about storing data on Filecoin warm storage.**
 
 ## Getting started
 
 ### What do I need to get started?
 
-A wallet, a little FIL for transaction fees, and USDFC to pay for storage. On the Calibration testnet, both tokens are free from faucets. See [Fund storage](../warm-storage/fund-storage.md).
+An account in the [Filecoin Console](https://pay.filecoin.cloud/console). You can sign in with email or Google and pay by card; the Console sets up the USDFC and the FIL for fees for you. See the [Quickstart](../../getting-started/quickstart.md). On the Calibration testnet, both tokens are free from faucets. See [Fund storage](../warm-storage/fund-storage.md).
 
 ### Which tool should I use?
 
-Use an AI agent or the Filecoin CLI to store files quickly, the Filecoin SDK to build an app, and Filecoin Pin if you already use IPFS. See [Filecoin Cloud](../README.md).
+Use an AI agent or the Filecoin CLI to store files quickly, the Filecoin SDK to build an app, and Filecoin Pin if you already use IPFS. See [Filecoin warm and archival storage](../README.md).
 
 ### Can I try it for free?
 
@@ -38,7 +38,7 @@ New uploads fail, and providers can end your storage and remove your data. Watch
 
 ### Can I pay without crypto?
 
-Yes, through a storage onramp such as Fil One. See [Storage onramps](../tools/storage-onramps.md).
+You don't need to hold crypto first. In the Filecoin Console you can pay by card. If you want S3-compatible storage billed like a regular cloud service, use Fil One. See [Storage onramps](../tools/storage-onramps.md).
 
 ## Storage
 

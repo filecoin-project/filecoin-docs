@@ -1,12 +1,12 @@
 ---
 description: >-
-  Each error you can recover from when storing data on Filecoin Cloud, with
+  Each error you can recover from when storing data on Filecoin warm storage, with
   its cause and fix, for the CLI and the SDK.
 ---
 
 # Errors and troubleshooting
 
-**This page lists the errors you are most likely to hit when storing data on Filecoin Cloud, with what causes each one and how to fix it.**
+**This page lists the errors you are most likely to hit when storing data on Filecoin warm storage, with what causes each one and how to fix it.**
 
 ## How errors look
 

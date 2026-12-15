@@ -1,6 +1,6 @@
 ---
 description: >-
-  Upload a file or folder to Filecoin Cloud warm storage and get back a
+  Upload a file or folder to Filecoin warm storage and get back a
   PieceCID and retrieval links; the CLI and the SDK store two copies on
   separate providers by default.
 ---
