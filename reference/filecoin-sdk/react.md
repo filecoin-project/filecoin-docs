@@ -11,6 +11,7 @@ description: >-
 
 ```bash
 npm install @filoz/synapse-react wagmi viem @tanstack/react-query
+npm install --save-dev type-fest  # TypeScript only
 ```
 
 You need React 18 or later, Wagmi 3.x, viem 2.x, TanStack Query 5.x, and a connected wallet. It works on Mainnet and Calibration Testnet.
@@ -45,7 +46,7 @@ export default function App() {
 
 ```tsx
 import { useAccountInfo, useDepositAndApprove } from "@filoz/synapse-react"
-import { parseUnits } from "viem"
+import { formatUnits, parseUnits } from "viem"
 import { useAccount } from "wagmi"
 
 function Balance() {
@@ -55,7 +56,7 @@ function Balance() {
 
   return (
     <div>
-      <p>Available: {account?.availableFunds.toString()} USDFC</p>
+      <p>Available: {account ? formatUnits(account.availableFunds, 18) : "—"} USDFC</p>
       <button onClick={() => deposit.mutate({ amount: parseUnits("1", 18) })}>
         Deposit 1 USDFC
       </button>

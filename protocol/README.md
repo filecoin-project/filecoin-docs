@@ -56,7 +56,7 @@ description: >-
 | --- | --- |
 | [Storage proving](economics/storage-proving.md) | How Filecoin proves storage: Proof of Replication (PoRep) once at sealing, then WindowPoSt and WinningPoSt on a schedule, and what each proof checks. |
 | [Block rewards](economics/block-rewards.md) | How block rewards work after Solstice: the consensus, service and burn streams, and how storage power wins blocks. |
-| [Slashing](economics/slashing.md) | Filecoin slashing and fault fees: what triggers a penalty, how much it costs, and the exceptions that protect honest providers. |
+| [Slashing](economics/slashing.md) | What triggers slashing on Filecoin, how much a fault costs, and when fault fees stop. |
 | [Committed capacity](economics/committed-capacity.md) | Committed capacity (CC) sectors hold no customer data but earn the same 10x power as data sectors after Solstice. Why the network needs them and what providers must keep online. |
 
 ### Manual storage deals

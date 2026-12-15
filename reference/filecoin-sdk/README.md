@@ -50,6 +50,7 @@ import { getPDPProvider } from "@filoz/synapse-core/sp-registry"
 
 // 1. Pick a provider
 const provider = await getPDPProvider(publicClient, { providerId: 1n })
+if (!provider) throw new Error("No active PDP service found. Choose another provider.")
 
 // 2. Work out the PieceCID and upload the data
 const pieceCid = await piece.calculate(data)
