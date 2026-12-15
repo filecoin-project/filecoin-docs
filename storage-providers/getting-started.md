@@ -85,7 +85,7 @@ Follow these steps:
 8. Set up a local development environment
 9. Become a storage provider
 10. Configure PoRep deal-making and retrieval services
-11. Explore verified deals and ecosystem tools
+11. Explore client programs and ecosystem tools
 
 ## Understand Filecoin economics
 
@@ -200,9 +200,9 @@ As you step into the mainnet, Curio's built-in storage market lets you accept Po
 
 [Curio storage market ->](https://docs.curiostorage.org/curio-market/storage-market)
 
-## Explore verified deals and ecosystem tools <a href="#explore-verified-deals-and-ecosystem-tools" id="explore-verified-deals-and-ecosystem-tools"></a>
+## Explore client programs and ecosystem tools <a href="#explore-verified-deals-and-ecosystem-tools" id="explore-verified-deals-and-ecosystem-tools"></a>
 
-Within the Filecoin network there are many programs and tools designed to enhance your storage provider setup. Explore the documentation to gain insights into verified deals, client programs, and other resources that can improve your operations and expand your client base.
+Within the Filecoin network there are many programs and tools designed to enhance your storage provider setup. Explore the documentation to gain insights into client programs and other resources that can improve your operations and expand your client base.
 
 [Filecoin programs ->](./filecoin-deals/filecoin-programs.md)
 

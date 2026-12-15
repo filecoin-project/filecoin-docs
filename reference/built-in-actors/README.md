@@ -109,7 +109,7 @@ The `StoragePowerActor` is responsible for keeping track of the storage power al
 
 ### VerifiedRegistryActor
 
-The `VerifiedRegistryActor` is responsible for managing Filecoin Plus clients. This actor can add a verified client to the Fil+ program, remove and reclaim expired DataCap allocations and manage claims. This actor does not interact directly with the FVM.
+The `VerifiedRegistryActor` managed Filecoin Plus clients: it could add a verified client, remove and reclaim expired DataCap allocations, and manage claims. Since the Solstice upgrade on 19 October 2026 ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), Filecoin Plus is deprecated, and this actor's state-changing methods are disabled. Existing claims remain as historical records. This actor does not interact directly with the FVM.
 
 ### SystemActor
 
