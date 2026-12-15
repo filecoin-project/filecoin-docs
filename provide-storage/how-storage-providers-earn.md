@@ -20,7 +20,7 @@ The price is set by the contract and is the same for every provider:
 
 You don't lock up any FIL. You only keep a small FIL balance to pay for proof messages: about 8 FIL on Mainnet.
 
-## Archival storage (FCSS)
+## Archival storage
 
 A client publishes a deal on the PoRep Market with its terms: how long, the price, and how fast and reliably the data must be ready to download. The market matches the deal to an offer you publish. You download the data and seal it. While the deal runs, Filecoin Pay pays you in USDFC based on how well you meet its terms. You can also charge for downloads.
 

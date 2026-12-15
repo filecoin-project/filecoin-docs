@@ -113,7 +113,7 @@ curl https://pdp.example.com
 
 You should get a short "Hello" from Curio.
 
-Registering puts you in the provider list, but client data doesn't arrive right away. The network tests your node and the working group approves you first. Keep the node online and proving while you wait. The **PDP Overview** page shows your data, proofs, income, wallet balance and alerts.
+Registering puts you in the provider list, but client data doesn't arrive right away. Anyone can register a warm storage provider. To be picked for new clients by default, your node also needs to pass FilOz's tests and be added to the approved provider list. Until then, clients can still choose you by your provider ID. Keep the node online and proving while you wait. The **PDP Overview** page shows your data, proofs, income, wallet balance and alerts.
 
 ## Troubleshooting
 

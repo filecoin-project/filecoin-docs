@@ -18,7 +18,7 @@ description: >-
 * [ ] Your PDP wallet has FIL for proof messages.
 * [ ] The **PDP Overview** page shows proofs passing.
 
-After you register, the network tests your node and the working group approves you before client data arrives. Keep the node online while you wait.
+Anyone can register. To be picked for new clients by default, your node also needs to pass FilOz's tests and be added to the approved provider list. Until then, clients can still choose you by your provider ID. Keep the node online while you wait.
 
 ## Sealing (PoRep)
 
@@ -48,7 +48,7 @@ If your provider shows up, clients can find you.
 
 * **Warm storage:** use the `filecoin/curio-pdp:latest` image, a Mainnet domain and new data folders. Fund the PDP wallet with about 8 FIL.
 * **Sealing:** build Lotus and Curio for Mainnet, create new wallets, and fund them with real FIL for your pledge.
-* **Archival storage:** FCSS runs on Mainnet only. Register with FCSS once your Mainnet cluster passes the sealing checks. See [Provide archival storage](provide-archival-storage.md).
+* **Archival storage:** Archival storage runs on Mainnet only. Register for archival storage once your Mainnet cluster passes the sealing checks. See [Provide archival storage](provide-archival-storage.md).
 
 ## Next steps
 
