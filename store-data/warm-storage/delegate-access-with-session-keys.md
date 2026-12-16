@@ -77,6 +77,35 @@ const synapse = Synapse.create({
   sessionKey,
 })
 ```
+
+**Use a key from the Filecoin Console.** A key made in the Filecoin Console, as in the [Quickstart](../../getting-started/quickstart.md), has two permissions: create data sets and add pieces. `Synapse` checks all four permissions by default, so tell it to check only these two. Pass your wallet address as the account, because the key signs for it:
+
+```ts
+import { Synapse, mainnet } from "@filoz/synapse-sdk"
+import * as SessionKey from "@filoz/synapse-core/session-key"
+
+const sessionKey = SessionKey.fromSecp256k1({
+  privateKey: process.env.FILECOIN_SESSION_KEY as `0x${string}`,
+  root: process.env.FILECOIN_ROOT_ADDRESS as `0x${string}`,
+  chain: mainnet,
+})
+
+// Load the permissions the Console approved
+await sessionKey.syncExpirations()
+
+const synapse = Synapse.create({
+  account: process.env.FILECOIN_ROOT_ADDRESS as `0x${string}`,
+  chain: mainnet,
+  source: "my-app",
+  sessionKey,
+  requiredPermissions: [
+    SessionKey.CreateDataSetPermission,
+    SessionKey.AddPiecesPermission,
+  ],
+})
+```
+
+Without `requiredPermissions`, `Synapse.create` throws an error that lists the missing permissions. To delete files or end service, make a key with those permissions and add them to the list.
 {% endtab %}
 {% endtabs %}
 

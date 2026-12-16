@@ -33,6 +33,8 @@ A session key lets a tool upload data for you without holding your wallet key. I
 
 You can revoke a key on the same page at any time.
 
+This key can create data sets and add pieces, and nothing else. To use it from the SDK, see [Delegate access with session keys](../store-data/warm-storage/delegate-access-with-session-keys.md).
+
 ## 3. Start storing data
 
 Pick the tool that fits how you work, then use your session key to connect it.

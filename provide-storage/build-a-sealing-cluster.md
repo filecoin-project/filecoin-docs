@@ -176,15 +176,9 @@ curio cli storage attach --init --store /mnt/hdd/sectors    # long-term storage
 curio cli storage list
 ```
 
-## Step 9: Test proving, then seal
+## Step 9: Seal a test sector, then test proving
 
-Check that the cluster can run a daily proof:
-
-```sh
-curio test window-post task --addr <minerID>
-```
-
-Then seal one test sector from start to finish:
+Seal one test sector from start to finish:
 
 ```sh
 curio seal start --now --cc --count 1 --actor <minerID>
@@ -192,6 +186,15 @@ curio seal events --actor <minerID>
 ```
 
 Watch it move through the pipeline on the dashboard. When it finishes, your miner has power. Raise `--count` as your hardware allows. Sectors last 1,278 days (about 3.5 years) by default; change it with `--duration-days`. At 10 TiB of power, you can win blocks.
+
+Now check that the cluster can run a daily proof. The test needs a sealed sector, so run it only after the sector above has finished. Find the deadline that holds your sector, then test that deadline:
+
+```sh
+sptool --actor <minerID> proving deadlines
+curio test window-post task --addr <minerID> --deadline <deadline-index>
+```
+
+The test sends nothing to the chain. If it shows no result, the deadline has no sector in it: press Ctrl+C and try the deadline that holds your sector.
 
 ## Step 10: Turn on the storage market
 
