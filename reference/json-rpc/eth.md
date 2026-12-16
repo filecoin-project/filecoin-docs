@@ -2,11 +2,53 @@
 
 These methods are used for Ethereum-compatible JSON-RPC calls
 
-EthAccounts will always return \[] since we don't expect Lotus to manage private keys
+## Quantities
+
+`value`, `gasPrice`, and `maxFeePerGas` use `0x`-prefixed, unsigned hex quantities
+of at most 256 bits. Encode zero as `0x0`. The decoder rejects signs and leading
+zeros, and accepts uppercase or lowercase hex digits. JSON `null` retains the
+field's zero or unset behavior.
+
+`eth_estimateGas` returns JSON-RPC error `-32602` when parameter decoding fails,
+on full nodes and both v1 and v2 gateways.
+
+## Execution model reconciliation
+
+Ethereum relies on an immediate block-based execution model. The block that includes
+a transaction is also the block that executes it. Each block specifies the state root
+resulting from executing all transactions within it (output state).
+
+In Filecoin, at every epoch there is an unknown number of round winners all of whom are
+entitled to publish a block. Blocks are collected into a tipset. A tipset is committed
+only when the subsequent tipset is built on it (i.e. it becomes a parent). Block producers
+execute the parent tipset and specify the resulting state root in the block being produced.
+In other words, contrary to Ethereum, each block specifies the input state root.
+
+Ethereum clients expect transactions returned via eth_getBlock* to have a receipt
+(due to immediate execution). For this reason:
+
+- eth_blockNumber returns the latest executed epoch (head - 1)
+- The 'latest' block refers to the latest executed epoch (head - 1)
+- The 'pending' block refers to the current speculative tipset (head)
+- eth_getTransactionByHash returns the inclusion tipset of a message, but
+  only after it has executed.
+- eth_getTransactionReceipt ditto.
+
+"Latest executed epoch" refers to the tipset that this node currently
+accepts as the best parent tipset, based on the blocks it is accumulating
+within the HEAD tipset.
+
+Filecoin may have null epochs with no tipset. ETH APIs that inspect a
+concrete block or that block's execution reject explicit numeric null
+epochs with ErrNullRound. ETH APIs that read state at an epoch, or sample
+real tipsets across a range, may resolve null epochs to the previous
+non-null tipset. Filecoin state is defined for the null epoch and is
+identical to that previous state, and range APIs skip null epochs when
+walking parent tipsets.
 
 ## EthAccounts
 
-There are not yet any comments for this method.
+EthAccounts will always return [] since we don't expect Lotus to manage private keys
 
 Perms: read
 
@@ -32,53 +74,16 @@ Inputs:
 
 Response: `"f01234"`
 
-## FilecoinAddressToEthAddress
+## EthBaseFee
 
-FilecoinAddressToEthAddress converts any Filecoin address to an EthAddress.
-
-This method supports all Filecoin address types:
-
-* `f0` and `f4` addresses: Converted directly.
-* `f1/f2/f3` addresses: First converted to their corresponding `f0` ID address, then to an `0x` EthAddress.
-
-> **Note:**
->
-> f0 ID addresses are not permanent and can be affected by chain reorganizations. To account for this, the API includes a `blkNum` parameter, which specifies the block number that is used to determine the tipset state to use for converting an f1/f2/f3 address to an f0 address. This parameter functions similarly to the `blkNum` parameter in the existing `EthGetBlockByNumber` API. See [Alchemy Docs - eth\_getBlockByNumber](https://docs.alchemy.com/reference/eth-getblockbynumber) for more details.
-
-Requirements:
-
-* For `f1/f2/f3` addresses, they must be instantiated on-chain, as `f0` ID addresses are only assigned to actors when they are created on-chain. The simplest way to instantiate an address on chain is to send a transaction to the address.
-
-Parameters:
-
-* filecoinAddress: The Filecoin address to convert.
-* blkNum: The block number or state for the conversion. Defaults to "finalized" for maximum safety. Possible values: "pending", "latest", "finalized", "safe", or a specific block number represented as hex.
+EthBaseFee retrieves the base fee of the next block.
+Maps to JSON-RPC method: "eth_baseFee".
 
 Perms: read
 
-Input:
+Inputs: `null`
 
-```json
-["t410fghja63ghyzd54cbswfapglsutx5e64xnm7mazwi"]
-```
-
-Response:
-
-```json
-"0x31d20f6cc7c647de0832b140f32e549dfa4f72ed"
-```
-
-Input:
-
-```json
-["t15xwdubazj7aft6ylmiw54fa27zyyl3rpc6olgcy", "safe"]
-```
-
-Response:
-
-```json
-"0xff00000000000000000000000000000000000064"
-```
+Response: `"0x0"`
 
 ## EthBlockNumber
 
@@ -103,6 +108,7 @@ Inputs:
     "to": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
     "gas": "0x5",
     "gasPrice": "0x0",
+    "maxFeePerGas": "0x0",
     "value": "0x0",
     "data": "0x07"
   },
@@ -127,16 +133,7 @@ Perms: read
 Inputs:
 
 ```json
-[
-  {
-    "from": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
-    "to": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
-    "gas": "0x5",
-    "gasPrice": "0x0",
-    "value": "0x0",
-    "data": "0x07"
-  }
-]
+["Bw=="]
 ```
 
 Response: `"0x5"`
@@ -262,6 +259,102 @@ Response:
 }
 ```
 
+## EthGetBlockReceipts
+
+Perms: read
+
+Inputs:
+
+```json
+["string value"]
+```
+
+Response:
+
+```json
+[
+  {
+    "transactionHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "transactionIndex": "0x5",
+    "blockHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "blockNumber": "0x5",
+    "from": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
+    "to": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
+    "root": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "status": "0x5",
+    "contractAddress": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
+    "cumulativeGasUsed": "0x5",
+    "gasUsed": "0x5",
+    "effectiveGasPrice": "0x0",
+    "logsBloom": "0x07",
+    "logs": [
+      {
+        "address": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
+        "data": "0x07",
+        "topics": [
+          "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e"
+        ],
+        "removed": true,
+        "logIndex": "0x5",
+        "transactionIndex": "0x5",
+        "transactionHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+        "blockHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+        "blockNumber": "0x5"
+      }
+    ],
+    "type": "0x5"
+  }
+]
+```
+
+## EthGetBlockReceiptsLimited
+
+Perms: read
+
+Inputs:
+
+```json
+["string value", 10101]
+```
+
+Response:
+
+```json
+[
+  {
+    "transactionHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "transactionIndex": "0x5",
+    "blockHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "blockNumber": "0x5",
+    "from": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
+    "to": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
+    "root": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "status": "0x5",
+    "contractAddress": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
+    "cumulativeGasUsed": "0x5",
+    "gasUsed": "0x5",
+    "effectiveGasPrice": "0x0",
+    "logsBloom": "0x07",
+    "logs": [
+      {
+        "address": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
+        "data": "0x07",
+        "topics": [
+          "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e"
+        ],
+        "removed": true,
+        "logIndex": "0x5",
+        "transactionIndex": "0x5",
+        "transactionHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+        "blockHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+        "blockNumber": "0x5"
+      }
+    ],
+    "type": "0x5"
+  }
+]
+```
+
 ## EthGetBlockTransactionCountByHash
 
 EthGetBlockTransactionCountByHash returns the number of messages in the TipSet
@@ -285,7 +378,7 @@ Perms: read
 Inputs:
 
 ```json
-["0x5"]
+["string value"]
 ```
 
 Response: `"0x5"`
@@ -304,7 +397,8 @@ Response: `"0x07"`
 
 ## EthGetFilterChanges
 
-Polling method for a filter, returns event logs which occurred since last poll. (requires write perm since timestamp of last filter execution will be written)
+Polling method for a filter, returns event logs which occurred since last poll.
+(requires write perm since timestamp of last filter execution will be written)
 
 Perms: read
 
@@ -322,7 +416,8 @@ Response:
 
 ## EthGetFilterLogs
 
-Returns event logs matching filter with given id. (requires write perm since timestamp of last filter execution will be written)
+Returns event logs matching filter with given id.
+(requires write perm since timestamp of last filter execution will be written)
 
 Perms: read
 
@@ -420,6 +515,7 @@ Response:
   "gas": "0x5",
   "maxFeePerGas": "0x0",
   "maxPriorityFeePerGas": "0x0",
+  "gasPrice": "0x0",
   "accessList": [
     "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e"
   ],
@@ -436,7 +532,7 @@ Perms: read
 Inputs:
 
 ```json
-["0x5", "0x5"]
+["string value", "0x5"]
 ```
 
 Response:
@@ -457,6 +553,7 @@ Response:
   "gas": "0x5",
   "maxFeePerGas": "0x0",
   "maxPriorityFeePerGas": "0x0",
+  "gasPrice": "0x0",
   "accessList": [
     "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e"
   ],
@@ -494,6 +591,7 @@ Response:
   "gas": "0x5",
   "maxFeePerGas": "0x0",
   "maxPriorityFeePerGas": "0x0",
+  "gasPrice": "0x0",
   "accessList": [
     "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e"
   ],
@@ -531,6 +629,7 @@ Response:
   "gas": "0x5",
   "maxFeePerGas": "0x0",
   "maxPriorityFeePerGas": "0x0",
+  "gasPrice": "0x0",
   "accessList": [
     "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e"
   ],
@@ -728,13 +827,30 @@ Inputs:
 
 Response: `"0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e"`
 
+## EthSendRawTransactionUntrusted
+
+EthSendRawTransactionUntrusted sends a transaction from an untrusted source, using MpoolPushUntrusted to submit the message.
+
+Perms: read
+
+Inputs:
+
+```json
+["0x07"]
+```
+
+Response: `"0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e"`
+
 ## EthSubscribe
 
-Subscribe to different event types using websockets eventTypes is one or more of:
+Subscribe to different event types using websockets
+eventTypes is one or more of:
 
-* newHeads: notify when new blocks arrive.
-* pendingTransactions: notify when new messages arrive in the message pool.
-* logs: notify new event logs that match a criteria params contains additional parameters used with the log event type The client will receive a stream of EthSubscriptionResponse values until EthUnsubscribe is called.
+- newHeads: notify when new blocks arrive.
+- pendingTransactions: notify when new messages arrive in the message pool.
+- logs: notify new event logs that match a criterion
+  params contains additional parameters used with the log event type
+  The client will receive a stream of EthSubscriptionResponse values until EthUnsubscribe is called.
 
 Perms: read
 
@@ -756,9 +872,23 @@ Response: `false`
 
 ## EthTraceBlock
 
-TraceAPI related methods
+Returns an OpenEthereum-compatible trace of the given block (implementing `trace_block`),
+translating Filecoin semantics into Ethereum semantics and tracing both EVM and FVM calls.
 
-Returns traces created at given block
+Features:
+
+- FVM actor create events, calls, etc. show up as if they were EVM smart contract events.
+- Native FVM call inputs are ABI-encoded (Solidity ABI) as if they were calls to a
+  `handle_filecoin_method(uint64 method, uint64 codec, bytes params)` function
+  (where `codec` is the IPLD codec of `params`).
+- Native FVM call outputs (return values) are ABI-encoded as `(uint32 exit_code, uint64
+codec, bytes output)` where `codec` is the IPLD codec of `output`.
+
+Limitations (for now):
+
+1. Block rewards are not included in the trace.
+2. SELFDESTRUCT operations are not included in the trace.
+3. EVM smart contract "create" events always specify `0xfe` as the "code" for newly created EVM smart contracts.
 
 Perms: read
 
@@ -773,21 +903,52 @@ Response:
 ```json
 [
   {
-    "action": {
-      "callType": "string value",
-      "from": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
-      "to": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
-      "gas": "0x5",
-      "input": "0x07",
-      "value": "0x0"
-    },
-    "result": {
-      "gasUsed": "0x5",
-      "output": "0x07"
-    },
+    "type": "string value",
+    "error": "string value",
     "subtraces": 123,
     "traceAddress": [123],
-    "Type": "string value",
+    "action": {},
+    "result": {},
+    "blockHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "blockNumber": 9,
+    "transactionHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "transactionPosition": 123
+  }
+]
+```
+
+## EthTraceFilter
+
+Implements OpenEthereum-compatible API method trace_filter
+
+Perms: read
+
+Inputs:
+
+```json
+[
+  {
+    "fromBlock": "latest",
+    "toBlock": "latest",
+    "fromAddress": ["0x5cbeecf99d3fdb3f25e309cc264f240bb0664031"],
+    "toAddress": ["0x5cbeecf99d3fdb3f25e309cc264f240bb0664031"],
+    "after": "0x0",
+    "count": "0x64"
+  }
+]
+```
+
+Response:
+
+```json
+[
+  {
+    "type": "string value",
+    "error": "string value",
+    "subtraces": 123,
+    "traceAddress": [123],
+    "action": {},
+    "result": {},
     "blockHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
     "blockNumber": 9,
     "transactionHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
@@ -817,25 +978,47 @@ Response:
     "stateDiff": "string value",
     "trace": [
       {
-        "action": {
-          "callType": "string value",
-          "from": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
-          "to": "0x5cbeecf99d3fdb3f25e309cc264f240bb0664031",
-          "gas": "0x5",
-          "input": "0x07",
-          "value": "0x0"
-        },
-        "result": {
-          "gasUsed": "0x5",
-          "output": "0x07"
-        },
+        "type": "string value",
+        "error": "string value",
         "subtraces": 123,
         "traceAddress": [123],
-        "Type": "string value"
+        "action": {},
+        "result": {}
       }
     ],
     "transactionHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
     "vmTrace": "string value"
+  }
+]
+```
+
+## EthTraceTransaction
+
+Implmements OpenEthereum-compatible API method trace_transaction
+
+Perms: read
+
+Inputs:
+
+```json
+["string value"]
+```
+
+Response:
+
+```json
+[
+  {
+    "type": "string value",
+    "error": "string value",
+    "subtraces": 123,
+    "traceAddress": [123],
+    "action": {},
+    "result": {},
+    "blockHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "blockNumber": 9,
+    "transactionHash": "0x37690cfec6c1bf4c3b9288c7a5d783e98731e90b0a4c177c2a374c7a9427355e",
+    "transactionPosition": 123
   }
 ]
 ```
@@ -867,7 +1050,5 @@ Inputs:
 ```
 
 Response: `true`
-
-
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/reference/json-rpc/eth)
