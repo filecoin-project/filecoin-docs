@@ -86,7 +86,7 @@ The term _Filecoin_ is used generically to refer to the Filecoin project, protoc
 
 ## Filecoin archival storage (FCSS)
 
-The archival storage that clients buy for large datasets. Storage providers seal client datasets with [Proof-of-Replication](#proof-of-replication-porep) under deals matched by the [PoRep Market](#porep-market), with service-level terms the client sets. FCSS is the name of the service in client tools. See [Cold storage for archival data](../store-data/cold-storage/cold-storage-for-archival-data.md).
+The archival storage that clients buy for large datasets. Storage providers seal client datasets with [Proof-of-Replication](#proof-of-replication-porep) under deals matched by the [PoRep Market](#porep-market), with service-level terms the client sets. Each dataset is stored as two copies, with two different providers. FCSS is the name of the service in client tools. See [Filecoin archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md).
 
 ## Filecoin Pay
 
@@ -154,7 +154,7 @@ Storage capacity that a provider has promised to reserve for the Filecoin networ
 
 ## PoRep Market
 
-Onchain contracts that match [FCSS](#filecoin-archival-storage-fcss) deals to storage provider offers, track provider capacity, and pay providers through Filecoin Pay only while they meet each deal's service levels. See the [PoRep Market contracts](https://github.com/fidlabs/porep-market).
+Onchain contracts that match [FCSS](#filecoin-archival-storage-fcss) deals to storage provider offers, track provider capacity, and pay providers through Filecoin Pay only while they meet each deal's service levels. See the [PoRep Market contracts](contracts/porep-market.md).
 
 ## Proof of Data Possession (PDP)
 

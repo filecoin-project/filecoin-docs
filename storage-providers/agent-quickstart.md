@@ -2,8 +2,8 @@
 description: >-
   One page covering everything you need to start providing storage on Filecoin:
   as a PDP service provider, a consensus miner, both on one Curio cluster, or an
-  archival storage (FCSS) provider.
-keywords: "become storage provider, Filecoin storage provider quickstart, PDP service provider, Curio-PDP, Filecoin miner, consensus miner, Curio, Lotus, FWSS, FCSS, Filecoin Cold Storage Service, PoRep Market, Filecoin Onchain Cloud"
+  archival storage provider.
+keywords: "become storage provider, Filecoin storage provider quickstart, PDP service provider, Curio-PDP, Filecoin miner, consensus miner, Curio, Lotus, FWSS, archival storage, Filecoin archival storage, PoRep Market, Filecoin Onchain Cloud"
 ---
 
 # Storage Provider Agent Quickstart
@@ -27,18 +27,18 @@ Read the whole page before you start. Then:
 
 This page walks you through becoming a Filecoin storage provider, from choosing a path to running your first proofs. It is optimized for agents, but a human should be able to follow, if you have read [Plan Your Filecoin Storage Provider Business](getting-started.md). It's written so that a person or an AI agent can follow it from top to bottom without needing any other page.
 
-There are three kinds of storage you can provide on Filecoin today: warm storage for the Filecoin Warm Storage Service (FWSS), proven with PDP; consensus mining, sealed with PoRep; and archival storage for the Filecoin Cold Storage Service (FCSS), which seals client datasets with PoRep on a consensus-mining cluster. Both FWSS and FCSS are part of Filecoin Onchain Cloud. This page has four paths. Pick one before you buy hardware, because they need very different machines, amounts of capital, and skills.
+There are three kinds of storage you can provide on Filecoin today: warm storage for the Filecoin Warm Storage Service (FWSS), proven with PDP; consensus mining, sealed with PoRep; and archival storage for the Filecoin archival storage, which seals client datasets with PoRep on a consensus-mining cluster. Both FWSS and archival storage are part of Filecoin Onchain Cloud. This page has four paths. Pick one before you buy hardware, because they need very different machines, amounts of capital, and skills.
 
 ## Choose your path
 
-| | **A: Storage Service (PDP)** | **B: Consensus Mining** | **C: Both (one cluster)** | **D: Cold Storage Service (FCSS)** |
+| | **A: Storage Service (PDP)** | **B: Consensus Mining** | **C: Both (one cluster)** | **D: Archival storage** |
 | --- | --- | --- | --- | --- |
 | **What you do** | Store client data as-is and prove you still hold it using Proof of Data Possession (PDP). You serve it over HTTPS as part of Filecoin Onchain Cloud. | Seal data or empty capacity into sectors using Proof of Replication (PoRep). You prove the sectors every 24 hours, gain storage power, and compete to produce blocks. | Everything in B, plus PDP service storage for clients, all on the same Curio cluster. | Seal client datasets that the PoRep Market matches to your offers, prove them as in B, and serve them for retrieval. |
-| **How you earn** | Storage fees from clients, paid in USDFC through Filecoin Pay. | Block rewards (FIL) plus fees from storage deals. | Block rewards and PoRep deal fees (as in B), plus PDP storage fees in USDFC (as in A). | Block rewards (as in B), plus FCSS deal payments in USDFC through Filecoin Pay, scaled by how well you meet each deal's service levels. Optionally, paid retrievals. |
+| **How you earn** | Storage fees from clients, paid in USDFC through Filecoin Pay. | Block rewards (FIL) plus fees from storage deals. | Block rewards and PoRep deal fees (as in B), plus PDP storage fees in USDFC (as in A). | Block rewards (as in B), plus archival storage deal payments in USDFC through Filecoin Pay, scaled by how well you meet each deal's service levels. Optionally, paid retrievals. |
 | **Collateral** | No sector pledge. A small FIL balance pays for proof messages. | FIL initial pledge locked for each sector, plus a working balance for fees and messages. | B's pledge and balances, plus a small FIL balance in a separate PDP wallet. | As in B. |
 | **Minimum hardware** | 1 server: 16+ threads, 64 GB+ RAM, 1 TiB NVMe for the chain and database, 10 TiB+ HDD for client data. No GPU. | A sealing and proving cluster: SHA-extension CPUs, 512 GiB–1 TiB RAM on sealing nodes, 10 GB+ GPUs, several TiB of NVMe scratch, and PiB-scale disk to be competitive. | B's cluster, plus disk set aside for PDP pieces and a public HTTPS domain. | B's cluster, plus disk for unsealed copies of client data and bandwidth to download datasets and serve retrievals. |
 | **Software** | Curio-PDP in Docker (bundles Forest and YugabyteDB). | Lotus + YugabyteDB + Curio. | B's stack with PDP turned on in Curio. **Curio labels this alpha.** | B's stack with Curio's market turned on, plus the PoRep Market CLI. |
-| **Time to first proof** | Hours, mostly waiting for the chain to sync. | Days to weeks, including hardware setup, chain sync, and sealing. | Same as B for mining. PDP adds a few hours once B is running. | Same as B. Your first deal also needs FCSS registration and KYC, and a client whose terms match your offer. |
+| **Time to first proof** | Hours, mostly waiting for the chain to sync. | Days to weeks, including hardware setup, chain sync, and sealing. | Same as B for mining. PDP adds a few hours once B is running. | Same as B. Your first deal also needs archival storage registration and KYC, and a client whose terms match your offer. |
 | **Retrieval** | Data is always hot and served over HTTPS. | Sealed data must be unsealed (or kept unsealed) to serve retrievals. | As in B for sealed sectors. PDP data is always hot. | Keep an unsealed copy and serve pieces over HTTPS, free or paid per piece. Deals set retrievability, bandwidth, and latency terms. |
 | **Good fit if you…** | Run reliable, internet-facing servers and want a fast, low-capital start. | Run data-center infrastructure, can lock up FIL, and want to earn block rewards. | Already mine (or are building a mining cluster), want service-deal revenue on the same infrastructure, and accept an alpha feature. | Run (or are building) a PoRep cluster and want client datasets matched to you, with terms set up front and payment on chain. |
 
@@ -47,7 +47,7 @@ How to choose:
 * **Path A** if you want to be a service provider only, with no mining, pledge, or sealing hardware.
 * **Path B** if you want to be a consensus miner. Step B12 (optional) adds sealed PoRep storage deals through Curio's built-in market, but no PDP service deals.
 * **Path C** if you already run, or are setting up, a Path B cluster and also want PDP service deals on the same hardware without standing up a second Curio-PDP stack. You must be willing to run a feature that Curio labels alpha. If you'd rather avoid that, run Path A on separate hardware next to your Path B cluster.
-* **Path D** if you run, or are setting up, a Path B cluster and want sealed client datasets from FCSS. The PoRep Market matches clients' deals to your offers, so you don't need to find clients yourself.
+* **Path D** if you run, or are setting up, a Path B cluster and want sealed client datasets from archival storage. The PoRep Market matches clients' deals to your offers, so you don't need to find clients yourself.
 
 All four paths run on Curio, so skills carry over. Many operators start with Path A and add mining later.
 
@@ -62,7 +62,7 @@ Jump to your path:
 * [Path A: Storage Service (PDP)](#path-a)
 * [Path B: Consensus Mining](#path-b)
 * [Path C: Both (one cluster)](#path-c)
-* [Path D: Cold Storage Service (FCSS)](#path-d)
+* [Path D: Archival storage](#path-d)
 
 ***
 
@@ -73,7 +73,7 @@ You need the following no matter which path you choose:
 * **Linux admin skills.** You'll work in a terminal on Ubuntu or Debian (22.04 or newer recommended), manage systemd services or Docker containers, open firewall ports, and read logs.
 * **A machine that stays online.** Every path proves to the chain on a fixed schedule. When your node is down, proofs are missed. On the consensus path, missed proofs cost you FIL (see [Know the penalties](#b1-understand-the-economics)).
 * **A way to get FIL.** On Calibration, a faucet gives you tFIL for free. To find one, search "Filecoin Calibration faucet"; the ChainSafe faucet at `faucet.calibnet.chainsafe-fil.io` is a common choice. On mainnet you buy FIL.
-* **A place to ask for help.** In the Filecoin Slack, `#fil-curio-help` covers Curio, `#fil-sp-help` covers Filecoin Onchain Cloud (PDP, FWSS, and FCSS), and `#fil-lotus-help` covers Lotus.
+* **A place to ask for help.** In the Filecoin Slack, `#fil-curio-help` covers Curio, `#fil-sp-help` covers Filecoin Onchain Cloud (PDP, FWSS, and archival storage), and `#fil-lotus-help` covers Lotus.
 
 ***
 
@@ -313,7 +313,7 @@ cd ~/curio/cmd/pdptool && go build .   # use the path where you cloned Curio in 
 
 A consensus miner (the traditional Filecoin storage provider) commits storage to the network in **sectors**. Each sector is 32 GiB or 64 GiB of data, or empty "committed capacity," sealed with Proof of Replication. The sectors you prove give you **storage power**. Every 30-second epoch, the network elects miners in proportion to their power to produce blocks and earn **block rewards**.
 
-A PoRep-backed provider can also earn Filecoin Onchain Cloud (FOC) service revenue on the same cluster: sealed archival storage deals from FCSS (see [Path D](#path-d)), or PDP warm storage deals (see [Path C](#path-c)).
+A PoRep-backed provider can also earn Filecoin Onchain Cloud (FOC) service revenue on the same cluster: sealed archival storage deals (see [Path D](#path-d)), or PDP warm storage deals (see [Path C](#path-c)).
 
 You'll run three pieces of software:
 
@@ -609,7 +609,7 @@ Once you have **10 TiB of power**, you become eligible for block rewards.
 
 Sealing client data earns deal fees. From Solstice, the 10× power multiplier no longer depends on deals (see [B1](#b1-understand-the-economics)). Curio has a built-in storage market. You don't need Boost.
 
-To have client deals matched to you, join the Filecoin Cold Storage Service: [Path D](#path-d) builds on this step. You can also take deals directly from clients you find yourself.
+To have client deals matched to you, join archival storage: [Path D](#path-d) builds on this step. You can also take deals directly from clients you find yourself.
 
 1. Point a domain at the node that will run the market, and open port 443 on it.
 2. Put the domain in the `base` layer (`curio config edit base`):
@@ -633,7 +633,7 @@ To have client deals matched to you, join the Filecoin Cold Storage Service: [Pa
 4. Restart Curio. If it fails to bind port 443, run `sudo setcap 'cap_net_bind_service=+ep' /usr/local/bin/curio` and restart again.
 5. From outside your network, run `curl https://market.example.com`. You should get a "Hello" response from Curio.
 
-To find clients, join FCSS ([Path D](#path-d)), or look at data onboarding programs. Ask in `#fil-curio-help` for current options.
+To find clients, join archival storage ([Path D](#path-d)), or look at data onboarding programs. Ask in `#fil-curio-help` for current options.
 
 **You're now a consensus miner.** Your miner has an on-chain identity, proves its sectors every day, gains power as it seals, and becomes eligible to win blocks. When you're ready for mainnet, repeat B4–B11 with mainnet builds, new wallets, and real FIL.
 
@@ -652,7 +652,7 @@ To find clients, join FCSS ([Path D](#path-d)), or look at data onboarding progr
 
 This path is for operators who run a consensus-mining Curio cluster (Path B) and also want to take PDP service deals on the same cluster. You don't need a second Curio-PDP stack.
 
-**Why this path exists.** A miner who wants revenue beyond block rewards can take sealed FCSS deals ([Path D](#path-d)), take deals directly, or add PDP service deals. This path covers PDP service deals. Once you register with FWSS, clients find you in the on-chain registry and pay you in USDFC through Filecoin Pay. Turning on PDP in the Curio cluster you already run lets it reuse your chain node, database, storage, and HTTPS endpoint.
+**Why this path exists.** A miner who wants revenue beyond block rewards can take sealed archival storage deals ([Path D](#path-d)), take deals directly, or add PDP service deals. This path covers PDP service deals. Once you register with FWSS, clients find you in the on-chain registry and pay you in USDFC through Filecoin Pay. Turning on PDP in the Curio cluster you already run lets it reuse your chain node, database, storage, and HTTPS endpoint.
 
 {% hint style="danger" %}
 **Curio labels PDP on a full cluster as alpha.** Curio lists "Enable PDP" (running PDP on a full Curio cluster) under **Experimental Features**. Its banner reads "ALPHA FEATURE - UNDER DEVELOPMENT" and says the feature is "intended for testing and experimental use only." Curio's experimental-features section says these features are not recommended for production. The `EnablePDP` setting's own description calls it **BETA** and says to enable it only on nodes that are part of a PDP network. Only the Docker-based Curio-PDP in Path A is labelled a supported path.
@@ -753,32 +753,33 @@ Then register with FWSS in the GUI's **PDP** page. The fields and suggested valu
 
 ***
 
-## Path D: Cold Storage Service (FCSS) <a href="#path-d" id="path-d"></a>
+## Path D: Archival storage <a href="#path-d" id="path-d"></a>
 
-This path is for operators who run a consensus-mining Curio cluster (Path B) and want sealed client datasets from the Filecoin Cold Storage Service (FCSS), the archival storage service of Filecoin Onchain Cloud.
+This path is for operators who run a consensus-mining Curio cluster (Path B) and want sealed client datasets from Filecoin archival storage.
 
-**How FCSS deals work.** A client prepares a dataset, publishes its pieces and a manifest, and proposes a deal on the PoRep Market with its terms: duration, price, retrievability, bandwidth, latency, and IPNI indexing. The market matches the deal to a provider offer that meets those terms. You download the pieces, seal them, and claim the deal's DataCap allocations. While the deal is active, an oracle records your service-level indicators on chain, and Filecoin Pay pays you in USDFC according to how well you meet the deal's terms. See [Filecoin Cold Storage Service](../build/filecoin-onchain-cloud/fcss.md) for the client side.
+**How archival storage deals work.** A client prepares a dataset, publishes its pieces and a manifest, and proposes a deal on the PoRep Market with its terms: duration, retrievability, bandwidth, latency, and IPNI indexing. Each dataset is stored as two copies, with two different providers. The market matches each copy to a provider offer that meets those terms, and the client submits every piece to that provider's Curio as a DDO deal. You download the pieces and seal each one with the placement notification the market checks. While the deal is active, an oracle records your service-level indicators on chain, and Filecoin Pay pays you in USDFC only while you meet the deal's terms. A 0.5% network fee comes off when payments settle. See [Filecoin archival storage](../build/filecoin-onchain-cloud/fcss.md) for the client side.
 
 {% hint style="warning" %}
-**FCSS runs on mainnet only.** Prove your cluster on Calibration with Path B first, then join FCSS with your mainnet miner.
+**Archival storage runs on mainnet only.** Prove your cluster on Calibration with Path B first, then join archival storage with your mainnet miner.
 {% endhint %}
 
 **Before you start Path D:**
 
 * Complete Path B steps **B1–B12**, including Curio's storage market in B12, with a domain that serves `https://<domain>` from outside your network.
+* Set up Curio's **Market 2.0** for DDO deals. In the Curio GUI's [Market 2.0](https://docs.curiostorage.org/market-2.0) settings, enable the `ddo_v1` and `retrieval_v1` products and the `offline` data source. Also enable the `http` data source if you want Curio to download pieces itself when a client gives a source URL. Clients' tooling checks these before it sends you any piece, and stops if they're off.
 * Have **disk for unsealed copies** of client data. Deals set retrievability, bandwidth, and latency terms, and you serve pieces from those copies.
 * Have **bandwidth** to download client datasets, which are often many TiB, and to serve retrievals.
 * Install **Python 3.10 or newer** and **`aria2`** (`sudo apt install aria2`) on the host that will download deal data.
 
-### D1. Register as an FCSS provider
+### D1. Register as an archival storage provider
 
-Register your organization at [peertopool.fidl.tech](https://peertopool.fidl.tech/): your name, server locations, miner IDs, and the client geographies you accept. Complete the KYC check that it emails you. Approved providers are listed in the public [FCSS provider directory](https://peertopool.fidl.tech/directory).
+Register your organization at [peertopool.fidl.tech](https://peertopool.fidl.tech/): your name, server locations, miner IDs, and the client geographies you accept. Complete the KYC check that it emails you. Approved providers are listed in the public [archival storage provider directory](https://peertopool.fidl.tech/directory).
 
 The PoRep Market CLI can't register your first miner until this step is done.
 
 ### D2. Create a controller wallet
 
-Don't use your miner's owner or worker wallet for the PoRep Market. Create a separate delegated wallet, fund it with a little FIL for gas, and add it as a control address of every miner you'll use in FCSS. The PoRep Market checks control-address status to confirm that you may act for a miner.
+Don't use your miner's owner or worker wallet for the PoRep Market. Create a separate delegated wallet, fund it with a little FIL for gas, and add it as a control address of every miner you'll use in archival storage. The PoRep Market checks control-address status to confirm that you may act for a miner.
 
 ```bash
 lotus wallet new delegated
@@ -808,7 +809,7 @@ And set it as SP_PRIVATE_KEY in your .env file. The value you store there must b
 
 ### D4. Register your miner and publish an offer
 
-Register each miner with the capacity you'll give to FCSS and the address that receives payments:
+Register each miner with the capacity you'll give to archival storage and the address that receives payments:
 
 ```bash
 python3 ./porep_tooling_cli.py sp register-sp <f0-miner-id> --available-capacity <capacity> --payee-address <payee-address>
@@ -824,14 +825,16 @@ List the deals matched to your miners, then download and seal one:
 
 ```bash
 python3 ./porep_tooling_cli.py sp get-deals ACCEPTED
-python3 ./porep_tooling_cli.py sp onboard-data <deal-id> --output-dir /mnt/fcss-downloads --port 443 --claim-allocations curio
+python3 ./porep_tooling_cli.py sp onboard-data <deal-id> --output-dir /mnt/fcss-downloads --port 443
 ```
 
-`onboard-data` reads the deal's manifest, downloads every piece with `aria2`, and with `--claim-allocations curio` hands each piece to Curio as a DDO deal (`curio market ddo`) to seal it and claim the deal's DataCap allocation. To claim later instead, run `sp claim-allocations curio <deal-id>`. `sp get-allocations <deal-id>` and `sp get-claims` show progress.
+Your Curio already knows every piece: the client submitted each one to it as a DDO deal. `onboard-data` reads the deal's manifest and downloads every piece with `aria2`, named by piece CID v2, the name Curio requests a DDO deal's offline data by. Curio seals each piece with the placement notification the market needs to activate the deal. If the client submitted the deal with a source URL, Curio downloads the pieces itself and you don't run `onboard-data`. `sp get-piece-notifications <deal-id> --not-accepted` shows the pieces still waiting.
+
+There's no `--claim-allocations` option any more: DataCap allocations ended at the Solstice upgrade (FIP-0118). `onboard-data` passes options it doesn't know to `aria2c`, so old instructions that add it fail with a downloader error.
 
 ### D6. Serve retrievals
 
-Keep an unsealed copy of every FCSS piece and serve it from Curio's market over `https://<domain>/piece/<pieceCid>`. FCSS measures retrievability, bandwidth, and latency against your deals' terms, and your payments depend on them.
+Keep an unsealed copy of every archival storage piece and serve it from Curio's market over `https://<domain>/piece/<pieceCid>`. Archival storage measures retrievability, bandwidth, and latency against your deals' terms, and your payments depend on them.
 
 To charge for retrievals, put the paid-retrieval proxy `sp-proxy` from [large-paid-retrievals](https://github.com/fidlabs/large-paid-retrievals#for-storage-providers) in front of your piece server. It quotes a price per piece and settles each payment through Filecoin Pay before it serves the data. Private deals are served only to the client and the wallets it authorizes.
 
@@ -844,7 +847,7 @@ python3 ./porep_tooling_cli.py sp get-filecoinpay-account
 python3 ./porep_tooling_cli.py sp withdraw-from-filecoinpay --help
 ```
 
-**You're now an FCSS provider.** Your cluster mines as in Path B, and also seals and serves client datasets for FCSS. To operate it, follow B13 and add these checks:
+**You're now an archival storage provider.** Your cluster mines as in Path B, and also seals and serves client datasets for archival storage. To operate it, follow B13 and add these checks:
 
 * Watch for newly matched deals and onboard them promptly.
 * Watch retrievals from outside your network: your payments depend on retrievability, bandwidth, and latency.
@@ -890,21 +893,21 @@ If you're automating any path, these are the minimum steps and the checks that m
 5. `lotus wallet new delegated` → export as hex → GUI → PDP → Import Key → fund the 0x address (5 tFIL or 8 FIL).
 6. GUI → PDP → register with FWSS as in path A step 9. Check: `pdptool ping` succeeds.
 
-**Cold Storage Service (Path B cluster + FCSS, mainnet)**
+**Archival storage (Path B cluster + archival storage, mainnet)**
 
 1. Complete consensus miner steps 1–10 above and B12's market. Check: external `curl https://<domain>` returns Curio's "Hello".
 2. Register the organization and complete KYC at `peertopool.fidl.tech`. A person must do this step.
 3. `lotus wallet new delegated`, fund it, and add it as a control address of each miner.
 4. Clone `fidlabs/filecoin-porep-market-tooling`, `pip install -r requirements.txt`, `cp .env.mainnet .env`. Set `SP_ORGANIZATION`, `SP_LOTUS_WALLET`, `SP_LOTUS_TOKEN`.
 5. `sp register-sp <f0-id> --available-capacity … --payee-address …`, then `sp register-offer …`. Check: `sp get-offers` lists the offer.
-6. `sp get-deals AVAILABLE` → `sp onboard-data <deal-id> --output-dir <dir> --claim-allocations curio`. Check: `sp get-claims` lists the deal's claims.
+6. `sp get-deals ACCEPTED` → `sp onboard-data <deal-id> --output-dir <dir> --port 443`. Check: `sp get-piece-notifications <deal-id> --not-accepted` lists no pieces, and `sp get-deals ACTIVE` lists the deal.
 
 ***
 
 ## Getting help
 
 * **Curio, sealing, and proving:** Filecoin Slack `#fil-curio-help`
-* **PDP, FWSS, FCSS, and Filecoin Onchain Cloud:** Filecoin Slack `#fil-sp-help`
+* **PDP, FWSS, archival storage, and Filecoin Onchain Cloud:** Filecoin Slack `#fil-sp-help`
 * **Lotus chain node:** Filecoin Slack `#fil-lotus-help`
 
 When you ask for help, include your Curio and Lotus versions (`curio --version`, `lotus --version`), which network you're on, the exact command you ran, and the relevant log lines.
@@ -972,13 +975,13 @@ This page copies facts from other documentation instead of linking to it, so it 
 | One domain can serve both market and PDP routes (C4) | Curio `experimental-features/Enable-PDP.md` ("Pattern A: single domain, one Curio HTTP server") | 2026-09-26 |
 | Delegated wallet creation, hex key export pipeline, GUI **Import Key** flow, 8 FIL / 5 tFIL funding (C5) | Curio `experimental-features/Enable-PDP.md`; `storage-providers/pdp/install-and-run-pdp.md` | 2026-09-26 |
 | Slack channels `#fil-curio-help`, `#fil-sp-help`, `#fil-lotus-help` (Before you start, Getting help) | Filecoin Slack (`#fil-pdp` renamed `#fil-sp-help` on 2026-09-30) | 2026-09-30 |
-| FCSS provider registration, KYC, and directory at `peertopool.fidl.tech`; first SP must be registered there before `sp register-sp` (D1, D4) | `fidlabs/filecoin-porep-market-tooling` `cli/commands/sp/register_sp.py`; `peertopool.fidl.tech` | 2026-10-14 |
-| Controller wallet as a miner control address, `SP_ORGANIZATION`, `SP_LOTUS_WALLET`, `SP_LOTUS_TOKEN`, `aria2`, `sp get-deals`, `sp onboard-data`, `sp get-allocations`, `sp claim-allocations {curio\|boost}`, Python 3.10+ (D2–D5) | `fidlabs/filecoin-porep-market-tooling` `README.md` and `.env.mainnet` | 2026-10-14 |
+| Archival storage provider registration, KYC, and directory at `peertopool.fidl.tech`; first SP must be registered there before `sp register-sp` (D1, D4) | `fidlabs/filecoin-porep-market-tooling` `cli/commands/sp/register_sp.py`; `peertopool.fidl.tech` | 2026-10-14 |
+| Controller wallet as a miner control address, `SP_ORGANIZATION`, `SP_LOTUS_WALLET`, `SP_LOTUS_TOKEN`, `aria2`, `sp get-deals`, `sp onboard-data`, `sp get-piece-notifications`, Python 3.10+ (D2–D5) | `fidlabs/filecoin-porep-market-tooling` `README.md`, `.env.mainnet` and `cli/commands/sp/` at `b2d81e1` | 2026-12-11 |
 | `sp register-sp` and `sp register-offer` options; 6-month minimum duration; price per TiB per month (D4) | `fidlabs/filecoin-porep-market-tooling` `cli/commands/sp/register_sp.py`, `register_offer.py` | 2026-10-14 |
 | 32 GiB sectors only (D4) | `fidlabs/filecoin-porep-market-tooling` `README.md` | 2026-10-14 |
-| `--claim-allocations curio` runs `curio market ddo --actor <id> <adapter> <allocation>` (D5) | `fidlabs/filecoin-porep-market-tooling` `cli/commands/sp/claim_allocations.py` | 2026-10-14 |
-| Deal matching to offers, DataCap evidence, per-deal Filecoin Pay validator, SLI oracle and scorer (Path D intro) | `fidlabs/porep-market` `README.md` | 2026-10-14 |
+| No `--claim-allocations`: pieces arrive as DDO deals from the client's `submit-ddo`, and the market's evidence adapter on Mainnet is `SECTOR_PLACEMENT` (D5) | `fidlabs/filecoin-porep-market-tooling` at `b2d81e1`; on-chain read of `PoRepMarket.getGlobalEvidenceAdapter()` | 2026-12-11 |
+| Deal matching to offers, two copies with two organizations, sector placement evidence, per-deal Filecoin Pay validator, SLI oracle and scorer (Path D intro) | `fidlabs/porep-market` `README.md`; `fidlabs/agent-skills` `fcss-client` 0.4.0 | 2026-12-11 |
 | `sp-proxy` paid retrievals, settle-before-serve through Filecoin Pay, private deals limited to the client (D6) | `fidlabs/large-paid-retrievals` `README.md` | 2026-10-14 |
-| FCSS runs on mainnet only (Path D) | Confirmed by FIDL; `fidlabs/agent-skills` `fcss-client/SKILL.md` | 2026-10-14 |
+| Archival storage runs on mainnet only (Path D) | Confirmed by FIDL; `fidlabs/agent-skills` `fcss-client/SKILL.md` | 2026-10-14 |
 
 [Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/storage-providers/agent-quickstart)

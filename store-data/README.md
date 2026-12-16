@@ -23,7 +23,7 @@ description: >-
 | --- | --- | --- |
 | Best for | App data, media, agent files, anything you read often | Archives, research and company datasets, backups, from 1 TiB |
 | How it's proven | PDP: providers answer random checks onchain | PoRep: providers seal a unique copy and prove it every day |
-| Copies | One or more; the SDK default is two | One or more, your choice |
+| Copies | One or more; the SDK default is two | Two, with two different providers |
 | Getting data back | Fast, over HTTPS | From the provider's unsealed copy |
 | Start with | [Upload data](warm-storage/upload-data.md) | [Archival storage](cold-storage/cold-storage-for-archival-data.md) |
 
