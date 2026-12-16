@@ -51,14 +51,14 @@ For archival storage, add disk for a ready-to-download copy of client data.
 
 ## Network
 
-* **Warm storage:** a public IPv4 address, steady bandwidth, and a domain that points to your server. Open only ports 80 and 443 to the internet.
+* **Warm storage:** a public IPv4 address, steady bandwidth, and a domain that points to your server. Open ports 80 and 443 to the internet for the PDP API, and Forest's peer-to-peer ports for the chain node. Keep every other port closed.
 * **Sealing:** 10 GbE between your machines. 1 to 10 Gbps to the internet if you take client data.
 * **Archival storage:** the same network as sealing, plus enough bandwidth to download large datasets, often many TiB, and to serve downloads.
 * **All paths:** keep machines online. Proofs run on a fixed schedule, and a machine that's down misses them.
 
 ## Money
 
-* **Warm storage:** about 8 FIL on Mainnet to pay for proof messages. No FIL locked up.
+* **Warm storage:** about 8 FIL on Mainnet: a one-time 5 FIL registration fee, which is burned, plus a balance for proof messages. No FIL locked up.
 * **Sealing:** FIL for the pledge on every sector, plus a buffer for gas and daily fees until rewards arrive. See [How storage providers earn](how-storage-providers-earn.md).
 * **Hardware and hosting:** your largest cost on every path.
 
