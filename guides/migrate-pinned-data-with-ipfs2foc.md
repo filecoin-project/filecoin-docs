@@ -10,7 +10,13 @@ description: >-
 To check a CID list and estimate the cost before you install anything, use [IPFS to Filecoin](https://filecoin.cloud/ipfs2filecoin).
 
 {% hint style="info" %}
-`ipfs2foc` is being folded into Filecoin Pin as a `filecoin-pin migrate` command. Until that ships, use the steps below.
+Filecoin Pin 3.0 now has this built in as `filecoin-pin backup` (alias `migrate`). It takes a file with one CID per line and a trustless gateway, packs many CIDs into each piece, and resumes where it stopped:
+
+```sh
+filecoin-pin backup cids.txt --gateway https://your-gateway.example
+```
+
+It can also back up a Google Cloud Storage bucket (`filecoin-pin backup gs://bucket/prefix`). See the [Filecoin Pin CLI reference](../reference/filecoin-pin-cli.md). The `ipfs2foc` steps below still work.
 {% endhint %}
 
 **Using an AI agent?** Copy this prompt into it:

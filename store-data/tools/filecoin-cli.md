@@ -13,6 +13,10 @@ description: >-
 **Beta.** The Filecoin CLI is a prototype. Its commands and services may change.
 {% endhint %}
 
+{% hint style="info" %}
+**Not to be confused with** the Filecoin Pin CLI (`filecoin-pin`), which stores IPFS content under its existing CIDs; or the PoRep Market CLI, which makes archival storage deals.
+{% endhint %}
+
 ## Install
 
 You need Node.js 24 or newer.

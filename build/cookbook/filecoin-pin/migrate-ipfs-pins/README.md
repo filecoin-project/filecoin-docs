@@ -17,7 +17,7 @@ IPFS2FOC exists to bring content you have already pinned on IPFS onto Filecoin O
 Once migrated, your data is paid for onchain and backed by Filecoin's ongoing cryptographic proofs of possession, ensuring verifiable, long-term persistence.
 
 {% hint style="info" %}
-**IPFS2FOC is a bridge, and it is moving.** Bulk migration is actively being moved into a native `filecoin-pin migrate` subcommand, so that migrating an existing inventory and pinning new content end up in one tool. Until that lands, `ipfs2foc` is how you move an inventory across - [migrate from the command line](command-line.md) is the path to use today.
+**Bulk migration is now built into Filecoin Pin.** Filecoin Pin 3.0 has `filecoin-pin backup` (alias `migrate`), so migrating an existing inventory and pinning new content happen in one tool: `filecoin-pin backup cids.txt --gateway <url>`. See the [Filecoin Pin CLI reference](../../../../reference/filecoin-pin-cli.md). `ipfs2foc` still works; [migrate from the command line](command-line.md) describes it.
 {% endhint %}
 
 ### Key features and guarantees
@@ -65,7 +65,7 @@ The intended path is a single handoff:
 1. Move your existing pins across with **IPFS2FOC**.
 2. From that point forward, everything new goes through **Filecoin Pin**.
 
-That handoff is being collapsed into one tool: as noted above, bulk migration is moving into the native `filecoin-pin migrate` subcommand.
+With Filecoin Pin 3.0, that handoff is one tool: `filecoin-pin backup` migrates the inventory, and `filecoin-pin add` pins new content.
 
 ***
 

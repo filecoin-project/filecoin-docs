@@ -46,7 +46,7 @@ The SDK finds which of your providers has the piece, downloads from the first on
 
 `filecoin put` returns two links:
 
-* `urls.browser`: the link to share. Content stored as a CAR, which is the default, opens through [inbrowser.link](https://inbrowser.link), which checks the blocks in the browser. A file stored with `--raw` shows directly in the browser.
+* `urls.browser`: the link to share. Content stored as a CAR, which is the default, opens through [filecoin.page](https://filecoin.page), which checks the blocks in the browser.
 * `urls.piece`: the exact stored bytes: the CAR, or the file itself if you stored it with `--raw`.
 
 Both go through `api.filecoin.io/get/{cid}`, which sends you to a provider that has the content. A new upload's link can return "404 Not Found" for a short time, until the network has indexed it. `filecoin inspect res_… --check` tells you when the link works.
