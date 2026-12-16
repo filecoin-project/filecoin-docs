@@ -32,6 +32,7 @@
 * [Select providers by region](guides/select-providers-by-region.md)
 * [Keep immutable, auditable records](guides/keep-immutable-auditable-records.md)
 * [Archive large datasets](guides/archive-large-datasets.md)
+
 ## Agents
 
 * [Overview](core-concepts/filecoin-for-agents.md)
@@ -44,6 +45,7 @@
 * [MCP server](agents/mcp-server.md)
 * [Agent wallets and funding](agents/agent-wallets-and-funding.md)
 * [llms.txt and markdown docs](agents/llms-txt.md)
+
 ## Store Data
 
 * [Filecoin warm and archival storage](store-data/README.md)
@@ -143,6 +145,7 @@
     * [Deploy with Hardhat](protocol/fvm/legacy/deploy-with-hardhat.md)
     * [Deploy with Foundry](protocol/fvm/legacy/deploy-with-foundry.md)
   * [Real-world assets reference architecture](protocol/fvm/cookbooks/rwa-reference-architecture.md)
+
 ## Reference
 
 * [Filecoin CLI](reference/filecoin-cli.md)
