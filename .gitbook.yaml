@@ -724,6 +724,12 @@ redirects:
   build-on-filecoin/filecoin-for-agents/cli: agents/filecoin-skill/filecoin-cli-agent-mode.md
   build-on-filecoin/filecoin-for-agents/api-and-mcp: agents/mcp-server.md
   build-on-filecoin/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
+  build-on-filecoin/advanced/encryption: store-data/overview/encryption/README.md
+  build-on-filecoin/advanced/encryption/keys-and-sharing: store-data/overview/encryption/keys-and-sharing.md
+  build-on-filecoin/advanced/privacy-and-access-control: store-data/overview/privacy-and-access-control.md
+  build-on-filecoin/cookbook/filecoin-pin/getting-started: store-data/tools/filecoin-pin.md
+  build-on-filecoin/developing-contracts/best-practices: protocol/fvm/best-practices.md
+  build-on-filecoin/developing-contracts/call-built-in-actors: reference/built-in-actors/call-built-in-actors.md
   core-concepts/filecoin-for-agents: core-concepts/filecoin-for-agents.md
   getting-started/how-storage-works/filecoin-and-ipfs: core-concepts/filecoin-and-ipfs.md
   build/advanced/encryption: store-data/overview/encryption/README.md
