@@ -233,6 +233,13 @@
 * [Glossary](reference/glossary.md)
 * [Specifications](reference/specifications.md)
 * [Tools](reference/tools.md)
+* [FVM FAQs](reference/fvm-faqs.md)
+
+## Community
+
+* [Forums and FIPs](community/forums-and-fips.md)
+* [Social Media](community/social-media.md)
+* [Ways to Contribute](community/ways-to-contribute.md)
 
 ## Moving to other sections
 

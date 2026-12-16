@@ -8,7 +8,7 @@ redirects:
   about: getting-started/what-is-filecoin/README.md
   about-Filecoin/ipfs-and-Filecoin: core-concepts/filecoin-and-ipfs.md
   about-filecoin: getting-started/what-is-filecoin/README.md
-  about-filecoin/chat-and-discussion-forums: getting-started/what-is-filecoin/README.md
+  about-filecoin/chat-and-discussion-forums: community/forums-and-fips.md
   about-filecoin/contribution-tutorial: getting-started/what-is-filecoin/README.md
   about-filecoin/faq: store-data/resources/faq.md
   about-filecoin/filecoin-compared-to: getting-started/what-is-filecoin/README.md
@@ -19,8 +19,8 @@ redirects:
   about-filecoin/network-performance: protocol/networks/mainnet.md
   about-filecoin/project: getting-started/what-is-filecoin/README.md
   about-filecoin/related-projects: getting-started/what-is-filecoin/README.md
-  about-filecoin/social-media: getting-started/what-is-filecoin/README.md
-  about-filecoin/ways-to-contribute: getting-started/what-is-filecoin/README.md
+  about-filecoin/social-media: community/social-media.md
+  about-filecoin/ways-to-contribute: community/ways-to-contribute.md
   about-filecoin/what-is-filecoin: getting-started/what-is-filecoin/README.md
   about-filecoin/what-is-filecoin/?ref=blog.dclimate.net: getting-started/what-is-filecoin/README.md
   about-filecoin/what-is-filecoin/?ref=infura.ghost.io: getting-started/what-is-filecoin/README.md
@@ -34,11 +34,11 @@ redirects:
   about/basics/how-filecoin-works: getting-started/what-is-filecoin/README.md
   about/basics/introduction: getting-started/what-is-filecoin/README.md
   about/basics/what-is-filecoin: getting-started/what-is-filecoin/README.md
-  about/community/chat-and-discussion-forums: getting-started/what-is-filecoin/README.md
-  about/community/social-media: getting-started/what-is-filecoin/README.md
+  about/community/chat-and-discussion-forums: community/forums-and-fips.md
+  about/community/social-media: community/social-media.md
   about/contribute/contribution-tutorial: getting-started/what-is-filecoin/README.md
   about/contribute/grammar-and-formatting: getting-started/what-is-filecoin/README.md
-  about/contribute/ways-to-contribute: getting-started/what-is-filecoin/README.md
+  about/contribute/ways-to-contribute: community/ways-to-contribute.md
   about/contribute/writing-guide: getting-started/what-is-filecoin/README.md
   about/project/related-projects: getting-started/what-is-filecoin/README.md
   about/project/the-filecoin-project: getting-started/what-is-filecoin/README.md
@@ -91,11 +91,11 @@ redirects:
   basics/project-and-community/filecoin-compared-to: getting-started/what-is-filecoin/README.md
   basics/project-and-community/filecoin-faq: store-data/resources/faq.md
   basics/project-and-community/filecoin-faqs: store-data/resources/faq.md
-  basics/project-and-community/forums-and-FIPs: getting-started/what-is-filecoin/README.md
+  basics/project-and-community/forums-and-FIPs: community/forums-and-fips.md
   basics/project-and-community/related-projects: getting-started/what-is-filecoin/README.md
-  basics/project-and-community/social-media: getting-started/what-is-filecoin/README.md
+  basics/project-and-community/social-media: community/social-media.md
   basics/project-and-community/the-filecoin-project: getting-started/what-is-filecoin/README.md
-  basics/project-and-community/ways-to-contribute: getting-started/what-is-filecoin/README.md
+  basics/project-and-community/ways-to-contribute: community/ways-to-contribute.md
   basics/the-blockchain: protocol/README.md
   basics/the-blockchain/actors: protocol/concepts/actors.md
   basics/the-blockchain/addresses: protocol/concepts/addresses.md
@@ -197,14 +197,13 @@ redirects:
   builder-cookbook/filecoin-pin/faq: build/cookbook/filecoin-pin/faq.md
   builder-cookbook/filecoin-pin: build/cookbook/filecoin-pin/README.md
   build/cookbook/filecoin-pin/filecoin-pin-cli: store-data/tools/filecoin-pin.md
-  community: getting-started/what-is-filecoin/README.md
-  community/chat-and-discussion-forums: getting-started/what-is-filecoin/README.md
+  community: community/forums-and-fips.md
+  community/chat-and-discussion-forums: community/forums-and-fips.md
   community/contribute/contribution-tutorial: getting-started/what-is-filecoin/README.md
   community/contribute/grammar-formatting-and-style: getting-started/what-is-filecoin/README.md
-  community/contribute/ways-to-contribute: getting-started/what-is-filecoin/README.md
+  community/contribute/ways-to-contribute: community/ways-to-contribute.md
   community/contribute/writing-guide: getting-started/what-is-filecoin/README.md
-  community/social-media: getting-started/what-is-filecoin/README.md
-  community/social-media/social-media: getting-started/what-is-filecoin/README.md
+  community/social-media/social-media: community/social-media.md
   contact: getting-started/what-is-filecoin/README.md
   developers: store-data/resources/faq.md
   developers/infrastructure/block-explorers: protocol/networks/mainnet.md
@@ -248,7 +247,7 @@ redirects:
   developers/reference/specification: reference/specifications.md
   developers/reference/tools: reference/tools.md
   developers/smart-contracts/about/blueprints: protocol/README.md
-  developers/smart-contracts/about/faqs: store-data/resources/faq.md
+  developers/smart-contracts/about/faqs: reference/fvm-faqs.md
   developers/smart-contracts/about/project: protocol/README.md
   developers/smart-contracts/about/support: build/developing-contracts/support.md
   developers/smart-contracts/about/use-cases: protocol/README.md
@@ -289,7 +288,7 @@ redirects:
   downloadtion/faq: store-data/resources/faq.md
   fvm: protocol/README.md
   fvm/basics: protocol/README.md
-  fvm/basics/faqs: store-data/resources/faq.md
+  fvm/basics/faqs: reference/fvm-faqs.md
   fvm/basics/introduction: protocol/README.md
   fvm/basics/quickstart: build/developing-contracts/erc-20-quickstart.md
   fvm/basics/support: build/developing-contracts/support.md
@@ -520,7 +519,7 @@ redirects:
   smart-contracts/filforwarder: protocol/fil/transfer-fil.md
   smart-contracts/fundamentals: protocol/README.md
   smart-contracts/fundamentals/erc-20-quickstart: build/developing-contracts/erc-20-quickstart.md
-  smart-contracts/fundamentals/faqs: store-data/resources/faq.md
+  smart-contracts/fundamentals/faqs: reference/fvm-faqs.md
   smart-contracts/fundamentals/filecoin-evm-runtime: protocol/fvm/filecoin-evm-runtime.md
   smart-contracts/fundamentals/overview: build/getting-started.md
   smart-contracts/fundamentals/roadmap: protocol/README.md
@@ -616,16 +615,16 @@ redirects:
   getting-started/how-storage-works/upload-to-filecoin: getting-started/choose-a-storage-option.md
   getting-started/how-storage-works/storage-onramps: getting-started/choose-a-storage-option.md
   getting-started/what-is-filecoin/storage-market: getting-started/choose-a-storage-option.md
-  getting-started/community/faqs: store-data/resources/faq.md
+  getting-started/community/faqs: reference/fvm-faqs.md
   getting-started/community/filecoin-faqs: store-data/resources/faq.md
-  getting-started/community/README: getting-started/what-is-filecoin/README.md
-  getting-started/community: getting-started/what-is-filecoin/README.md
+  getting-started/community/README: community/forums-and-fips.md
+  getting-started/community: community/forums-and-fips.md
   getting-started/community/filecoin-compared-to: getting-started/what-is-filecoin/README.md
-  getting-started/community/forums-and-FIPs: getting-started/what-is-filecoin/README.md
+  getting-started/community/forums-and-FIPs: community/forums-and-fips.md
   getting-started/community/related-projects: getting-started/what-is-filecoin/README.md
-  getting-started/community/social-media: getting-started/what-is-filecoin/README.md
+  getting-started/community/social-media: community/social-media.md
   getting-started/community/the-filecoin-project: getting-started/what-is-filecoin/README.md
-  getting-started/community/ways-to-contribute: getting-started/what-is-filecoin/README.md
+  getting-started/community/ways-to-contribute: community/ways-to-contribute.md
   getting-started/how-storage-works/filecoin-plus: getting-started/choose-a-storage-option.md
   provide-storage/getting-started: provide-storage/overview.md
   provide-storage/agent-quickstart: storage-providers/agent-quickstart.md
