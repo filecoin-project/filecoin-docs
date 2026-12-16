@@ -716,6 +716,8 @@ redirects:
   build/filecoin-for-agents/cli: agents/filecoin-skill/filecoin-cli-agent-mode.md
   build/filecoin-for-agents/api-and-mcp: agents/mcp-server.md
   build/filecoin-for-agents/console-and-explorer: agents/agent-wallets-and-funding.md
+  build/filecoin-for-agents/retrieve-and-verify: store-data/warm-storage/retrieve-data.md
+  build-on-filecoin/filecoin-for-agents/retrieve-and-verify: store-data/warm-storage/retrieve-data.md
   build-on-filecoin/filecoin-for-agents: core-concepts/filecoin-for-agents.md
   build-on-filecoin/filecoin-for-agents/README: core-concepts/filecoin-for-agents.md
   build-on-filecoin/filecoin-for-agents/quickstart: agents/filecoin-skill/README.md
@@ -739,3 +741,5 @@ redirects:
   storage-providers/nodes/lite-nodes/spin-up-a-lite-node: protocol/networks/spin-up-a-lite-node.md
   build/developing-contracts/best-practices: protocol/fvm/best-practices.md
   storage-providers/nodes/implementations/lotus: protocol/networks/lotus.md
+  reference/json-rpc/client: reference/json-rpc/README.md
+  reference/json-rpc/raft: reference/json-rpc/README.md
