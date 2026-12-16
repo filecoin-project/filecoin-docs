@@ -151,7 +151,7 @@ Exit code `0` means every object you asked for is on disk.
 
 * **Write the source the same way every time.** `gs://<bucket>/reports` and `gs://<bucket>/reports/` are separate backups. Switching between them stores every object again.
 * **One run at a time.** Don't start a second backup of the same bucket while one is running.
-* **Large objects.** An object over 1016 MiB is reported in the summary and not backed up, and each run exits `1` while it's in the source.
+* **Large objects.** An object over about 63 GiB is reported in the summary and not backed up, and each run exits `1` while it's in the source. An object larger than one piece (about 1000 MiB) is stored as its own piece and needs about twice its size in free disk space while it uploads.
 * **Exit code.** `0` means every object is stored. `1` means something needs attention; the summary says what, and running again is safe.
 
 ## Troubleshooting
