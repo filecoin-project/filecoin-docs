@@ -15,36 +15,13 @@
   * [Migrate from IPFS](getting-started/paths/migrate-from-ipfs.md)
   * [Storage providers](getting-started/paths/storage-providers.md)
 
-## Guides
+## Core Concepts
 
-* [Overview](guides/README.md)
-* [Give an agent persistent memory](guides/give-an-agent-persistent-memory.md)
-* [Store datasets and model weights](guides/store-datasets-and-model-weights.md)
-* [Keep verifiable agent records](guides/keep-verifiable-agent-records.md)
-* [Register an agent with ERC-8004](guides/register-an-agent-with-erc-8004.md)
-* [Host a static website](guides/host-a-static-website.md)
-* [Pin a website with GitHub Actions](guides/pin-a-website-with-github-actions.md)
-* [Migrate pinned data with ipfs2foc](guides/migrate-pinned-data-with-ipfs2foc.md)
-* [Store RWAs with IPFS](guides/store-rwas-with-ipfs.md)
-* [Keep CIDs resolving](guides/keep-cids-resolving.md)
-* [Build a storage service](guides/build-a-storage-service.md)
-* [Charge your customers with Filecoin Pay](guides/charge-your-customers-with-filecoin-pay.md)
-* [Select providers by region](guides/select-providers-by-region.md)
-* [Keep immutable, auditable records](guides/keep-immutable-auditable-records.md)
-* [Archive large datasets](guides/archive-large-datasets.md)
-
-## Agents
-
-* [Overview](core-concepts/filecoin-for-agents.md)
-* [Filecoin Skill](agents/filecoin-skill/README.md)
-  * [Filecoin CLI agent mode](agents/filecoin-skill/filecoin-cli-agent-mode.md)
-  * [Skills Catalog](agents/filecoin-skill/skills-catalog/README.md)
-    * [publish](agents/filecoin-skill/skills-catalog/publish.md)
-    * [private-share](agents/filecoin-skill/skills-catalog/private-share.md)
-    * [session-share](agents/filecoin-skill/skills-catalog/session-share.md)
-* [MCP server](agents/mcp-server.md)
-* [Agent wallets and funding](agents/agent-wallets-and-funding.md)
-* [llms.txt and markdown docs](agents/llms-txt.md)
+* [Data sets and pieces](core-concepts/data-sets-and-pieces.md)
+* [Payments and runway](core-concepts/payments-and-runway.md)
+* [Proof of Data Possession](core-concepts/proof-of-data-possession.md)
+* [Retrieval and CDN](core-concepts/retrieval-and-cdn.md)
+* [Filecoin and IPFS](core-concepts/filecoin-and-ipfs.md)
 
 ## Store Data
 
@@ -74,13 +51,36 @@
 * [FAQ](store-data/resources/faq.md)
 * [Support](store-data/resources/support.md)
 
-## Core Concepts
+## Agents
 
-* [Data sets and pieces](core-concepts/data-sets-and-pieces.md)
-* [Payments and runway](core-concepts/payments-and-runway.md)
-* [Proof of Data Possession](core-concepts/proof-of-data-possession.md)
-* [Retrieval and CDN](core-concepts/retrieval-and-cdn.md)
-* [Filecoin and IPFS](core-concepts/filecoin-and-ipfs.md)
+* [Overview](core-concepts/filecoin-for-agents.md)
+* [Filecoin Skill](agents/filecoin-skill/README.md)
+  * [Filecoin CLI agent mode](agents/filecoin-skill/filecoin-cli-agent-mode.md)
+  * [Skills Catalog](agents/filecoin-skill/skills-catalog/README.md)
+    * [publish](agents/filecoin-skill/skills-catalog/publish.md)
+    * [private-share](agents/filecoin-skill/skills-catalog/private-share.md)
+    * [session-share](agents/filecoin-skill/skills-catalog/session-share.md)
+* [MCP server](agents/mcp-server.md)
+* [Agent wallets and funding](agents/agent-wallets-and-funding.md)
+* [llms.txt and markdown docs](agents/llms-txt.md)
+
+## Guides
+
+* [Overview](guides/README.md)
+* [Give an agent persistent memory](guides/give-an-agent-persistent-memory.md)
+* [Store datasets and model weights](guides/store-datasets-and-model-weights.md)
+* [Keep verifiable agent records](guides/keep-verifiable-agent-records.md)
+* [Register an agent with ERC-8004](guides/register-an-agent-with-erc-8004.md)
+* [Host a static website](guides/host-a-static-website.md)
+* [Pin a website with GitHub Actions](guides/pin-a-website-with-github-actions.md)
+* [Migrate pinned data with ipfs2foc](guides/migrate-pinned-data-with-ipfs2foc.md)
+* [Store RWAs with IPFS](guides/store-rwas-with-ipfs.md)
+* [Keep CIDs resolving](guides/keep-cids-resolving.md)
+* [Build a storage service](guides/build-a-storage-service.md)
+* [Charge your customers with Filecoin Pay](guides/charge-your-customers-with-filecoin-pay.md)
+* [Select providers by region](guides/select-providers-by-region.md)
+* [Keep immutable, auditable records](guides/keep-immutable-auditable-records.md)
+* [Archive large datasets](guides/archive-large-datasets.md)
 
 ## Provide Storage
 
