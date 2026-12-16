@@ -32,6 +32,7 @@
 * [Select providers by region](guides/select-providers-by-region.md)
 * [Keep immutable, auditable records](guides/keep-immutable-auditable-records.md)
 * [Archive large datasets](guides/archive-large-datasets.md)
+* [Back up a cloud bucket](guides/back-up-a-cloud-bucket.md)
 ## Agents
 
 * [Overview](core-concepts/filecoin-for-agents.md)
