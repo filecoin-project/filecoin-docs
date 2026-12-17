@@ -80,5 +80,3 @@ Lotus also supports Ethereum JSON-RPC batch requests, but that is different. A b
 * [FVM advanced](README.md): tools and services for FVM developers.
 * [Gas](../gas.md): how gas is charged and estimated.
 * [FEVM indexers](fevm-indexers.md): query contract events without scanning the chain.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/advanced/multicall)

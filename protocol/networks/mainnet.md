@@ -103,5 +103,3 @@ Because of this, native Filecoin storage compares to warm or archival storage.
 * [Wallets](../fil/wallets.md): choose a wallet and connect it to Filecoin.
 * [Get FIL](../fil/get-fil.md): buy FIL and withdraw it safely.
 * [Gas](../fvm/gas.md): how gas is charged and estimated.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/networks/mainnet)

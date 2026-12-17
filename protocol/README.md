@@ -106,5 +106,3 @@ description: >-
 ## Start storing data
 
 If you only want to store data, you don't need this section. See [Choose a storage option](../getting-started/choose-a-storage-option.md) and [Store Data](../store-data/README.md). If you want to run a storage provider, see [Provide Storage](../provide-storage/overview.md).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol)

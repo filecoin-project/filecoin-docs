@@ -54,5 +54,3 @@ Wherever the Ethereum JSON-RPC says _block_, read _tipset_. A tipset's ID used t
 * [Block rewards](../economics/block-rewards.md): what a block producer earns.
 * [Drand](drand.md): the randomness beacon behind leader election.
 * [Gas](../fvm/gas.md): how gas is charged and estimated.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/concepts/blocks-and-tipsets)

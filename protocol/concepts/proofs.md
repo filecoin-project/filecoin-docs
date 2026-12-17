@@ -37,5 +37,3 @@ PDP serves data that clients read back often. Because the data is not sealed, it
 
 * [Block rewards](../economics/block-rewards.md): what a provider earns for producing a block.
 * [Committed capacity](../economics/committed-capacity.md): sectors that hold no customer data.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/concepts/proofs)

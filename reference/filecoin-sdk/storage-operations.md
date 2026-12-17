@@ -94,5 +94,3 @@ Every method, with its inputs and outputs: [Filecoin SDK API](https://docs.filec
 
 * [Filecoin SDK Core](README.md): the low-level functions the SDK is built on.
 * [Filecoin SDK session keys](session-keys.md): sign storage actions without a wallet popup.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/filecoin-sdk/storage-operations)

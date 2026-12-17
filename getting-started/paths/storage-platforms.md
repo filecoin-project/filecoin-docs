@@ -39,5 +39,3 @@ In warm storage, a provider isn't paid for a period it fails to prove, and the d
 ## Talk to sales
 
 Building a service on Filecoin? [Talk to sales](https://filecoin.io).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/paths/storage-platforms)

@@ -45,5 +45,3 @@ Pick the tool that fits how you work, then use your session key to connect it.
 * **[Agent skill](../core-concepts/filecoin-for-agents.md):** let your AI agent store files for you.
 
 The console works on Mainnet, so use your tool on Mainnet too. Filecoin Pin uses Mainnet by default. The Filecoin CLI and the Filecoin SDK use the Calibration testnet unless you choose Mainnet: pass `--network mainnet` to the CLI, or set `chain: mainnet` in the SDK.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/quickstart)

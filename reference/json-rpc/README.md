@@ -84,7 +84,3 @@ Each node implementation has different ways to generate and manage authenticatio
 * [Venus](https://venus.filecoin.io)
 
 If you are using a node provider service like [Chain.Love](https://filecoin.chain.love), take a look at your providers documentation to find out how to manage authentication tokens.
-
-
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/reference/json-rpc)

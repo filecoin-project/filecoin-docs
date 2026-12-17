@@ -26,5 +26,3 @@ For storage, retrieval and payments from a contract, see [Filecoin warm storage]
 * [Filecoin Virtual Machine](../README.md): what the FVM is and where to start.
 * [Legacy FVM](../legacy/README.md): Tableland databases and Interplanetary Consensus.
 * [Real-world assets reference architecture](../cookbooks/rwa-reference-architecture.md): a reference design for tokenized real-world assets.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/advanced)

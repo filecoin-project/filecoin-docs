@@ -119,5 +119,3 @@ Every hook, with its inputs and outputs: [Filecoin SDK React API](https://docs.f
 
 * [Filecoin SDK Core](README.md): the functions these hooks are built on.
 * [Filecoin SDK](../../store-data/tools/filecoin-sdk.md): upload data with the main SDK.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/filecoin-sdk/react)

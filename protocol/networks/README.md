@@ -21,5 +21,3 @@ Networks that are no longer running are listed on [Legacy networks](legacy-netwo
 * [Add a network to MetaMask](../fil/wallets.md#add-filecoin-to-metamask)
 * [Get FIL](../fil/get-fil.md)
 * [Quickstart: ERC-20](../fvm/erc-20-quickstart.md): deploy your first contract on Calibration.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/networks)

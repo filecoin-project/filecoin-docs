@@ -546,5 +546,3 @@ All images contain alt text so that screen-reading programs can describe the ima
 ```markdown
 ![Screenshot of an image being uploaded through the Filecoin command line.](filecoin-image-upload-screen.png)
 ```
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/community/ways-to-contribute)

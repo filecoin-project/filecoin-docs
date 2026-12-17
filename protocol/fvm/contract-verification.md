@@ -196,5 +196,3 @@ Both explorers accept a single flattened file.
 * [Filfox verified contracts](https://filfox.info/en/fevm/verified-contracts): browse examples.
 * [ERC-20 quickstart](erc-20-quickstart.md): deploy a contract to verify.
 * [Filecoin EVM runtime](filecoin-evm-runtime.md): what Ethereum compatibility covers on Filecoin.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/contract-verification)

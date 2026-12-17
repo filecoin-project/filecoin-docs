@@ -108,5 +108,3 @@ Only `f0` and `f410f` addresses have a `0x` form.
 * [Transfer FIL](../fil/transfer-fil.md): send FIL between address types.
 * [Wallets](../fil/wallets.md): choose a wallet and connect it to Filecoin.
 * [Precompiles](../fvm/precompiles.md): built-in contracts at fixed addresses.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/concepts/addresses)

@@ -83,5 +83,3 @@ To adapt it, see the implementation's [description of what the issuer publishes]
 * [Manual storage deals](../../manual-storage-deals.md): negotiate and record a deal directly with a provider.
 * [Filecoin Virtual Machine](../README.md): what the FVM is and where to start.
 * [FVM advanced](../advanced/README.md): tools and services for FVM developers.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/cookbooks/rwa-reference-architecture)

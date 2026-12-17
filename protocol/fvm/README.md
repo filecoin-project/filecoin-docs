@@ -40,5 +40,3 @@ Any Ethereum contract can also run on Filecoin unchanged in most cases, because 
 
 * [FVM advanced](advanced/README.md): tools and services for FVM developers.
 * [Real-world assets reference architecture](cookbooks/rwa-reference-architecture.md): a reference design for tokenized real-world assets.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm)

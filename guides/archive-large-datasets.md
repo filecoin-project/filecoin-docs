@@ -91,5 +91,3 @@ Prefer to have archival storage set up with you? [Schedule a call](https://filec
 
 * [Archival storage](../store-data/cold-storage/cold-storage-for-archival-data.md)
 * [Keep immutable, auditable records](keep-immutable-auditable-records.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/archive-large-datasets)

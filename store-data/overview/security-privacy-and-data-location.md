@@ -57,5 +57,3 @@ You can delete one file or a whole data set. The provider records each deletion 
 * [Choose a storage option](../../getting-started/choose-a-storage-option.md).
 * [Enterprise developers](../../getting-started/paths/enterprise-developers.md): storing company data on Filecoin.
 * [AI developers](../../getting-started/paths/ai-developers.md): storing agent memory, datasets and model weights.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/overview/security-privacy-and-data-location)

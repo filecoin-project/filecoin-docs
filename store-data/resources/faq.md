@@ -75,5 +75,3 @@ The PieceCID (starts with `bafkzcib`) identifies the exact bytes a provider stor
 ### How do I check my data is really stored?
 
 Look up your data set or PieceCID in [PDP Explorer](https://pdp.filecoin.cloud) to see each proof. See [Reliability and proofs](../overview/reliability-and-proofs.md).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/resources/faq)

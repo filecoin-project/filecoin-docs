@@ -53,5 +53,3 @@ A provider commits a sector for at least 180 days, and can set its expiration at
 * [Slashing](slashing.md): what happens when a proof is missed.
 * [Committed capacity](committed-capacity.md): sectors that hold no customer data.
 * [Manual storage deals](../manual-storage-deals.md): negotiate and record a deal directly with a provider.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/economics/storage-proving)

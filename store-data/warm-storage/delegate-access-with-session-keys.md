@@ -123,5 +123,3 @@ Permissions expire. The CLI default is 30 days, and the SDK default is one hour.
 ## Next steps
 
 * [Session keys reference](../../reference/filecoin-sdk/session-keys.md): the full API, custom permissions and expiry tracking.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/warm-storage/delegate-access-with-session-keys)

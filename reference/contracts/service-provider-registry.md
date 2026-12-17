@@ -63,5 +63,3 @@ In the Filecoin SDK: `getEndorsedProviderIds` from `@filoz/synapse-core/endorsem
 
 * [Add warm storage to a sealing cluster](../../provide-storage/add-warm-storage-to-a-sealing-cluster.md): how providers register through Curio.
 * [Contract addresses](addresses.md): where the registry is deployed.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/contracts/service-provider-registry)

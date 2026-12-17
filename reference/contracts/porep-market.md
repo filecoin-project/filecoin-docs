@@ -47,5 +47,3 @@ Deals use 32 GiB sectors only, last at least 6 months, and count a month as 30 d
 * [Archival storage](../../store-data/cold-storage/cold-storage-for-archival-data.md): store a dataset with archival storage.
 * [Provide archival storage](../../provide-storage/provide-archival-storage.md): take archival storage deals as a provider.
 * [Filecoin Pay contract](filecoin-pay.md): the contract that pays providers.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/contracts/porep-market)

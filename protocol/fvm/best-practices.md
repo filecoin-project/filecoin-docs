@@ -96,7 +96,3 @@ Developers can easily do so through the following block explorers:
 * [Beryx contract verifier](https://beryx.io/contract\_verifier)
 
 You can find this tutorial in the [FEVM ERC-20 Quickstart](erc-20-quickstart.md).
-
-
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/best-practices)

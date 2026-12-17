@@ -83,5 +83,3 @@ For other errors, see [Errors and troubleshooting](../store-data/resources/error
 
 * [Keep immutable, auditable records](keep-immutable-auditable-records.md)
 * [Reliability and proofs](../store-data/overview/reliability-and-proofs.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/store-rwas-with-ipfs)

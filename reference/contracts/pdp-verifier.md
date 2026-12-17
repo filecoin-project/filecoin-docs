@@ -52,5 +52,3 @@ Source: [FilOzone/pdp](https://github.com/FilOzone/pdp). Addresses: [Contract ad
 
 * [Filecoin Warm Storage Service contract](fwss.md): the listener that connects proofs to payments.
 * [Contract addresses](addresses.md): where the PDP Verifier is deployed.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/contracts/pdp-verifier)

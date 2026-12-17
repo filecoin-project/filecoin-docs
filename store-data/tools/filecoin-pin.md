@@ -330,5 +330,3 @@ The [Filecoin Pin CLI reference](../../reference/filecoin-pin-cli.md) lists ever
 * [Behind the scenes of adding a file](https://github.com/filecoin-project/filecoin-pin/blob/master/documentation/behind-the-scenes-of-adding-a-file.md): a deep dive into each step.
 * Help and discussion: Filecoin Slack, [#fil-foc](https://filecoinproject.slack.com/archives/C07CGTXHHT4).
 * Found a bug or want a feature? [Open an issue](https://github.com/filecoin-project/filecoin-pin/issues) on GitHub.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/tools/filecoin-pin)

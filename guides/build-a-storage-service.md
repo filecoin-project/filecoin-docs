@@ -119,5 +119,3 @@ Reselling or building on Filecoin storage? [Partner with us](https://filecoin.io
 * [Charge your customers with Filecoin Pay](charge-your-customers-with-filecoin-pay.md)
 * [Select providers by region](select-providers-by-region.md)
 * [Fil One](https://fil.one) ([docs](https://docs.filone.com)): an S3-compatible object storage service that stores data on Filecoin, as an example of a storage service built on the network
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/build-a-storage-service)

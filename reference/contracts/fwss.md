@@ -62,5 +62,3 @@ Read-only. Call them on the FWSS proxy.
 * [Pricing](../../store-data/overview/pricing.md): what warm storage costs.
 * [PDP Verifier contract](pdp-verifier.md): the contract that checks storage proofs.
 * [Filecoin Pay contract](filecoin-pay.md): the contract that pays providers.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/contracts/fwss)

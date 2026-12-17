@@ -188,5 +188,3 @@ For recovery, sharing, and storage permissions, see [Keys and sharing](keys-and-
 {% hint style="success" %}
 **Ready to store encrypted data on mainnet?** Open the [Filecoin Console](https://pay.filecoin.cloud/console?utm_source=docs&utm_medium=encryption&utm_campaign=relaunch&foc_ref=docs-encryption) to fund your account and add the storage service. Encryption works the same way on mainnet: derive the key and encrypt each file before you upload it.
 {% endhint %}
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/overview/encryption)

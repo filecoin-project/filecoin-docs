@@ -79,5 +79,3 @@ sptool --actor <minerID> actor repay-debt <amount-in-FIL>
 
 * [Monitor proofs and faults](monitor-proofs-and-faults.md)
 * [How storage providers earn](how-storage-providers-earn.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/payouts-and-withdrawals)

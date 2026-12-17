@@ -104,5 +104,3 @@ The first `filecoin login` asks you to approve the agent's key. If the account h
 ## More skills
 
 The [Skills Catalog](skills-catalog/README.md) lists other Filecoin skills, such as `publish` and `filecoin-pdp-agent`.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/filecoin-skill)

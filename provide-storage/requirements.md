@@ -68,5 +68,3 @@ On the Calibration Testnet, FIL is free from a [faucet](https://faucet.calibnet.
 
 * [Provide warm storage](provide-warm-storage.md)
 * [Build a sealing cluster](build-a-sealing-cluster.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/requirements)

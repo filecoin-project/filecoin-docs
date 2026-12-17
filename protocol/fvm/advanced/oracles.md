@@ -47,5 +47,3 @@ More: [Tellor documentation](https://docs.tellor.io/), the [Filecoin storage ins
 * [FVM advanced](README.md): tools and services for FVM developers.
 * [Filecoin EVM runtime](../filecoin-evm-runtime.md): what Ethereum compatibility covers on Filecoin.
 * [Multicall](multicall.md): batch many calls into one.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/advanced/oracles)

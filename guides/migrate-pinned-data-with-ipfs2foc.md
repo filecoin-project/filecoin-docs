@@ -181,5 +181,3 @@ Moving more than 500 GB? [Schedule a call](https://filecoin.io) and we'll help y
 
 * [Filecoin Pin](../store-data/tools/filecoin-pin.md): for all new data to be stored
 * [Keep CIDs resolving](keep-cids-resolving.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/migrate-pinned-data-with-ipfs2foc)

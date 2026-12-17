@@ -81,5 +81,3 @@ filecoin schema --list       # every command and its side effects
 ```
 
 The [Filecoin CLI README](https://github.com/filecoin-project/agents/tree/main/packages/filecoin-cli) covers every command.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/filecoin-skill/filecoin-cli-agent-mode)

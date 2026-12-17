@@ -30,5 +30,3 @@ If a provider fails the check, the sector is penalized and loses its storage pow
 * [Storage proving](storage-proving.md): how WindowPoSt checks that capacity is online.
 * [Slashing](slashing.md): the penalties for failing the check.
 * [Manual storage deals](../manual-storage-deals.md): negotiate and record a deal directly with a provider.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/economics/committed-capacity)

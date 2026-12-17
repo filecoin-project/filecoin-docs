@@ -116,5 +116,3 @@ python3 ./porep_tooling_cli.py sp withdraw-from-filecoinpay --help
 
 * [Payouts and withdrawals](payouts-and-withdrawals.md)
 * [Monitor proofs and faults](monitor-proofs-and-faults.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/provide-archival-storage)

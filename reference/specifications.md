@@ -10,5 +10,3 @@ description: >-
 * Read it at [spec.filecoin.io](https://spec.filecoin.io/).
 * Suggest changes on [GitHub](https://github.com/filecoin-project/specs).
 * Network changes are proposed as FIPs: [filecoin-project/FIPs](https://github.com/filecoin-project/FIPs).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/specifications)

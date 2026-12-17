@@ -106,5 +106,3 @@ The provider records each deletion onchain, then removes the files from its disk
 ## Next steps
 
 * [Monitor balance and proofs](monitor-balance-and-proofs.md).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/warm-storage/manage-data-sets)

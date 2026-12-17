@@ -58,5 +58,3 @@ Planning a large deployment? [Talk to sales](https://filecoin.io).
 * [How storage providers earn](how-storage-providers-earn.md)
 * [Requirements](requirements.md)
 * [Provide warm storage](provide-warm-storage.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/overview)

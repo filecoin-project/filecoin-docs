@@ -198,5 +198,3 @@ To restart it, open two new terminals, set the variables, and run the same two c
 * [Wallets](../fil/wallets.md)
 * [Calibration](calibration.md): test on a public network next
 * [Mainnet](mainnet.md): parameters, RPC endpoints and explorers for the production network.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/networks/local-testnet)

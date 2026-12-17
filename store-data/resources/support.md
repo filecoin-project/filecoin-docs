@@ -50,5 +50,3 @@ Ask questions and get help from other builders and the team in the Filecoin Slac
 | `#fil-lotus-help` | Lotus |
 | `#fil-help` | General questions about Filecoin |
 | `#fil-network-announcements` | Network upgrades and other announcements |
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/resources/support)

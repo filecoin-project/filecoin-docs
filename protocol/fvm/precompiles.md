@@ -143,5 +143,3 @@ The runtime also provides the standard Ethereum precompiles:
 * [Filecoin EVM runtime](filecoin-evm-runtime.md)
 * [Filecoin.sol](filecoin.sol.md): a library that wraps these calls for you.
 * [Addresses](../concepts/addresses.md): the five address types and how they map to 0x.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/precompiles)

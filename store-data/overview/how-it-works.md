@@ -45,5 +45,3 @@ The contracts run on the Filecoin Virtual Machine (FVM), so anyone can read them
 * [Pricing](pricing.md): what storage costs.
 * [Reliability and proofs](reliability-and-proofs.md): what happens when a provider fails a proof.
 * [Upload data](../warm-storage/upload-data.md): store your first file.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/overview/how-it-works)

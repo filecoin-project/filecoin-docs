@@ -65,5 +65,3 @@ Only funds that aren't locked can be withdrawn.
 
 * [Filecoin Warm Storage Service contract](fwss.md): the operator that manages rails for each data set.
 * [Contract addresses](addresses.md): where Filecoin Pay is deployed.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/contracts/filecoin-pay)

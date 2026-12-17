@@ -71,5 +71,3 @@ Warm storage has no sealing, so it fits on one server. Archival storage needs a 
 
 * [Requirements](requirements.md)
 * [Curio reference](curio-reference.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/how-it-works)

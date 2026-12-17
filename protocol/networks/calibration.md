@@ -108,5 +108,3 @@ With a Chain.Love lite node, leave `/rpc/v1` off the WebSocket address.
 
 * [Quickstart: ERC-20](../fvm/erc-20-quickstart.md): deploy your first contract on Calibration.
 * [Local testnet](local-testnet.md): run a private network on your own machine.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/networks/calibration)
