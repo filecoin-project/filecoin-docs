@@ -200,3 +200,4 @@
 * [Forums and FIPs](community/forums-and-fips.md)
 * [Social Media](community/social-media.md)
 * [Ways to Contribute](community/ways-to-contribute.md)
+* [Writing guide](community/writing-guide.md)
