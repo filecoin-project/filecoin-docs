@@ -90,7 +90,7 @@ Bootstrap peers are in the Lotus repository, at `build/bootstrap/calibnet.pi` on
 
 | Provider | Endpoints |
 | --- | --- |
-| [Chain.Love](https://calibration.filecoin.chain.love/rpc) | HTTPS `https://calibration.filecoin.chain.love/rpc/v1`. WebSocket `wss://calibration.filecoin.chain.love/ws/rpc/v1`. |
+| [Chain.Love](https://calibnet.filecoin.chain.love/rpc) | HTTPS `https://calibration.filecoin.chain.love/rpc/v1`. WebSocket `wss://calibration.filecoin.chain.love/ws/rpc/v1`. |
 | [Ankr](https://www.ankr.com/rpc/filecoin) | HTTPS `https://rpc.ankr.com/filecoin_testnet` |
 
 {% hint style="info" %}
