@@ -20,7 +20,7 @@ description: >-
 
 ## FIL Builders
 
-[FIL Builders](https://fil.builders/) is a developer experience team for people building on Filecoin.
+[FIL Builders](https://fil.builders/) is an affiliated builder community for Filecoin.
 
 | Channel | What you will find |
 | --- | --- |
