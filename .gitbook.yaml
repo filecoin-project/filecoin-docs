@@ -5,6 +5,9 @@ structure:
   summary: SUMMARY.md
 
 redirects:
+  getting-started/community/forums-and-fips: community/forums-and-fips.md
+  provide-storage/nodes/lotus: protocol/networks/lotus.md
+  provide-storage/nodes/venus: protocol/networks/lotus.md
   build/advanced: protocol/fvm/advanced/README.md
   build/advanced/README: protocol/fvm/advanced/README.md
   build-on-filecoin/advanced: protocol/fvm/advanced/README.md
