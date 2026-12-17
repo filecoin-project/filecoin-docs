@@ -139,5 +139,3 @@ No special steps are needed. Send as you would with any wallet.
 * [Wallets](wallets.md)
 * [Addresses](../concepts/addresses.md)
 * [Get FIL](get-fil.md): buy FIL and withdraw it safely.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fil/transfer-fil)

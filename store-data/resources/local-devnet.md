@@ -52,5 +52,3 @@ If the chain ID isn't 31415926, the SDK isn't using your devnet. Check it before
 ## Next steps
 
 * [Filecoin SDK](../tools/filecoin-sdk.md).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/resources/local-devnet)

@@ -54,5 +54,3 @@ If your provider shows up, clients can find you.
 
 * [Monitor proofs and faults](monitor-proofs-and-faults.md)
 * [Payouts and withdrawals](payouts-and-withdrawals.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/verify-and-go-live)

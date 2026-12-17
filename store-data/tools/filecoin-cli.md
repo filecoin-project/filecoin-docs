@@ -70,5 +70,3 @@ See [Agents](../../core-concepts/filecoin-for-agents.md) to connect an agent.
 
 * [Filecoin CLI reference](../../reference/filecoin-cli.md): every command and setting.
 * [Source on GitHub](https://github.com/filecoin-project/agents).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/tools/filecoin-cli)

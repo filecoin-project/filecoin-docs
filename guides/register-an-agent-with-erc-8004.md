@@ -197,5 +197,3 @@ For other errors, see [Errors and troubleshooting](../store-data/resources/error
 
 * [Keep verifiable agent records](keep-verifiable-agent-records.md)
 * [Filecoin Pin](../store-data/tools/filecoin-pin.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/register-an-agent-with-erc-8004)

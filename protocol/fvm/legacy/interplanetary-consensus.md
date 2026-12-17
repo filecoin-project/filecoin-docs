@@ -42,5 +42,3 @@ IPC suits work that needs low latency or high throughput near where it is used. 
 * [Consensus](../../concepts/consensus.md): how storage providers are elected to propose blocks.
 * [FVM advanced](README.md): tools and services for FVM developers.
 * [Filecoin Virtual Machine](../README.md): what the FVM is and where to start.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/legacy/interplanetary-consensus)

@@ -57,5 +57,3 @@ Testnets use test FIL, written `tFIL`. It has no value. See [Get FIL](get-fil.md
 * [Get FIL](get-fil.md)
 * [Wallets](wallets.md)
 * [Transfer FIL](transfer-fil.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fil/the-fil-token)

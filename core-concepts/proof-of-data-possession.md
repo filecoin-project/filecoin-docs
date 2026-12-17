@@ -69,5 +69,3 @@ It shows the provider still holds the data. Downloading is a separate request, s
 * [Data sets and pieces](data-sets-and-pieces.md): what is being proved.
 
 *Applies to: Warm Storage contracts 1.7.0 and PDP Verifier 3.6.0.*
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/core-concepts/proof-of-data-possession)

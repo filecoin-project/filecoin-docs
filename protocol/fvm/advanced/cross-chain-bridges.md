@@ -48,5 +48,3 @@ To move FIL itself, wrap it first. See [Wrapped FIL](wrapped-fil.md).
 
 * [FVM advanced](README.md): tools and services for FVM developers.
 * [The FIL token](../../fil/the-fil-token.md): what FIL pays for, its supply and its units.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/advanced/cross-chain-bridges)

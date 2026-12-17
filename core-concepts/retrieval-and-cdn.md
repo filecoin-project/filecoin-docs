@@ -62,5 +62,3 @@ Yes. Data in warm storage is public: anyone with its ID can download it. Encrypt
 * [Filecoin and IPFS](filecoin-and-ipfs.md): how Root CIDs and gateways fit in.
 
 *Applies to: Filecoin SDK 3.x.*
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/core-concepts/retrieval-and-cdn)

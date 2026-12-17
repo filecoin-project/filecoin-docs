@@ -132,5 +132,3 @@ With `--json`, when an agent runs it, or when output isn't a terminal, `filecoin
 
 * [Filecoin CLI](../store-data/tools/filecoin-cli.md): a walkthrough of storing and retrieving data.
 * [Filecoin Pin CLI](filecoin-pin-cli.md): the command-line tool for IPFS uploads.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/filecoin-cli)

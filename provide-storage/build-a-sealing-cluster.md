@@ -235,5 +235,3 @@ Next, register for archival storage to have client datasets matched to you. See 
 * [Provide archival storage](provide-archival-storage.md)
 * [Verify and go live](verify-and-go-live.md)
 * [Monitor proofs and faults](monitor-proofs-and-faults.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/build-a-sealing-cluster)

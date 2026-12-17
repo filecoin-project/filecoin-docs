@@ -86,5 +86,3 @@ To send tokens to a friend, they need a MetaMask wallet on the Calibration testn
 * [Contract verification](contract-verification.md): publish your contract's source code.
 * [Filecoin.sol](filecoin.sol.md): call Filecoin's [built-in actors](../concepts/actors.md) from a contract.
 * [Gas](gas.md): how gas is charged and estimated.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/erc-20-quickstart)

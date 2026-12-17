@@ -47,5 +47,3 @@ The Filecoin CLI and Filecoin Pin both send you to the [Filecoin Console](https:
 {% hint style="warning" %}
 **Beta.** The Filecoin Console works directly with the payment contracts. Check each transaction in your wallet before you confirm it.
 {% endhint %}
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/agent-wallets-and-funding)

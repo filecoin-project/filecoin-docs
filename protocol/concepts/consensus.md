@@ -31,5 +31,3 @@ For what winners earn, see [Block rewards](../economics/block-rewards.md).
 * [Storage proving](../economics/storage-proving.md): how providers prove storage, including WinningPoSt.
 * [Drand](drand.md): the randomness source for elections.
 * [Proofs](proofs.md): the storage proofs compared.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/concepts/consensus)

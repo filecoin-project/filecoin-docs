@@ -115,5 +115,3 @@ Every function, with its inputs and outputs: [Filecoin SDK Core API](https://doc
 * [Filecoin SDK storage operations](storage-operations.md): upload, download and manage data with the main SDK.
 * [Filecoin SDK session keys](session-keys.md): sign without asking the wallet each time.
 * [Contract addresses](../contracts/addresses.md): the addresses Core has built in.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/filecoin-sdk)

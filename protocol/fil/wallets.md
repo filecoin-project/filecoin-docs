@@ -127,5 +127,3 @@ To suggest a wallet, open an issue in [`filecoin-project/filecoin-docs`](https:/
 * [Transfer FIL](transfer-fil.md)
 * [Addresses](../concepts/addresses.md): the five address types and how they map to 0x.
 * [Mainnet](../networks/mainnet.md): parameters, RPC endpoints and explorers for the production network.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fil/wallets)

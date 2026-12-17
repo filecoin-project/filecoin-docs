@@ -44,5 +44,3 @@ See the [Akave docs](https://docs.akave.xyz/).
 ## Not sure which to use?
 
 See [Choose a storage option](../../getting-started/choose-a-storage-option.md).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/tools/storage-onramps)

@@ -64,5 +64,3 @@ More: [Safe documentation](https://docs.safe.global/home/what-is-safe).
 
 * [FVM advanced](README.md): tools and services for FVM developers.
 * [Wallets](../../fil/wallets.md): choose a wallet and connect it to Filecoin.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/advanced/multisig)

@@ -50,5 +50,3 @@ New here? Create your account in the [Filecoin Console](https://pay.filecoin.clo
 | [Archive large datasets](archive-large-datasets.md) | Archive a dataset of 1 TiB or more with Filecoin archival storage: choose your terms, store, monitor, and retrieve. |
 
 Don't see your use case? [Schedule a call](https://filecoin.io).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides)

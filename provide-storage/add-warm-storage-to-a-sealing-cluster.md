@@ -103,5 +103,3 @@ Keep the PDP wallet funded, watch PDP proofs next to your daily sector proofs, a
 
 * [Verify and go live](verify-and-go-live.md)
 * [Monitor proofs and faults](monitor-proofs-and-faults.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/add-warm-storage-to-a-sealing-cluster)

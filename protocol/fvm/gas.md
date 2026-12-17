@@ -72,5 +72,3 @@ The result is a hexadecimal number in attoFIL. To convert it to decimal, for exa
 * [The FIL token](../fil/the-fil-token.md): what FIL pays for, its supply and its units.
 * [Blocks and tipsets](../concepts/blocks-and-tipsets.md): how blocks group into tipsets each epoch.
 * [Quickstart: ERC-20](erc-20-quickstart.md): deploy your first contract on Calibration.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/gas)

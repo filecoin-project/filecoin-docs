@@ -22,5 +22,3 @@ description: >-
 
 * **Built-in actors:** [filecoin-project/builtin-actors](https://github.com/filecoin-project/builtin-actors)
 * **FVM example actors:** [filecoin-project/fvm-example-actors](https://github.com/filecoin-project/fvm-example-actors)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/tools)

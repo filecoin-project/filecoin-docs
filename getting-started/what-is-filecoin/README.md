@@ -35,5 +35,3 @@ Warm storage keeps data ready to read, and providers prove it with [Proof of Dat
 * [How Filecoin works](../how-filecoin-works.md): what happens after you upload.
 * [Quickstart](../quickstart.md): fund an account and store your first file.
 * [Choose a storage option](../choose-a-storage-option.md): compare the ways to store data on Filecoin.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/what-is-filecoin)

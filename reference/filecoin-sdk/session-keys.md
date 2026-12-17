@@ -92,5 +92,3 @@ Every function, with its inputs and outputs: [Session key API](https://docs.file
 
 * [Filecoin SDK Core](README.md): the functions session keys plug into.
 * [Filecoin SDK storage operations](storage-operations.md): the storage methods session keys sign for.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/filecoin-sdk/session-keys)

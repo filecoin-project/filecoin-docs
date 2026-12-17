@@ -60,5 +60,3 @@ The agent shows a risk notice first. Reply "I understand and accept" to continue
 
 * [Verify and go live](verify-and-go-live.md)
 * [Payouts and withdrawals](payouts-and-withdrawals.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/provide-warm-storage-with-an-agent)

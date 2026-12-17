@@ -41,5 +41,3 @@ Inputs:
 ```
 
 Response: `"0x5cbeecf99d3fdb3f25e309cc264f240bb0664031"`
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/reference/json-rpc/filecoin)

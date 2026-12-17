@@ -74,5 +74,3 @@ A _user actor_ is code that any developer deploys. It is the same thing as a sma
 * [Addresses](addresses.md): how actors are identified.
 * [Filecoin Virtual Machine](../fvm/README.md): where actor code runs.
 * [Manual storage deals](../manual-storage-deals.md): negotiate and record a deal directly with a provider.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/concepts/actors)

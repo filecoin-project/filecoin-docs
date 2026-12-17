@@ -122,5 +122,3 @@ filecoin-pin --help
 
 * [Filecoin Pin](../store-data/tools/filecoin-pin.md): a walkthrough of uploading with Filecoin Pin.
 * [Filecoin CLI](filecoin-cli.md): the command-line tool for Filecoin warm storage storage.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/filecoin-pin-cli)

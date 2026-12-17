@@ -36,5 +36,3 @@ Once the provider declares recovery and submits a valid WindowPoSt, the sector r
 * [Committed capacity](committed-capacity.md): storage a provider must keep online to avoid these penalties.
 * [Block rewards](block-rewards.md): what a provider earns when it wins a block.
 * [The FIL token](../fil/the-fil-token.md): what FIL pays for, its supply and its units.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/economics/slashing)

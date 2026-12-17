@@ -98,5 +98,3 @@ You can withdraw funds that aren't locked. Locked funds stay in your account whi
 
 * [Upload data](upload-data.md).
 * [Monitor balance and proofs](monitor-balance-and-proofs.md) so your storage doesn't run out.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/warm-storage/fund-storage)

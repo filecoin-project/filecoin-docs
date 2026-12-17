@@ -94,5 +94,3 @@ await synapse.storage.upload(data, {
 * [Retrieve data](retrieve-data.md).
 * [Manage data sets](manage-data-sets.md).
 * To upload many files, or control each step, see the [Filecoin SDK reference](../../reference/filecoin-sdk/README.md).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/warm-storage/upload-data)

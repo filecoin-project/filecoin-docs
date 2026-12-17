@@ -41,5 +41,3 @@ These services store data on Filecoin for you:
 ## Make deals directly
 
 To choose storage providers and negotiate deal terms yourself, see [Manual storage deals](../protocol/manual-storage-deals.md). This path needs more setup and an understanding of the Filecoin deal lifecycle.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/choose-a-storage-option)

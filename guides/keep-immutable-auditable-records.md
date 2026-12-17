@@ -110,5 +110,3 @@ Planning records storage for your company? [Schedule a call](https://filecoin.io
 
 * [Security, privacy and data location](../store-data/overview/security-privacy-and-data-location.md)
 * [Reliability and proofs](../store-data/overview/reliability-and-proofs.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/keep-immutable-auditable-records)

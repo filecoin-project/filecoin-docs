@@ -135,5 +135,3 @@ For other errors, see [Errors and troubleshooting](../store-data/resources/error
 * [Upload data](../store-data/warm-storage/upload-data.md)
 * [Pricing](../store-data/overview/pricing.md)
 * [Keep verifiable agent records](keep-verifiable-agent-records.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/store-datasets-and-model-weights)

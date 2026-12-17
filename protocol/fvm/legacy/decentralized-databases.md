@@ -172,5 +172,3 @@ See the [Tableland prepared statements guide](https://docs.tableland.xyz/sdk/dat
 * [Manual storage deals](../../manual-storage-deals.md): negotiate and record a deal directly with a provider.
 * [Filecoin.sol](../filecoin.sol.md): call built-in actors from Solidity.
 * [FVM advanced](README.md): tools and services for FVM developers.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/legacy/decentralized-databases)

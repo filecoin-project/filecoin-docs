@@ -69,5 +69,3 @@ See [Retrieval and CDN](../core-concepts/retrieval-and-cdn.md).
 
 * [Quickstart](quickstart.md): fund an account and store your first file.
 * [Choose a storage option](choose-a-storage-option.md): compare warm storage, archival storage, Filecoin Pin, and managed services.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/how-filecoin-works)

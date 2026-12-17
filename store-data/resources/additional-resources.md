@@ -42,5 +42,3 @@ For more on each network, see [Networks](../../protocol/networks/README.md).
 ## Community tools
 
 For SDKs, tools and projects built by the community, see [awesome-filecoin](https://github.com/filecoin-project/awesome-filecoin).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/resources/additional-resources)

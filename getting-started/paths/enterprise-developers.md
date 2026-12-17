@@ -44,5 +44,3 @@ Fil One works with any S3 SDK or tool. Filecoin warm storage has a TypeScript SD
 ## Talk to sales
 
 Planning a large deployment? [Talk to sales](https://filecoin.io).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/getting-started/paths/enterprise-developers)

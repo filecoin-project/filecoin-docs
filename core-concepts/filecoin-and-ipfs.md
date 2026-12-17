@@ -50,5 +50,3 @@ A new Root CID can take a few minutes to start working through gateways. If you 
 * [Migrate from IPFS](../getting-started/paths/migrate-from-ipfs.md): the path for teams moving from an IPFS pinning service.
 * [Filecoin Pin](../store-data/tools/filecoin-pin.md): store IPFS content on Filecoin warm storage.
 * [Migrate pinned data with ipfs2foc](../guides/migrate-pinned-data-with-ipfs2foc.md): copy existing pins without changing their CIDs.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/core-concepts/filecoin-and-ipfs)

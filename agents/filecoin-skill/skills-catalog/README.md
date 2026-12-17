@@ -30,5 +30,3 @@ filecoin-pin login --scopes createDataSet,addPieces,encrypt
 ```
 
 > **Security:** `filecoin-pdp-agent` gives the agent full control of the storage provider, including the private keys that Curio uses. The agent can sign transactions and spend the funds those keys control. Use it only with a provider and a wallet that you intend to put under the agent's control. See the [Curio setup guide](https://github.com/filecoin-project/curio/blob/main/documentation/en/filecoin-pdp-agent.md) for the control model.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/agents/filecoin-skill/skills-catalog)

@@ -17,5 +17,3 @@ description: >-
 ## Related pages
 
 * [Networks](README.md): which network to use for production, testing or development.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/networks/legacy-networks)

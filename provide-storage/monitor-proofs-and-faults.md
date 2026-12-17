@@ -72,5 +72,3 @@ For more, see [Curio troubleshooting](https://docs.curiostorage.org/troubleshoot
 
 * [Payouts and withdrawals](payouts-and-withdrawals.md)
 * [Curio reference](curio-reference.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/provide-storage/monitor-proofs-and-faults)

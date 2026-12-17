@@ -32,5 +32,3 @@ For condition-based access control and policy design:
 * [Lighthouse access-control docs](https://docs.lighthouse.storage/how-to/encryption-features/access-control-conditions)
 * [Filecoin smart contracts best practices](../../protocol/fvm/best-practices.md)
 * [Built-in actors reference](../../reference/built-in-actors/README.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data/overview/privacy-and-access-control)

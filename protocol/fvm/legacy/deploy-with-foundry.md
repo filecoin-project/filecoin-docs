@@ -75,5 +75,3 @@ The deployment output is environment-dependent. Record the `Deployed to` address
 8. You can now interact with your contract using the contract address given by Foundry.
 
 Done! For more information, see the [Foundry book](https://book.getfoundry.sh/).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/legacy/deploy-with-foundry)

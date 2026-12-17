@@ -42,5 +42,3 @@ When the beacon resumes, drand quickly catches up on the missed rounds. Filecoin
 * [Consensus](consensus.md): the election that uses these beacons.
 * [Blocks and tipsets](blocks-and-tipsets.md): what an elected provider produces.
 * [Precompiles](../fvm/precompiles.md): built-in contracts at fixed addresses.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/concepts/drand)

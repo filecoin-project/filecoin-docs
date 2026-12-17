@@ -72,5 +72,3 @@ function withdraw(uint _amount) public virtual {
 
 * [The FIL token](../../fil/the-fil-token.md): what FIL pays for, its supply and its units.
 * [FVM advanced](README.md): tools and services for FVM developers.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/advanced/wrapped-fil)

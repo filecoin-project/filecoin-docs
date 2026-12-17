@@ -97,5 +97,3 @@ import { FilAddresses } from "filecoin-solidity-api/contracts/v0.8/utils/FilAddr
 * [Built-in actor API reference](../../reference/built-in-actors/filecoin.sol.md)
 * [Filecoin.sol source on GitHub](https://github.com/filecoin-project/filecoin-solidity)
 * [Filecoin EVM runtime](filecoin-evm-runtime.md): what Ethereum compatibility covers on Filecoin.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/filecoin.sol)

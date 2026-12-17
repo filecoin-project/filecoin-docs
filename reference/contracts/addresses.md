@@ -67,5 +67,3 @@ PoRep Market deals are paid through the same Filecoin Pay contract as warm stora
 * [PDP Verifier contract](pdp-verifier.md): the contract that checks storage proofs.
 * [Service Provider Registry contract](service-provider-registry.md): how providers register.
 * [PoRep Market contracts](porep-market.md): the contracts behind archival storage.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/reference/contracts/addresses)

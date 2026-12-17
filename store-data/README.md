@@ -59,5 +59,3 @@ Not sure which one you need? See [Choose a storage option](../getting-started/ch
 * [Fund storage](warm-storage/fund-storage.md): set up payment before you upload.
 
 For planned maintenance and contract upgrades, subscribe to the [Filecoin warm storage status page](https://status.filecoin.cloud).
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/store-data)

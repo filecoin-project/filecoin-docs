@@ -123,5 +123,3 @@ Reselling or building on Filecoin storage? [Partner with us](https://filecoin.io
 
 * [Filecoin Pay](../store-data/tools/filecoin-pay.md)
 * [Build a storage service](build-a-storage-service.md)
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/guides/charge-your-customers-with-filecoin-pay)

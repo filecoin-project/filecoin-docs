@@ -69,5 +69,3 @@ For the supply each pool contributes, see [The FIL token](../fil/the-fil-token.m
 
 * [Slashing](slashing.md): the penalties that reduce what a provider keeps.
 * [Committed capacity](committed-capacity.md): how providers build storage power without customer data.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/economics/block-rewards)

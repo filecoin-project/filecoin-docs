@@ -78,5 +78,3 @@ A message sent at one height runs at the next height, so a receipt for a block a
 * [ERC-20 quickstart](erc-20-quickstart.md)
 * [Filecoin.sol](filecoin.sol.md): call built-in actors from Solidity.
 * [Contract verification](contract-verification.md): publish and verify your contract source.
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill_Page+URL=https://docs.filecoin.io/protocol/fvm/filecoin-evm-runtime)
