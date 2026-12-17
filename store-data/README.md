@@ -5,9 +5,21 @@ description: >-
   move your data by its content ID.
 ---
 
-# Filecoin warm and archival storage
+# Store data on Filecoin
 
 **Store files, datasets and media with independent storage providers who prove onchain, again and again, that they still hold them.** You pay only for storage they prove, and you can check every proof and payment yourself. This covers the warm and archival storage on filecoin.io, which you set up in the Filecoin Console. It's for developers, AI agent builders and teams with data to keep. With the default two copies, warm storage costs $5 per TiB per month plus a small fee per data set; see [Pricing](overview/pricing.md).
+
+This section covers how warm and archival storage work, what they cost, how to upload and retrieve data, the tools you can use, and where to get help.
+
+## In this section
+
+| Group | Pages |
+| --- | --- |
+| Basics | [How it works](overview/how-it-works.md), [Pricing](overview/pricing.md), [Security, privacy and data location](overview/security-privacy-and-data-location.md), [Reliability and proofs](overview/reliability-and-proofs.md) |
+| Warm storage | [Fund](warm-storage/fund-storage.md), [Upload](warm-storage/upload-data.md), [Retrieve](warm-storage/retrieve-data.md), [Manage data sets](warm-storage/manage-data-sets.md), [Monitor](warm-storage/monitor-balance-and-proofs.md), [Session keys](warm-storage/delegate-access-with-session-keys.md) |
+| Archival storage | [Archival storage](cold-storage/cold-storage-for-archival-data.md) |
+| Tools | [Filecoin SDK](tools/filecoin-sdk.md), [Filecoin CLI](tools/filecoin-cli.md), [Filecoin Pin](tools/filecoin-pin.md), [Filecoin Pay](tools/filecoin-pay.md), [Storage onramps](tools/storage-onramps.md) |
+| Resources | [Local devnet](resources/local-devnet.md), [Additional resources](resources/additional-resources.md), [Errors and troubleshooting](resources/errors-and-troubleshooting.md), [FAQ](resources/faq.md), [Support](resources/support.md) |
 
 ## What you get
 
