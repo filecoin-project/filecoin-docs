@@ -131,8 +131,6 @@
   * [Gas](protocol/fvm/gas.md)
   * [Filecoin.sol](protocol/fvm/filecoin.sol.md)
   * [Contract verification](protocol/fvm/contract-verification.md)
-  * [Best practices](protocol/fvm/best-practices.md)
-  * [FAQs](protocol/fvm/faqs.md)
   * [FVM advanced](protocol/fvm/advanced/README.md)
     * [Wrapped FIL](protocol/fvm/advanced/wrapped-fil.md)
     * [Oracles](protocol/fvm/advanced/oracles.md)
@@ -140,12 +138,14 @@
     * [Multisig](protocol/fvm/advanced/multisig.md)
     * [FEVM indexers](protocol/fvm/advanced/fevm-indexers.md)
     * [Cross-chain bridges](protocol/fvm/advanced/cross-chain-bridges.md)
+  * [Real-world assets reference architecture](protocol/fvm/cookbooks/rwa-reference-architecture.md)
+  * [Best practices](protocol/fvm/best-practices.md)
+  * [FAQs](protocol/fvm/faqs.md)
   * [Legacy FVM](protocol/fvm/legacy/README.md)
     * [Decentralized databases](protocol/fvm/legacy/decentralized-databases.md)
     * [Interplanetary consensus](protocol/fvm/legacy/interplanetary-consensus.md)
     * [Deploy with Hardhat](protocol/fvm/legacy/deploy-with-hardhat.md)
     * [Deploy with Foundry](protocol/fvm/legacy/deploy-with-foundry.md)
-  * [Real-world assets reference architecture](protocol/fvm/cookbooks/rwa-reference-architecture.md)
 
 ## Reference
 
