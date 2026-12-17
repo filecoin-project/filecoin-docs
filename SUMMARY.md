@@ -132,6 +132,7 @@
   * [Filecoin.sol](protocol/fvm/filecoin.sol.md)
   * [Contract verification](protocol/fvm/contract-verification.md)
   * [Best practices](protocol/fvm/best-practices.md)
+  * [FAQs](protocol/fvm/faqs.md)
   * [FVM advanced](protocol/fvm/advanced/README.md)
     * [Wrapped FIL](protocol/fvm/advanced/wrapped-fil.md)
     * [Oracles](protocol/fvm/advanced/oracles.md)
@@ -192,8 +193,6 @@
   * [Exchange integration](reference/exchanges/exchange-integration.md)
 * [Glossary](reference/glossary.md)
 * [Specifications](reference/specifications.md)
-* [Tools](reference/tools.md)
-* [FVM FAQs](reference/fvm-faqs.md)
 
 ## Community
 
