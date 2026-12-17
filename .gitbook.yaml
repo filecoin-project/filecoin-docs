@@ -5,6 +5,8 @@ structure:
   summary: SUMMARY.md
 
 redirects:
+  reference/tools: getting-started/choose-a-storage-option.md
+  reference/fvm-faqs: protocol/fvm/faqs.md
   getting-started/community/forums-and-fips: community/forums-and-fips.md
   provide-storage/nodes/lotus: protocol/networks/lotus.md
   provide-storage/nodes/venus: protocol/networks/lotus.md
@@ -225,7 +227,7 @@ redirects:
   archive/archived-filecoin-backed-pinning-services: store-data/resources/faq.md
   archive/archived-get-started: provide-storage/overview.md
   archive/archived-infura-example: provide-storage/requirements.md
-  archive/archived-powergate: reference/tools.md
+  archive/archived-powergate: getting-started/choose-a-storage-option.md
   archive/archived-textile-buckets: protocol/README.md
   archive/overview: getting-started/what-is-filecoin/README.md
   archive/store/overview/start-storing: provide-storage/overview.md
@@ -304,10 +306,10 @@ redirects:
   build/filecoin-onchain-cloud/quick-start: store-data/tools/filecoin-sdk.md
   build/filecoin-onchain-cloud/synapse: store-data/tools/filecoin-sdk.md
   build/core-products/filecoin-backed-pinning-services: protocol/README.md
-  build/core-products/powergate: reference/tools.md
+  build/core-products/powergate: getting-started/choose-a-storage-option.md
   build/core-products/protocol-implementations: protocol/networks/lotus.md
-  build/developer-tools/wallets-signing-tools-api-clients: reference/tools.md
-  build/estuary: reference/tools.md
+  build/developer-tools/wallets-signing-tools-api-clients: protocol/fil/wallets.md
+  build/estuary: getting-started/choose-a-storage-option.md
   build/examples: protocol/README.md
   build/examples/meme-marketplace/overview: getting-started/what-is-filecoin/README.md
   build/examples/meme-marketplace/step-1-blockchain-and-contracts-setup: protocol/fvm/README.md
@@ -318,7 +320,7 @@ redirects:
   build/examples/simple-pinning-service/overview: protocol/README.md
   build/examples/web-applications/overview: protocol/README.md
   build/filecoin-pinning-services: store-data/resources/faq.md
-  build/fvm/basics/tools: reference/tools.md
+  build/fvm/basics/tools: protocol/fvm/README.md
   build/get-building/get-started: getting-started/what-is-filecoin/README.md
   build/get-building/overview: protocol/README.md
   build/get-building/storage-helpers: getting-started/choose-a-storage-option.md
@@ -329,14 +331,14 @@ redirects:
   build/lotus/api-tokens: protocol/networks/lotus.md
   build/overview: protocol/README.md
   build/powergate: getting-started/choose-a-storage-option.md
-  build/signing-libraries: reference/tools.md
+  build/signing-libraries: protocol/fil/wallets.md
   build/start-building/deploy-your-application-to-the-filecoin-testnet: protocol/networks/local-testnet.md
   build/start-building/interacting-with-the-network: getting-started/what-is-filecoin/README.md
   build/storage-helpers: getting-started/choose-a-storage-option.md
   build/textile-buckets: protocol/README.md
-  build/the-filecoin-ecosystem: reference/tools.md
+  build/the-filecoin-ecosystem: getting-started/choose-a-storage-option.md
   build/tools/filecoin-backed-pinning-services: protocol/README.md
-  build/tools/powergate: reference/tools.md
+  build/tools/powergate: getting-started/choose-a-storage-option.md
   builder-cookbook: guides/README.md
   builder-cookbook/dapps: guides/README.md
   builder-cookbook/dapps/chain-data-query: store-data/README.md
@@ -405,9 +407,9 @@ redirects:
   developers/reference/json-rpc/sync: reference/json-rpc/sync.md
   developers/reference/json-rpc/wallet: reference/json-rpc/wallet.md
   developers/reference/specification: reference/specifications.md
-  developers/reference/tools: reference/tools.md
+  developers/reference/tools: getting-started/choose-a-storage-option.md
   developers/smart-contracts/about/blueprints: protocol/README.md
-  developers/smart-contracts/about/faqs: reference/fvm-faqs.md
+  developers/smart-contracts/about/faqs: protocol/fvm/faqs.md
   developers/smart-contracts/about/project: protocol/README.md
   developers/smart-contracts/about/support: store-data/resources/support.md
   developers/smart-contracts/about/use-cases: protocol/README.md
@@ -448,7 +450,7 @@ redirects:
   downloadtion/faq: store-data/resources/faq.md
   fvm: protocol/README.md
   fvm/basics: protocol/README.md
-  fvm/basics/faqs: reference/fvm-faqs.md
+  fvm/basics/faqs: protocol/fvm/faqs.md
   fvm/basics/introduction: protocol/README.md
   fvm/basics/quickstart: protocol/fvm/erc-20-quickstart.md
   fvm/basics/support: store-data/resources/support.md
@@ -462,8 +464,8 @@ redirects:
   fvm/how-tos/deploy-a-contract: protocol/fvm/README.md
   fvm/how-tos/quickstart: protocol/fvm/erc-20-quickstart.md
   fvm/how-tos/use-a-faucet: protocol/networks/calibration.md
-  fvm/reference: reference/tools.md
-  fvm/reference/tools: reference/tools.md
+  fvm/reference: protocol/fvm/README.md
+  fvm/reference/tools: protocol/fvm/README.md
   get-started: getting-started/what-is-filecoin/README.md
   get-started/explore-the-network: protocol/networks/mainnet.md
   get-started/explore/explore-the-network: protocol/networks/mainnet.md
@@ -482,7 +484,7 @@ redirects:
   get-started/lotus/configuration-and-advanced-usage: provide-storage/how-it-works.md
   get-started/lotus/installation: provide-storage/how-it-works.md
   get-started/lotus/ledger: protocol/fil/transfer-fil.md
-  get-started/lotus/multisig: reference/tools.md
+  get-started/lotus/multisig: protocol/fvm/advanced/multisig.md
   get-started/lotus/send-and-receive-fil: protocol/fil/the-fil-token.md
   get-started/lotus/switch-networks: protocol/networks/README.md
   get-started/lotus/tips-running-in-china: provide-storage/overview.md
@@ -503,7 +505,7 @@ redirects:
   getstarted/lotus/switing-networks: protocol/networks/README.md
   glossary: reference/glossary.md
   go-filecoin-tutorial/Explorer-and-Dashboard: protocol/networks/mainnet.md
-  go-filecoin-tutorial/Explorer-and-Dashboard.html: reference/tools.md
+  go-filecoin-tutorial/Explorer-and-Dashboard.html: protocol/networks/mainnet.md
   go-filecoin-tutorial/Getting-Started.html: provide-storage/overview.md
   go-filecoin-tutorial/How-Filecoin-Works: core-concepts/filecoin-and-ipfs.md
   go-filecoin-tutorial/How-Filecoin-Works.html: getting-started/what-is-filecoin/README.md
@@ -609,23 +611,23 @@ redirects:
   nodes/nodes: protocol/networks/lotus.md
   project: getting-started/what-is-filecoin/README.md
   project/related-projects: getting-started/what-is-filecoin/README.md
-  reference: reference/tools.md
+  reference: reference/filecoin-cli.md
   reference/built-in-actors: reference/built-in-actors/README.md
   reference/built-in-actors/filecoin-sol: reference/built-in-actors/README.md
   reference/built-in-actors/overview: reference/built-in-actors/README.md
   reference/exchanges: reference/exchanges/README.md
-  reference/general: reference/tools.md
+  reference/general: reference/filecoin-cli.md
   reference/general/glossary: reference/glossary.md
   reference/general/legacy-content: store-data/README.md
-  reference/general/overview: reference/tools.md
+  reference/general/overview: reference/filecoin-cli.md
   reference/general/specifications: reference/specifications.md
-  reference/general/tools: reference/tools.md
-  reference/json-rpc/beacon: reference/tools.md
+  reference/general/tools: getting-started/choose-a-storage-option.md
+  reference/json-rpc/beacon: reference/json-rpc/README.md
   reference/json-rpc/introduction: reference/json-rpc/README.md
   reference/lotus-api: reference/built-in-actors/protocol-api.md
-  reference/overview: reference/tools.md
+  reference/overview: reference/filecoin-cli.md
   reference/reference/glossary: reference/glossary.md
-  reference/reference/overview: reference/tools.md
+  reference/reference/overview: reference/filecoin-cli.md
   smart-contracts: protocol/README.md
   smart-contracts/advanced: protocol/fvm/advanced/README.md
   smart-contracts/advanced/aggregated-deal-making: store-data/README.md
@@ -679,7 +681,7 @@ redirects:
   smart-contracts/filforwarder: protocol/fil/transfer-fil.md
   smart-contracts/fundamentals: protocol/README.md
   smart-contracts/fundamentals/erc-20-quickstart: protocol/fvm/erc-20-quickstart.md
-  smart-contracts/fundamentals/faqs: reference/fvm-faqs.md
+  smart-contracts/fundamentals/faqs: protocol/fvm/faqs.md
   smart-contracts/fundamentals/filecoin-evm-runtime: protocol/fvm/filecoin-evm-runtime.md
   smart-contracts/fundamentals/overview: getting-started/quickstart.md
   smart-contracts/fundamentals/roadmap: protocol/README.md
@@ -730,7 +732,7 @@ redirects:
   storage-provider/videos/implementations: protocol/networks/lotus.md
   storage-provider/videos/opendata: getting-started/what-is-filecoin/README.md
   storage-provider/videos/pl: getting-started/what-is-filecoin/README.md
-  storage-provider/videos/rclone: reference/tools.md
+  storage-provider/videos/rclone: getting-started/choose-a-storage-option.md
   storage-provider/videos/roadmap2022: getting-started/what-is-filecoin/README.md
   storage-provider/videos/seagate: getting-started/what-is-filecoin/README.md
   storage-provider/videos/supermicro: getting-started/what-is-filecoin/README.md
@@ -764,7 +766,7 @@ redirects:
   store/slate: getting-started/what-is-filecoin/README.md
   store/starling: getting-started/what-is-filecoin/README.md
   store/tools: getting-started/choose-a-storage-option.md
-  store/tools/estuary: reference/tools.md
+  store/tools/estuary: getting-started/choose-a-storage-option.md
   store/tools/starling: store-data/resources/faq.md
   v: provide-storage/overview.md
   getting-started/how-storage-works/README: getting-started/how-filecoin-works.md
@@ -775,7 +777,7 @@ redirects:
   getting-started/how-storage-works/upload-to-filecoin: getting-started/choose-a-storage-option.md
   getting-started/how-storage-works/storage-onramps: getting-started/choose-a-storage-option.md
   getting-started/what-is-filecoin/storage-market: getting-started/choose-a-storage-option.md
-  getting-started/community/faqs: reference/fvm-faqs.md
+  getting-started/community/faqs: protocol/fvm/faqs.md
   getting-started/community/filecoin-faqs: store-data/resources/faq.md
   getting-started/community/README: community/forums-and-fips.md
   getting-started/community: community/forums-and-fips.md

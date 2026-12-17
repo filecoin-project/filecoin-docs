@@ -4,7 +4,7 @@ description: >-
   Filecoin network.
 ---
 
-# FVM FAQs
+# FAQs
 
 Here’s a collection of general FAQs that the team has gathered. If you are looking for more technical FAQs, please head to [Filecoin Community Discussion](https://github.com/filecoin-project/community/discussions/categories/q-a).
 
@@ -68,7 +68,7 @@ Yes.
 
 ## **Do I have to install Lotus to work with FVM**
 
-Not necessarily. You can use public RPC nodes on either [mainnet](../protocol/networks/mainnet.md) or the [Calibration testnet](../protocol/networks/calibration.md).
+Not necessarily. You can use public RPC nodes on either [mainnet](../networks/mainnet.md) or the [Calibration testnet](../networks/calibration.md).
 
 ## **Why does the FVM use WASM**
 
@@ -104,4 +104,4 @@ The intent of FEVM/FVM is to compute over state data (the metadata of your store
 
 ## **How do I close a storage deal on Filecoin and stop storage providers (SP) from storing my data on-chain**
 
-It’s not impossible but storage providers are incentivized not to close the storage deal as they are slashed for not providing [Proof of Spacetime (PoSt)](glossary.md#proof-of-spacetime-post). Someone has to pay for the broken promise a miner makes to the chain and you need a custom market actor for it most likely to make the deal. You need to make deals for a certain amount of time - right now the boundaries are 6-18 months. You cannot ask a storage provider to take down your data without contacting them off-chain.
+It’s not impossible but storage providers are incentivized not to close the storage deal as they are slashed for not providing [Proof of Spacetime (PoSt)](../../reference/glossary.md#proof-of-spacetime-post). Someone has to pay for the broken promise a miner makes to the chain and you need a custom market actor for it most likely to make the deal. You need to make deals for a certain amount of time - right now the boundaries are 6-18 months. You cannot ask a storage provider to take down your data without contacting them off-chain.

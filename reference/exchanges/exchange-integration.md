@@ -250,8 +250,6 @@ curl -X POST -H 'Content-Type: application/json'
 
 Use [WalletSign](https://lotus.filecoin.io/reference/lotus/wallet/#walletsign) to sign the message and send the signed message using [MpoolPush](https://lotus.filecoin.io/reference/lotus/mpool/#mpoolpush).
 
-You may also use this [Filecoin signing tool library](../tools.md).
-
 ### How do I retrieve the gas fees of a message?
 
 Call [StateReplay](https://lotus.filecoin.io/reference/lotus/state/#statereplay) and look up the `GasCost` in the response.
