@@ -25,7 +25,7 @@
 
 ## Store Data
 
-* [Filecoin warm and archival storage](store-data/README.md)
+* [Overview](store-data/README.md)
 * [How it works](store-data/overview/how-it-works.md)
 * [Pricing](store-data/overview/pricing.md)
 * [Security, privacy and data location](store-data/overview/security-privacy-and-data-location.md)
