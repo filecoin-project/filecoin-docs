@@ -1,32 +1,30 @@
 ---
 description: >-
-  Filecoin is everywhere on the internet — and that includes social media. Find
-  your favorite flavor here.
+  Official Filecoin and FIL Builders channels for news, announcements, videos,
+  events, and developer updates.
 ---
 
-# Social Media
+# Social media
 
-### YouTube
+## Filecoin
 
-The [Filecoin YouTube channel](https://www.youtube.com/channel/UCPyYmtJYQwxM-EUyRUTp5DA) is home to a wealth of information about the Filecoin project — everything from developer demos to recordings of mining community calls — so you can explore playlists and subscribe to ones that interest and inform you.
+| Channel | What you will find |
+| --- | --- |
+| [Blog](https://filecoin.io/blog/) | Project updates and announcements. |
+| [X](https://x.com/Filecoin) | Short news updates from `@Filecoin`. |
+| [YouTube](https://www.youtube.com/@FilecoinProject) | Core developer calls, community forums, and demos. |
+| [Events](https://fil.org/events) | Events hosted or supported by Filecoin Foundation. |
+| [Telegram](https://t.me/FilecoinAnnouncements) | Announcements. |
+| [Reddit](https://www.reddit.com/r/Filecoin/) | Community discussion. |
+| [WeChat](https://filecointldr.io/filecoin-wechat) | Updates in Chinese. Scan the QR code to follow. |
 
-### Blog
+## FIL Builders
 
-Explore the latest news, events and other happenings on the official [Filecoin Blog](https://filecoin.io/blog/).
+[FIL Builders](https://fil.builders/) is an affiliated builder community for Filecoin.
 
-### Updates
+| Channel | What you will find |
+| --- | --- |
+| [X](https://x.com/FILBuilders) | Developer updates and resources from `@FILBuilders`. |
+| [Telegram](https://t.me/+Xj6_zTPfcUA4MGQ1) | Chat with the FIL Builders community. |
 
-Follow the [Filecoin blog](https://filecoin.io/blog/) and [Filecoin events](https://fil.org/events) for official project updates.
-
-### Twitter
-
-Get your Filecoin news in tweet-sized bites. Follow these accounts for the latest:
-
-* `@Filecoin` for news and other updates from the Filecoin project
-* `@ProtoSchool` for updates on ProtoSchool workshops and tutorials
-
-### WeChat
-
-Follow FilecoinOfficial on [WeChat](https://www.wechat.com/) for project updates and announcements in Chinese.
-
-![WeChat logo](../.gitbook/assets/basics-project-and-community-social-media-wechat.webp)
+For more ways to take part, visit the [Filecoin community hub](https://filecoin.io/community-hub).

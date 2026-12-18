@@ -1,38 +1,48 @@
 ---
 description: >-
-  Connect with the Filecoin community in discussion forums or on IRC. The
-  Filecoin community is active and here to answer your questions in your channel
-  of choice.
+  Where to chat, get help, and propose changes to the Filecoin protocol through
+  Filecoin Improvement Proposals (FIPs).
 ---
 
-# Discussion Forums and Filecoin Improvement Proposals
+# Forums and FIPs
 
-### Discussion Forums
+## Chat
 
-For shorter-lived discussions, our community chat open to all on both Slack and Discord:
+Use chat for quick questions and day-to-day discussion:
 
-* [Slack](https://filecoinproject.slack.com/ssb/redirect)
+* [Slack](https://filecoin.io/slack): where most builder, storage provider, and core developer discussion happens. Start in `#fil-help` for support and `#fil-builders` for building on Filecoin.
 * [Discord](https://discord.com/invite/filecoin)
 
-For long-lived discussions and for support, please use the [discussion tab on GitHub](https://github.com/filecoin-project/community#forums) instead of Slack. It’s easy for complex discussions to get lost in a sea of new messages on those chat platforms, and posting longer discussions and support requests on the forums helps future visitors, too.
+## Forums
 
-### Filecoin improvement proposals
+Use GitHub Discussions for longer topics, so that others can find the answers later:
 
-Filecoin improvement proposals (FIPs) are design documents that propose changes and improvements to the Filecoin network, giving detailed specifications and their rational, and allowing the community to document their consensus or dissent.  All technical FIPs that are accepted are later reflected in the [Filecoin Spec](https://spec.filecoin.io/).
+* [Filecoin community discussions](https://github.com/filecoin-project/community/discussions)
+* [Lotus discussions](https://github.com/filecoin-project/lotus/discussions)
+* [FIP discussions](https://github.com/filecoin-project/FIPs/discussions)
 
-There are three types of FIPs:
-* Technical FIPs (FTP): protocol changes, standards, API changes.  They can include core (consensus-related changes, networking (network protocol improvements, interface (API/RPC or language-level updates), or can be informational (updates to general guidelines or documentation).
-* Organizational FIPs (FOP): changes to processes, tools, or governance.
-* Recovery FIPs (FRP): emergency fixes requiring state changes (e.g., major bugs).
+Report bugs as issues in the repository of the software you are using.
 
-Typically, the FIP lifecycle looks something like this:
+## Filecoin Improvement Proposals
 
-[ WIP ] -> [ DRAFT ] -> [ LAST CALL ] -> [ ACCEPTED ] -> [ FINAL ]
+A Filecoin Improvement Proposal (FIP) is a design document that proposes a change to the Filecoin network. It gives the specification and the reasoning, and records community agreement or disagreement. Proposals live in the [FIPs repository](https://github.com/filecoin-project/FIPs). Accepted technical changes are reflected in the [Filecoin specification](https://spec.filecoin.io/).
 
-1. WIP: A community member has an idea for a FIP, and begins discussing the idea publicly on the Filecoin Discord, in the [Filecoin Slack channel for discussing FIPs](https://filecoinproject.slack.com/archives/C01EU76LPCJ), or in Github issues for the relevant repo.
-2. DRAFT: If there is a chance the FIP could be adopted, the author submits a draft for the FIP as a pull request in the [FIPs repo](https://github.com/filecoin-project/FIPs).
-3. LAST CALL: This status allows the community to submit final changes to the draft.
-4. ACCEPTED: Once the FIP is voted on and accepted, the core engineers will work to implement it.
-5. FINAL: This status represents the current state-of-the-art, and it should only be updated to correct errors.
+There are three types of FIP:
 
-It is the authors' responsibility to request status updates for the FIP.  A more robust explainer of the FIP process can be found in [FIP001](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0001.md#what-is-a-fip).
+| Type | Covers |
+| --- | --- |
+| Technical (FTP) | Core (consensus), networking, interface, and informational (FRC) proposals. |
+| Organizational (FOP) | Processes, guidelines, and governance. |
+| Recovery (FRP) | State changes needed when the standard protocol cannot fix a problem. |
+
+### FIP lifecycle
+
+The usual path is WIP, Draft, Last Call, Accepted, and Final.
+
+1. **WIP**: Share the idea publicly and collect feedback.
+2. **Draft**: Submit the proposal as a pull request to the FIPs repository. Editors assign a number and merge it.
+3. **Last Call**: A final review period, normally 14 days.
+4. **Accepted**: Core FIPs only. The proposal is ready to be implemented.
+5. **Final**: Core FIPs become final after implementation in at least two Filecoin clients and a specification update. Other FIPs move from Last Call to Final.
+
+A FIP can also be Active, Deferred, Rejected, or Superseded. Authors are responsible for requesting status changes. For the full process, see [FIP-0001](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0001.md).
