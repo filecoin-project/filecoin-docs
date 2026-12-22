@@ -51,6 +51,7 @@ Most public endpoints guarantee only recent state: the latest 2,000 blocks, abou
 | [Chain.Love](https://filecoin.chain.love/rpc) | `https://filecoin.chain.love/rpc/v1` | `wss://filecoin.chain.love/ws/rpc/v1` | Read-only methods and `MpoolPush` |
 | [Ankr](https://www.ankr.com/rpc/filecoin) | `https://rpc.ankr.com/filecoin` | On request | All Filecoin and Eth methods, including `MpoolPush` |
 | [NOWNodes](https://nownodes.io/) | `https://fil.nownodes.io` | | Requires an API key |
+| [node101](https://node101.io/en/rpc/filecoin) | On request | On request | Requires a paid plan and an API key |
 
 Chain.Love also offers a [Lotus Lite node](spin-up-a-lite-node.md) endpoint. A lite node runs on low-end hardware and signs messages locally without a full node:
 
