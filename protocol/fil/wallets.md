@@ -14,7 +14,7 @@ Wallets differ in features and security: desktop, mobile, hardware and web walle
 
 Filecoin does not provide technical support for these wallets, so take care when you research and use them. A wallet marked _Recommended_ has had its open-source code audited by a reputable third party.
 
-If you already run a Lotus node, you can also [manage FIL wallets from the command line](https://lotus.filecoin.io/lotus/manage/manage-fil/).
+If you already run a Lotus node, you can also [manage FIL wallets from the command line](https://lotus.filecoin.io/lotus/manage/manage-fil/). To use a hardware wallet, follow the [Lotus Ledger guide](https://lotus.filecoin.io/lotus/manage/ledger/). For [Lotus Lite](https://lotus.filecoin.io/lotus/install/lotus-lite/), set `LOTUS_WALLET_ENABLELEDGER=1` when you start the daemon.
 
 | Name | Description | Audited |
 | --- | --- | --- |
