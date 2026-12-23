@@ -36,7 +36,7 @@ These services store data on Filecoin for you:
 * [Fil One](https://fil.one/): S3-compatible object storage backed by Filecoin. See the [Fil One docs](https://docs.filone.com).
 * [Akave](https://www.akave.ai/): an open network data lake and object storage layer backed by Filecoin.
 * [Lighthouse](https://lighthouse.storage/): permanent, open network storage powered by Filecoin.
-* [CID Gravity](https://app.cidgravity.com/): a web UI for uploading files to Filecoin and IPFS.
+* [CID Gravity](../store-data/tools/storage-onramps.md#cid-gravity) lets you upload files through Nextcloud.
 
 ## Make deals directly
 

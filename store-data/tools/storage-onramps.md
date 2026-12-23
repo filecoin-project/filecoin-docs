@@ -39,7 +39,7 @@ See the [Akave docs](https://docs.akave.xyz/).
 
 ## CID Gravity
 
-[CID Gravity](https://app.cidgravity.com/) is a web app for uploading files to Filecoin and IPFS.
+After you set up CID Gravity with Nextcloud, [upload files to the `Filecoin` folder](https://docs.cidgravity.com/nextcloud/get-started/store-and-retrieve-files/). Open a file’s details to check its storage status.
 
 ## Not sure which to use?
 
