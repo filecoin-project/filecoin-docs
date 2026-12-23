@@ -139,6 +139,8 @@ filecoin-pin restore gs://<bucket> ./restored --manifest <manifest-piece-cid>
 
 To restore less, name a folder (`gs://<bucket>/<prefix>/`) or a single object. You don't need access to the bucket. On the machine that ran the backup, you can leave `--manifest` out.
 
+To see what the backup holds without restoring it, put `--list` in place of `./restored`.
+
 Restore downloads whole pieces of about 1000 MiB, checks each one, and writes the objects under their original paths. It never replaces a file: one that already matches is skipped, so you can run the same command again after a failure. It ends with:
 
 ```
