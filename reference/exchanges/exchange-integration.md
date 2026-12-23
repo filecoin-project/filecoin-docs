@@ -109,7 +109,7 @@ Some JavaScript libraries attempt to estimate the gas fees before sending the tr
 
 ### Filecoin's EVM and Send method number
 
-A summary of the Filecoin's EVM differences with Ethereum is available in the [FEVM - Difference with Ethereum section](../../core-concepts/filecoin-evm-runtime/difference-with-ethereum.md).
+A summary of the Filecoin's EVM differences with Ethereum is available in the [FEVM - Difference with Ethereum section](../../protocol/fvm/filecoin-evm-runtime.md).
 
 {% hint style="danger" %}
 Note that when sending funds to a Filecoin EVM recipient address (f410f or 0x), it is recommended to always use the **InvokeEVM** **method 3844450837** to prevent possible loss of funds in case the recipient is a smart contract. The `lotus send 0x` CLI method always defaults to this method number.
@@ -250,8 +250,6 @@ curl -X POST -H 'Content-Type: application/json'
 
 Use [WalletSign](https://lotus.filecoin.io/reference/lotus/wallet/#walletsign) to sign the message and send the signed message using [MpoolPush](https://lotus.filecoin.io/reference/lotus/mpool/#mpoolpush).
 
-You may also use this [Filecoin signing tool library](../general/tools.md).
-
 ### How do I retrieve the gas fees of a message?
 
 Call [StateReplay](https://lotus.filecoin.io/reference/lotus/state/#statereplay) and look up the `GasCost` in the response.
@@ -289,8 +287,4 @@ Join the [Filecoin Slack](https://filecoinproject.slack.com/signup) and post any
 * [Filecoin Specs](https://spec.filecoin.io)
 * [Filecoin Networks](https://status.filecoin.io)
 * [Lotus](https://github.com/filecoin-project/lotus) - the reference implementation for the Filecoin network
-* [Block Explorers](../../networks-and-tools/networks/mainnet/explorers.md)
-
-
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/reference/exchanges/exchange-integration)
+* [Block Explorers](../../protocol/networks/mainnet.md)
