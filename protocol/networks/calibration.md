@@ -79,7 +79,7 @@ Bootstrap peers are in the Lotus repository, at `build/bootstrap/calibnet.pi` on
 
 ## Block explorers
 
-* [Beryx](https://beryx.io)
+* [Beryx](https://beryx.io/fil/calibration) — select **Filecoin Calibration** before searching for a testnet transaction or address.
 * [Filfox](https://calibration.filfox.info)
 * [Filscan](https://calibration.filscan.io/)
 * [Blockscout](https://filecoin-testnet.blockscout.com): an open-source explorer for the EVM runtime
