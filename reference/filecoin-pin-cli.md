@@ -31,6 +31,7 @@ filecoin-pin --help
 | Upload | `add <path>` | Uploads a file or folder |
 | Upload | `import <file>` | Uploads a CAR file you already have |
 | Upload | `backup <source>` (`migrate`) | Backs up a list of IPFS CIDs, or a Google Cloud Storage bucket (`gs://bucket/prefix`), to Filecoin. Resumes where it stopped, and a re-run uploads only what changed |
+| Upload | `restore <source> [output-dir]` | Restores a Google Cloud Storage backup, or one object or folder of it, into a directory |
 | Upload | `get [cid] [output-dir]` | Downloads an upload by its root CID, checks it, and decrypts it if needed |
 | Upload | `get-share-link <cid>` | Creates a Share link for an encrypted upload |
 | Upload | `decrypt <file> <output-dir>` | Decrypts an upload made with `add --encrypt` |
@@ -105,7 +106,10 @@ filecoin-pin --help
 | `get-share-link` | `--restricted` | Keeps the Access key out of the link |
 | `get-share-link` | `--piece <piece-cid>`, `--viewer <url>` | Names the piece, or sets the viewer the link opens in |
 | `backup` | `--gateway <url>` | Trustless gateway to fetch CIDs from. Required for a CID list; repeat to try more |
-| `backup` | `--encrypt` | For a `gs://` source: encrypts each object as it streams in. Needs the owner wallet |
+| `backup` | `--encrypt` | For a `gs://` source: encrypts each object as it streams in. Needs `login --scopes createDataSet,addPieces,encrypt`, or the owner wallet |
+| `backup` | `--private` | Like `--encrypt`, and providers serve the data only to readers you authorize. Needs `--copies 1` |
+| `restore` | `--manifest <piece-cid>` | Restore on another machine, from the ID that `backup` printed |
+| `restore` | `--list`, `--json` | List the backed-up objects instead of restoring them |
 | `backup` | `--copies`, `--concurrency`, `--pack-target-size` | Copies (default 2), download concurrency (default 8), and packed piece size (default 1000 MiB) |
 | `payments fund` | `--days`, `--amount`, `--mode` | Target runway, target amount, and mode (`exact` by default) |
 | `remove` | `--piece <cid>`, `--all`, `--force`, `--wait` | Piece to remove, remove all, skip the prompt, wait for confirmation |
