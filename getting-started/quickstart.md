@@ -41,6 +41,7 @@ Pick the tool that fits how you work, then use your session key to connect it.
 
 * **[Filecoin CLI](../store-data/tools/filecoin-cli.md):** store files and folders from your terminal with `filecoin`.
 * **[Filecoin Pin CLI](../store-data/tools/filecoin-pin.md):** store IPFS content from your terminal with `filecoin-pin`, under the same CIDs.
+* **[Bucket backup](../guides/back-up-a-cloud-bucket.md):** copy a Google Cloud Storage bucket. That guide creates its own session key, so you can skip step 2.
 * **[Filecoin SDK](../store-data/tools/filecoin-sdk.md):** build storage into your app.
 * **[Agent skill](../core-concepts/filecoin-for-agents.md):** let your AI agent store files for you.
 

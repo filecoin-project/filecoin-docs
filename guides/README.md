@@ -48,6 +48,6 @@ New here? Create your account in the [Filecoin Console](https://pay.filecoin.clo
 | --- | --- |
 | [Keep immutable, auditable records](keep-immutable-auditable-records.md) | Store company records on Filecoin so you can later prove they haven't changed and are still stored, with an onchain trail of proofs and payments. |
 | [Archive large datasets](archive-large-datasets.md) | Archive a dataset of 1 TiB or more with Filecoin archival storage: choose your terms, store, monitor, and retrieve. |
-| [Back up a cloud bucket](back-up-a-cloud-bucket.md) | Copy a Google Cloud Storage bucket to Filecoin with one command, and keep the copy current by running it again. |
+| [Back up a Google Cloud Storage bucket](back-up-a-cloud-bucket.md) | Copy a bucket to Filecoin with one command, keep the copy current by running it again, and restore it on any machine. |
 
 Don't see your use case? [Schedule a call](https://filecoin.io).

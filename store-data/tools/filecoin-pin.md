@@ -318,6 +318,7 @@ The [Filecoin Pin CLI reference](../../reference/filecoin-pin-cli.md) lists ever
 | Use case | Guide |
 | --- | --- |
 | Move content you already pinned elsewhere | [Migrate pinned data with ipfs2foc](../../guides/migrate-pinned-data-with-ipfs2foc.md) |
+| Back up a Google Cloud Storage bucket | [Back up a Google Cloud Storage bucket](../../guides/back-up-a-cloud-bucket.md) |
 | Host a static website | [Host a static website](../../guides/host-a-static-website.md) |
 | Pin a website on every release | [Pin a website with GitHub Actions](../../guides/pin-a-website-with-github-actions.md) |
 | Give an agent memory that persists between sessions | [Give an agent persistent memory](../../guides/give-an-agent-persistent-memory.md) |

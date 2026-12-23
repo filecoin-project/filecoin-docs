@@ -1,11 +1,14 @@
 ---
 description: >-
-  Copy a Google Cloud Storage bucket to Filecoin with one command, keep the copy current, and restore it on any machine.
+  Back up a Google Cloud Storage bucket to Filecoin with one command, for about
+  $5 per TiB per month with two copies, and restore it on any machine.
 ---
 
-# Back up a cloud bucket
+# Back up a Google Cloud Storage bucket
 
-**Copy every object in a Google Cloud Storage bucket to Filecoin with `filecoin-pin backup`, and keep the copy current by running the same command again.** Your bucket is only read, never changed. Storage providers prove onchain that they still hold the copy.
+**Copy every object in a Google Cloud Storage bucket to Filecoin with `filecoin-pin backup`, and run the same command again to add what is new or changed.** Two storage providers outside Google Cloud each keep a copy, and prove onchain that they still hold it. That costs $5 per TiB per month, plus small fees. See [Pricing](../store-data/overview/pricing.md). Your bucket is only read, never changed; Google may charge you for the download.
+
+Anyone can read the stored objects unless you [encrypt the backup](#choose-who-can-read-it).
 
 **Using an AI agent?** Copy this prompt into it:
 
@@ -38,8 +41,6 @@ Filecoin Pin uses mainnet by default. To test, add `--network calibration` to `f
 | --- | --- | --- |
 | Calibration testnet | Free from the [Calibration faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet) | Free from the [tUSDFC faucet](https://forest-explorer.chainsafe.dev/faucet/calibnet_usdfc) |
 
-**Mainnet:** set up and fund your account in the [Filecoin Console](https://pay.filecoin.cloud/console) with email, Google or your own wallet, and pay by USDC or USDFC. See the [Quickstart](../getting-started/quickstart.md). Already hold FIL and USDFC? You can deposit them directly.
-
 ## Install and log in
 
 ```sh
@@ -47,13 +48,20 @@ npm install -g filecoin-pin
 filecoin-pin login
 ```
 
-`login` prints a link. Open it, connect your wallet, and approve the session key. The key can store data but can't move your funds.
+`login` prints a link. Open it, sign in the way you do in the Console, and approve the session key, a limited key for this machine. It can store data but can't move your funds.
 
 ## Fund your account
 
-Storage is paid from a USDFC deposit in Filecoin Pay. What you need depends on the size of the bucket. The backup packs objects into pieces of about 1000 MiB, and the one-time fee for adding a file applies to each piece, not to each object. See [Pricing](../store-data/overview/pricing.md).
+Storage is paid from a deposit of USDFC, a stablecoin worth about one US dollar. To size it, get the size of the bucket with `gcloud storage du -s gs://<bucket>`. Two copies cost $5 per TiB per month, plus $0.24 a month and small one-time fees. The deposit must cover at least 30 days of storage, plus a refundable reserve of about 0.50 USDFC per copy.
 
-In the [Filecoin Console](https://pay.filecoin.cloud/console), use **Add Service** to approve Filecoin Warm Storage and deposit USDFC in one transaction. Before it starts, the backup checks only that you can pay for the first piece, so check your balance against the size of the bucket yourself:
+* **Mainnet:** in the [Filecoin Console](https://pay.filecoin.cloud/console), select **Deposit and Add Service**, choose **Filecoin Warm Storage**, and deposit.
+* **Calibration:** get both test tokens from the faucets above, then run this once. Use the wallet you log in with, and only one that holds nothing but test tokens:
+
+  ```sh
+  PRIVATE_KEY=0x<test-wallet-key> filecoin-pin payments setup --network calibration
+  ```
+
+Then check your balance. The backup itself checks only that you can pay for the first piece of about 1000 MiB:
 
 ```sh
 filecoin-pin payments status
@@ -71,9 +79,25 @@ The backup reads the bucket with these credentials. To run it unattended, set `G
 
 ## Step 2: Run the backup
 
+### Choose who can read it
+
+Choose before the first run: a bucket keeps its mode.
+
+| Command | Who can read the objects |
+| --- | --- |
+| `filecoin-pin backup gs://<bucket>` | Anyone |
+| `filecoin-pin backup gs://<bucket> --encrypt` | Only your keys. Anyone can download the encrypted data |
+| `filecoin-pin backup gs://<bucket> --private --copies 1` | Only your keys, and providers serve the encrypted data only to readers you authorize. One copy for now |
+
+For the last two, first log in with permission to encrypt:
+
 ```sh
-filecoin-pin backup gs://<bucket>
+filecoin-pin login --scopes createDataSet,addPieces,encrypt
 ```
+
+### Run it
+
+Run the command you chose.
 
 To back up one folder, add its prefix: `gs://<bucket>/<prefix>/`.
 
@@ -87,51 +111,13 @@ Provider <id> (primary, data set <data-set-id>): <n> committed, 0 collected, 0 f
 Manifest: <manifest-piece-cid>
 ```
 
-**Save the manifest line somewhere other than this machine.** The manifest lists every object and where it is stored, and you need its ID to [restore on another machine](#step-5-restore). It changes when a run stores something new, so keep the latest one.
+**Save the manifest line somewhere other than this machine.** The manifest is the backup's index: it lists every object and where it is stored. You need its ID to [restore on another machine](#step-3-restore). It changes when a run stores something new, so keep the latest one.
 
-Each object is counted by its CID, so identical objects count once. Anything that failed is listed by name. Note the data set IDs: you use them to [check proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).
+Each object is counted by its content ID (CID), a fingerprint of its bytes, so identical objects count once. Anything that failed is listed by name. Note the data set IDs: you use them to [check proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).
 
-You can stop it at any point. Run the same command again and it continues where it left off.
+## Step 3: Restore
 
-### Encrypt the backup
-
-Without a flag, anyone can read the stored objects. To store only ciphertext, log in with permission to encrypt, then pick a mode:
-
-```sh
-filecoin-pin login --scopes createDataSet,addPieces,encrypt
-filecoin-pin backup gs://<bucket> --private --copies 1
-```
-
-| Flag | What it does |
-| --- | --- |
-| `--encrypt` | Encrypts each object, and the manifest, on your machine. Anyone can download the ciphertext, but only your keys open it |
-| `--private --copies 1` | Does the same, and providers serve the ciphertext only to readers you authorized. One copy for now |
-
-Choose before the first run. A bucket keeps its mode, and the kind of login it started with, once any of its objects is staged.
-
-## Step 3: Keep the backup current
-
-Run the same command again, by hand or on a schedule:
-
-```sh
-filecoin-pin backup gs://<bucket>
-```
-
-Each run lists the bucket again and uploads only objects that are new or changed since the last run.
-
-The backup keeps its record of what is already stored in `migrate/migrate-gcs.db` in the Filecoin Pin data directory: `~/.local/share/filecoin-pin` on Linux, `~/Library/Application Support/filecoin-pin` on macOS. Run later backups from the same machine. In a container or CI runner, keep that directory between runs: without it, the next run stores every object again.
-
-## Step 4: Watch your balance
-
-```sh
-filecoin-pin payments status
-```
-
-Storage is paid continuously from your deposit. Top it up before it runs low. See [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).
-
-## Step 5: Restore
-
-Try this once before you rely on the backup. On any machine, log in with the same wallet, and with the same `--scopes` if the backup is encrypted. Then pass the manifest ID the backup printed:
+Do this once now, before you rely on the backup. On any machine, install Filecoin Pin and log in with the same wallet, the same `--network`, and the same `--scopes` if the backup is encrypted. Then pass the manifest ID the backup printed:
 
 ```sh
 filecoin-pin restore gs://<bucket> ./restored --manifest <manifest-piece-cid>
@@ -148,6 +134,24 @@ Restore summary: <n> restored, 0 skipped, 0 failed
 ```
 
 Exit code `0` means every object you asked for is on disk.
+
+## Step 4: Keep the backup current
+
+Run the same command again, with the same flags, by hand or on a schedule.
+
+Each run lists the bucket again and uploads only objects that are new or changed since the last run. An object you delete from the bucket stays in the backup.
+
+**Your login expires**, after 30 days unless you pick another date when you approve it. Run the same `filecoin-pin login` command again before then, or scheduled backups stop. Alert on any exit code other than `0`.
+
+The backup keeps its record of what is already stored in `migrate/migrate-gcs.db` in the Filecoin Pin data directory: `~/.local/share/filecoin-pin` on Linux, `~/Library/Application Support/filecoin-pin` on macOS. Run later backups from the same machine. In a container or CI runner, keep that directory between runs: without it, the next run stores every object again.
+
+## Step 5: Watch your balance
+
+```sh
+filecoin-pin payments status
+```
+
+Storage is paid continuously from your deposit. Top it up before it runs low. See [Monitor balance and proofs](../store-data/warm-storage/monitor-balance-and-proofs.md).
 
 ## Good to know
 
