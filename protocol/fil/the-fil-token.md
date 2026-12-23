@@ -16,6 +16,8 @@ To get FIL, see [Get FIL](get-fil.md).
 
 A user who stores data pays the storage provider in FIL, in advance, for the period the data will be stored. Providers set their own terms, so other payment options, such as fiat, can also be available.
 
+For [Filecoin warm storage](../../core-concepts/payments-and-runway.md), you pay for storage in USDFC, a US dollar stablecoin, and use FIL for gas. See the [USDFC token addresses for Mainnet and Calibration](../../reference/contracts/addresses.md).
+
 ### Blockchain rewards
 
 The network pays FIL to storage providers that add blocks to the chain. A provider receives the consensus share of the [block reward](../economics/block-rewards.md) for each block it produces, and also earns the fees for the messages it includes.
