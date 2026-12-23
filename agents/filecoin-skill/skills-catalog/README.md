@@ -1,0 +1,32 @@
+---
+description: >-
+  Agent skills for Filecoin: what each one does, how to install it, and its
+  status.
+---
+
+# Skills Catalog
+
+**Agent skills for Filecoin, with what each one does and how to install it.** Each skill installs on its own. This list grows as new skills ship.
+
+{% hint style="warning" %}
+**Beta.** Skills marked Prototype or Preview may change.
+{% endhint %}
+
+| Name | Type | What it does | Install | Status |
+| --- | --- | --- | --- | --- |
+| [Filecoin Skill](../README.md) | Skill and plugin | Stores files and folders on Filecoin with the `filecoin` CLI, and returns links to share. | `npx skills add filecoin-project/agents --skill filecoin` | Prototype |
+| [`publish`](publish.md) | Skill | Publishes a file or folder with Filecoin Pin and returns a link | `npx skills add filecoin-project/filecoin-skills --skill publish` | Stable |
+| [`private-share`](private-share.md) | Skill | Encrypts a file or folder and shares it with one person or agent, as a Share link and a separate Access key. Also opens a share you received. | `npx skills add filecoin-project/filecoin-skills --skill private-share` | Preview |
+| [`session-share`](session-share.md) | Skill | Saves an agent session as an encrypted handoff, shares it, and restores it in another agent. | `npx skills add filecoin-project/filecoin-skills --skill session-share` | Preview |
+| [`filecoin-pdp-agent`](../../../provide-storage/provide-warm-storage-with-an-agent.md) | Skill | Deploys and runs a Curio PDP storage provider, with health and earnings checks, recovery, and upgrades. | `npx skills add filecoin-project/filecoin-skills --skill filecoin-pdp-agent` | Preview |
+| [Filecoin MCP server](../../mcp-server.md) | MCP server | Looks up providers, data sets, files, and payments | `https://mcp.filecoin.io` | Prototype |
+
+To install any of these skills for your user instead of the current project, add `-g` to the install command above (for example, `npx skills add filecoin-project/filecoin-skills --skill publish -g`). This is the generic skills installer's flag. The `filecoin` CLI's own installer, covered on the Filecoin Skill page, works differently: `filecoin skills install` uses `--scope global` for the same thing.
+
+`private-share` and `session-share` run the [filecoin-pin](https://github.com/filecoin-project/filecoin-pin) CLI, version 2.3.0 or later, and store on mainnet by default. Filecoin Pin 3.0 uses a new encryption format and can't open encrypted uploads or share links made with 2.3 or 2.4, so a share made with one major version needs the same major version to open. To send a share, the login needs the `encrypt` scope:
+
+```sh
+filecoin-pin login --scopes createDataSet,addPieces,encrypt
+```
+
+> **Security:** `filecoin-pdp-agent` gives the agent full control of the storage provider, including the private keys that Curio uses. The agent can sign transactions and spend the funds those keys control. Use it only with a provider and a wallet that you intend to put under the agent's control. See the [Curio setup guide](https://github.com/filecoin-project/curio/blob/main/documentation/en/filecoin-pdp-agent.md) for the control model.
