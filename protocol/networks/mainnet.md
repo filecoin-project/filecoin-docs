@@ -93,6 +93,7 @@ Because of this, native Filecoin storage compares to warm or archival storage.
 
 ## Resources
 
+* [Forest archival snapshot guide](https://docs.forest.chainsafe.io/guides/advanced/archival_snapshots/) explains which lite snapshot and consecutive diffs you need for a given epoch.
 * [Latest lightweight snapshot](https://forest-archive.chainsafe.dev/latest/mainnet/) and [full archive](https://forest-archive.chainsafe.dev/list/), generated with [Forest](https://github.com/ChainSafe/forest) by [ChainSafe](https://chainsafe.io/)
 * [Status page and incidents](https://filecoin.statuspage.io/)
 * [Forest Explorer faucet](https://forest-explorer.chainsafe.dev/faucet/mainnet)

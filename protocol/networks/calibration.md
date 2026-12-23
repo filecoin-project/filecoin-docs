@@ -101,6 +101,7 @@ With a Chain.Love lite node, leave `/rpc/v1` off the WebSocket address.
 
 ## Resources
 
+* [Forest archival snapshot guide](https://docs.forest.chainsafe.io/guides/advanced/archival_snapshots/) explains which lite snapshot and consecutive diffs you need for a given epoch.
 * [Latest lightweight snapshot](https://forest-archive.chainsafe.dev/latest/calibnet/) and [full archive](https://forest-archive.chainsafe.dev/list/), generated with [Forest](https://github.com/ChainSafe/forest) by [ChainSafe](https://chainsafe.io/)
 * Slack: [#fil-net-calibration-discuss](https://filecoinproject.slack.com/archives/C01D42NNLMS) for Calibration, [#fil-network-announcements](https://filecoinproject.slack.com/archives/C01AC6999KQ) for updates, and [#fil-help](https://filecoinproject.slack.com/archives/CEGN061C5) for questions
 
