@@ -69,6 +69,8 @@ None of these explorers is created or maintained by Protocol Labs or the Filecoi
 * [Filscan](https://filscan.io)
 * [Blockscout](https://filecoin.blockscout.com/): an open-source explorer for the EVM runtime
 
+To query indexed addresses, blocks and transactions, get an API key from the [Blockscout Developer Portal](https://dev.blockscout.com/). Use chain ID `314` for Mainnet or `314159` for Calibration with the [Blockscout multichain API](https://docs.blockscout.com/devs/blockscout-api).
+
 If you have access to a node, you can also query block data with JSON-RPC. This request returns the head [tipset](../concepts/blocks-and-tipsets.md):
 
 ```shell
