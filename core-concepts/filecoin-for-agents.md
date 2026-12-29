@@ -47,6 +47,24 @@ In every case, a person owns the account and approves what the agent may do, and
 
 Create your account in the [Filecoin Console](https://pay.filecoin.cloud/console), then install the [Filecoin Skill](../agents/filecoin-skill/README.md) or the [`publish` skill](../agents/filecoin-skill/skills-catalog/publish.md). To store a first file yourself, follow the [Quickstart](../getting-started/quickstart.md). Storing more than 100 TB or building agents for a team? [Talk to our team](https://filecoin.io).
 
+## Check balances, messages and contracts
+
+The Filecoin Console and PDP tools are for storage, funding and proof workflows. For general chain activity, use a block explorer or read-only JSON-RPC endpoint on the network where the operation happened.
+
+| Network | EVM chain ID | Native Filecoin explorer | FEVM explorer | Network and RPC reference |
+| --- | --- | --- | --- | --- |
+| Mainnet | `314` | [Filfox](https://filfox.info/en/) | [Blockscout](https://filecoin.blockscout.com/) | [Mainnet](../protocol/networks/mainnet.md) |
+| Calibration | `314159` | [Filfox](https://calibration.filfox.info) | [Blockscout](https://filecoin-testnet.blockscout.com) | [Calibration](../protocol/networks/calibration.md) |
+
+These are third-party explorers; availability and historical coverage may vary. Choose the lookup for the identifier you have:
+
+* Native Filecoin address: use the native explorer or [`Filecoin.WalletBalance`](../reference/json-rpc/wallet.md#walletbalance) for a balance in attoFIL.
+* Native message CID: use the native explorer or [`Filecoin.ChainGetMessage`](../reference/json-rpc/chain.md#chaingetmessage) to inspect message contents. Contents alone do not prove execution success.
+* EVM address: use the FEVM explorer or [`Filecoin.EthGetBalance`](../reference/json-rpc/eth.md#ethgetbalance) for native FIL balance; [`Filecoin.EthGetCode`](../reference/json-rpc/eth.md#ethgetcode) queries bytecode at a selected block. Token balances require a token-specific lookup.
+* EVM transaction hash: use the FEVM explorer or [`Filecoin.EthGetTransactionReceipt`](../reference/json-rpc/eth.md#ethgettransactionreceipt) to inspect execution status and logs. A missing receipt is not evidence that a transaction failed.
+
+These lookups do not need a wallet signature or a funded account. Verify the network before interpreting results and avoid sending private keys or session keys to public explorers.
+
 ## Common questions
 
 **How does an agent verify its data is still stored, instead of just trusting the upload succeeded?**
