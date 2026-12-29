@@ -6,7 +6,7 @@
 # ---------------------
 
 # Download the Markdown file.
-curl -o api.md https://raw.githubusercontent.com/filecoin-project/lotus/master/documentation/en/api-v1-unstable-methods.md
+curl -o api.md https://raw.githubusercontent.com/filecoin-project/lotus/master/documentation/en/api-methods-v1-stable.md
 
 # Define the output directory.
 output_dir="./"

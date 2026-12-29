@@ -9,6 +9,8 @@ description: >-
 
 Built-in actors are how the Filecoin network manages and updates _global state_. The _global state_ of the network at a given epoch can be thought of as the set of blocks agreed upon via network consensus in that epoch. This global state is represented as a _state tree_, which maps an actor to an _actor state_. An _actor state_ describes the current conditions for an individual actor, such as its FIL balance and its nonce. In Filecoin, actors trigger a _state transition_ by sending a _message_. Each block in the chain can be thought of as a **proposed** global state, where the block selected by network consensus sets the **new** global state. Each block contains a series of messages, and a checkpoint of the current global state after the application of those messages. The Filecoin Virtual Machine (FVM) is the Filecoin network component that is in charge of execution of all actor code.
 
+For what each actor does, see [Actors](../../protocol/concepts/actors.md).
+
 A basic example of how built-in actors are used in Filecoin is the process by which storage providers prove storage and are subsequently rewarded. The process is as follows:
 
 1. The [`StorageMinerActor`](#storagemineractor) processes proof of storage from a storage provider.
@@ -107,7 +109,7 @@ The `StoragePowerActor` is responsible for keeping track of the storage power al
 
 ### VerifiedRegistryActor
 
-The `VerifiedRegistryActor` is responsible for managing Filecoin Plus clients. This actor can add a verified client to the Fil+ program, remove and reclaim expired DataCap allocations and manage claims. This actor does not interact directly with the FVM.
+The `VerifiedRegistryActor` managed Filecoin Plus clients: it could add a verified client, remove and reclaim expired DataCap allocations, and manage claims. Since the Solstice upgrade on 19 October 2026 ([FIP-0118](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0118.md)), Filecoin Plus is deprecated, and this actor's state-changing methods are disabled. Existing claims remain as historical records. This actor does not interact directly with the FVM.
 
 ### SystemActor
 
@@ -118,8 +120,4 @@ For more information on `SystemActor`, see the [source code](https://github.com/
 * _Protocol API_, maintained by [Protocol Labs](https://protocol.ai/), …
 * _Filecoin.solidity_, maintained by [Protocol Labs](https://protocol.ai/), is a set of libraries that allows Solidity smart contracts to seamlessly call built-in actors methods. **Not all built-in actors and methods are supported** - for a complete list, see the [actors and methods supported](filecoin.sol.md).
 
-For information on how invoke and access built-in actors in your smart contracts, see the [developers guide](../../build/developing-contracts/call-built-in-actors.md).
-
-
-
-[Was this page helpful?](https://airtable.com/apppq4inOe4gmSSlk/pagoZHC2i1iqgphgl/form?prefill\_Page+URL=https://docs.filecoin.io/reference/built-in-actors)
+For information on how invoke and access built-in actors in your smart contracts, see the [developers guide](call-built-in-actors.md).
