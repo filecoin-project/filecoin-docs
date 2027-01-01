@@ -52,6 +52,10 @@ npx -y add-mcp https://mcp.filecoin.io
 [add-mcp](https://github.com/neon-solutions/add-mcp) adds the server to Cursor, VS Code, and about 20 other agents. Add `-g` to add it for your user instead of the current project.
 {% endtab %}
 
+{% tab title="Automatio" %}
+In [Automatio](https://automatio.ai), open **Integrations** > **MCP** and choose **Add by URL**. Enter the name `filecoin` and the URL `https://mcp.filecoin.io`, pick **No sign-in**, then choose **Save and continue**.
+{% endtab %}
+
 {% tab title="Claude and ChatGPT apps" %}
 Add `https://mcp.filecoin.io` as a custom connector.
 {% endtab %}
